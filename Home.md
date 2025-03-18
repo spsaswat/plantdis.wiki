@@ -51,11 +51,11 @@ The key area(s) of responsibilities for each member
 
 ## Application Description
 
-*[What is your application, what does it do? Include photos or diagrams if necessary]*
+The PlantDis application is an innovative mobile tool designed to facilitate the rapid and convenient diagnosis of plant leaf health. Developed with the support of the Australian Plant Phenomics Network (APPN), this project builds upon the extensive expertise of the Plant Phenomics Group at the Australian National University (ANU). By utilizing advanced machine learning techniques, the app enables users to capture leaf images and receive immediate, accurate diagnostic results, providing valuable insights into the health status of plants.
 
-*Here is a pet specific application example*
+Positioned at the forefront of plant phenomics, bioinformatics, and data visualization, the PlantDis application offers a cutting-edge approach to plant health assessment. It is designed to be a crucial tool for a variety of users, including farmers, agricultural laboratories, botanical research facilities, and educational institutions. This application will help users monitor plant health, identify issues early, and improve agricultural productivity by enabling better decision-making in crop management and research.
 
-*PetBook is a social media application specifically targetting pet owners... it provides... certified practitioners, such as veterians are indicated by a label next to their profile...*
+The PlantDis app aligns with the APPN's mission to support groundbreaking research in plant science and foster the development of open-source, high-throughput phenomics infrastructure. By contributing to the creation of open data sets, the application will support plant science researchers both nationally and internationally, advancing the field of plant phenomics and improving our understanding of plant health and agricultural systems.
 
 ### Problem Statement
 
