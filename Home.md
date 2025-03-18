@@ -43,7 +43,7 @@ The key area(s) of responsibilities for each member
 
 | UID   |  Name  |   Role |
 |:------|:------:|-------:|
-| [u7439262] | [Zezhou Wang] | [role] |
+| u7439262 | Zezhou Wang | Machine Learning Developer |
 | [uid] | [name] | [role] |
 | [uid] | [name] | [role] |
 | [uid] | [name] | [role] |
