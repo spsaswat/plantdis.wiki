@@ -20,7 +20,7 @@ Note that you should have removed ALL TEMPLATE/INSTRUCTION textes in your submis
 1. [Team Members and Roles](#team-members-and-roles)
 2. [Application Description](#application-description)
 3. [Application Design and Decisions](#application-design-and-decisions)
-4. [Implemented Features](#implemented-features)
+4. [Application Features](#application-features)
 5. [Team Meetings](#team-meetings)
 
 ## Administrative
@@ -99,43 +99,24 @@ He prefers an app that provides detailed yet accessible guidance on plant diseas
 <hr> 
 
 
-### Basic Features
-1. [LogIn]. Description of the feature ... (easy)
-   * Code: [Class X, methods Z, Y](https://gitlab.cecs.anu.edu.au/comp2100/group-project/ga-23s2/-/blob/main/items/media/_examples/Dummy.java#L22-43) and Class Y, ...
-   * Description of feature: ... <br>
-   * Description of your implementation: ... <br>
+## Application Features
 
-2. [DataFiles]. Description  ... ... (...)
-   * Code to the Data File [users_interaction.json](link-to-file), [search-queries.xml](link-to-file), ...
-   * Link to the Firebase repo: ...
+### Login & Registration
+- **Firebase Authentication** used for user sign-in and registration.
+- Allows **guest access**.
 
-3. ...
-   <br>
+### Main Page
+- Users **select plant type**, upload images via **camera or gallery**.
+- Machine learning model **analyzes plant diseases**.
+- Displays **real-time classification results**.
 
-### Custom Features
-Feature Category: Privacy <br>
-1. [Privacy-Request]. Description of the feature  (easy)
-   * Code: [Class X, methods Z, Y](https://gitlab.cecs.anu.edu.au/comp2100/group-project/ga-23s2/-/blob/main/items/media/_examples/Dummy.java#L22-43) and Class Y, ...
-   * Description of your implementation: ... <br>
-     <br>
+### Result Page
+- Displays **diagnosis result**, **confidence level**, and allows **feedback submission**.
+- Users can **store results** in Firebase for future reference.
 
-2. [Privacy-Block]. Description ... ... (medium)
-   ... ...
-   <br><br>
-
-Feature Category: Firebase Integration <br>
-3. [FB-Auth] Description of the feature (easy)
-   * Code: [Class X, entire file](https://gitlab.cecs.anu.edu.au/comp2100/group-project/ga-23s2/-/blob/main/items/media/_examples/Dummy.java#L22-43) and Class Y, ...
-   * [Class B](../src/path/to/class/file.java#L30-85): methods A, B, C, lines of code: 30 to 85
-   * Description of your implementation: ... <br>
-
-<hr>
-
-### Surprise Feature
-
-*Instructions:*
-- If implemented, explain how your solution addresses the task (any detail requirements will be released with the surprise feature specifications).
-- State that "Surprise feature is not implemented" otherwise.
+### Settings Page
+- **Dark Mode** for better user experience.
+- **Text-to-Speech (TTS)** to **read out disease results aloud**.
 
 <br> <hr>
 
