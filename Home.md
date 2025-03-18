@@ -1,5 +1,5 @@
 Welcome to the plantdis wiki!
-# Plantdis Report
+# TechLauncher-FLIR: Plantdis
 
 ### Project Background
 PlantDis is a mobile application designed to diagnose plant diseases using machine learning and computer vision. By analyzing plant leaf images, users can receive rapid and accurate disease diagnosis, empowering farmers, gardeners, and researchers with actionable insights. This project is developed with the support of the **Australian Plant Phenomics Network (APPN)** and leverages expertise from the **Australian National University (ANU)**.
