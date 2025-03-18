@@ -69,9 +69,9 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 
 ### Application Use Stories and Personas
 
-[User_Story](https://drive.google.com/file/d/10OjOLOJ_6RJQD3AnZSnL-GLoJ8tnYa5W/view?usp=share_link)
+[User_Stories](https://drive.google.com/file/d/14pGLM6ubKEzDsdE4-bRhpM8z6TS9ua5k/view?usp=share_link)
 
-[Persona](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+[Personas](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
 
 
