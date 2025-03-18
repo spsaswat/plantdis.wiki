@@ -1,4 +1,4 @@
-Welcome to the plantdis wiki!
+Welcome to the ANU TechLauncher FLIR wiki!
 # TechLauncher-FLIR: A Plant Disease Detection Mobile Application Project (PlantDis)
 
 ### Project Overview
