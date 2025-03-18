@@ -6,7 +6,6 @@ PlantDis is an innovative mobile application designed to accurately diagnose pla
 
 <div style="text-align:left;">
   <img src="https://github.com/user-attachments/assets/76e65ed8-4b5c-4ca2-b8f0-af7785a38091" width="300" alt="APPN"/><br>
-  <span style="display:inline-block; margin:10px 0;">[APPN Website](https://www.plantphenomics.org.au)>
   <img src="https://github.com/user-attachments/assets/98ba8ced-ec52-487a-98bd-069ed08ec991" width="300" alt="ANU"/>
 </div>
 
