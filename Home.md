@@ -61,16 +61,14 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 
 ### Problem Statement
 
-*[Problem statement that defines the purpose of your App]*
+
+### Application Use Cases and Examples
 
 
-### Application Use Cases and/or Examples
+[Persona](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
 
-[persona](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
-
-
-[user_story](https://drive.google.com/file/d/10OjOLOJ_6RJQD3AnZSnL-GLoJ8tnYa5W/view?usp=share_link)
+[User_Story](https://drive.google.com/file/d/10OjOLOJ_6RJQD3AnZSnL-GLoJ8tnYa5W/view?usp=share_link)
 
 
 
