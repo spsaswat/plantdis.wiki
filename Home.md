@@ -22,11 +22,12 @@ PlantDis is an innovative mobile application designed to accurately diagnose pla
 
 ## Technologies Overview
 
-### Segmentation&Detection Model and Transfer Learning
-- **Pre-trained Model Selection**: Evaluated EfficientNetB2, MobileNetV2, MobileNetV3Small, and MobileNetV3Large.
+### Segmentation, Detection Model and Transfer Learning
+- **Pre-trained Segmentation Model**: Segment-Anything (SAM), Fast-SAM, Mask R-CNN (testing and training still in progress).
+- **Pre-trained Detection Model Selection**: Evaluated EfficientNetB2, MobileNetV2, MobileNetV3Small, and MobileNetV3Large.
 - **Final Choice**: **MobileNetV2** due to its **balance between accuracy (98%) and inference speed (0.0781s)**.
 - **Model Training**:
-  - Open-source datasets were preprocessed and fed into the MobileNetV2 model.
+  - Open-source datasets were preprocessed and fed into the MobileNetV2 model with pre-trained weights.
   - Fine-tuned using **custom layers**, **dropout**, and **batch normalization** to improve performance.
 
 ### Flutter
