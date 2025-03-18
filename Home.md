@@ -9,9 +9,8 @@ PlantDis is a mobile application designed to diagnose plant diseases using machi
 1. [Technologies Overview](#technologies-overview)
 2. [Team Members and Roles](#team-members-and-roles)
 3. [Application Description](#application-description)
-4. [Application Design and Decisions](#application-design-and-decisions)
-5. [Application Features](#application-features)
-6. [Team Meetings](#team-meetings)
+4. [Application Features](#application-features)
+5. [Team Meetings](#team-management)
 
 ## Technologies Overview
 
