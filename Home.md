@@ -59,31 +59,42 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 
 ### Application Use Cases and/or Examples
 
-*[Provide use cases and examples of people using your application. Who are the target users of your application? How do the users use your application?]*
 
-*Here is a pet training application example*
+Persona 1 
 
-*Molly wants to inquiry about her cat, McPurr's recent troublesome behaviour*
-1. *Molly notices that McPurr has been hostile since...*
-2. *She makes a post about... with the tag...*
-3. *Lachlan, a vet, writes a reply to Molly's post...*
-4. ...
-5. *Molly gives Lachlan's reply a 'tick' response*
+Dr. Sarah Williams, age 40, is a senior plant scientist at VentureRadar. She has dedicated over 15 years to sustainable agriculture research and data analysis. Sarah was born in Sydney, where her interest in plants was inspired by her parents, both of whom were horticulturalists. After completing her Ph.D. in Plant Biology at the University of Sydney, she joined VentureRadar to advance her career in plant phenomics research. 
+In her job, she always need to use python programming to analyze the data from planet which make her trouble because when objective started, she need write new code aimed analysis system for that. And our app which focuses on developing an intuitive and user-friendly software interface that enables researchers without programming backgrounds to use it with ease. Additionally, it features a high level of scalability, allowing it to be easily adapted to different agricultural environments, experimental conditions, or research projects precisely meets the needs of researchers. 
 
-*Here is a map navigation application example*
+Persona 2 
 
-*Targets Users: Drivers*
+Alex Johnson, 32, is a freelance photographer and avid traveler with a deep curiosity about plants. Growing up in Vancouver’s lush forests sparked his fascination with plant adaptations. His travels have taken him to Costa Rica’s rainforests, Switzerland’s alpine meadows, and Morocco’s deserts. 
+While not formally trained in botany, Alex actively engages with local experts to expand his knowledge. He documents rare plant species and shares his findings with an online community of nature enthusiasts. 
+As a tech-savvy traveler, Alex values intuitive apps that help identify plants, analyze characteristics, and visualize environmental conditions. He’s particularly interested in tools that combine thermal imaging analysis with plant data visualization to reveal insights like water stress or disease symptoms. 
+For Alex, a user-friendly app that enhances plant exploration while allowing him to contribute to scientific research would be invaluable. His curiosity drives him to seek tools that connect his passion for travel with a deeper understanding of the natural world. 
 
-* *Users can use it to navigate in order to reach the destinations.*
-* *Users can learn the traffic conditions*
-* ...
+Persona 3 
 
-*Target Users: Those who want to find some good restaurants*
+Emma, age 45, is a medium-scale farm owner in California, specializing in citrus and apple cultivation. She studied agricultural management and is skilled in traditional farming techniques. 
+She manages a large farm, which makes it challenging to detect and prevent plant diseases efficiently. Although she is proficient in using a smartphone, she prefers simple and user-friendly applications. She wants to take pictures of her plants, upload them, and receive instant disease detection results along with treatment recommendations. 
+Emma prefers offline functionality, as network coverage on her farm is unreliable. She wants clear, actionable solutions rather than complex technical explanations. The ability to prevent losses and maintain high crop yields is her top priority. 
 
-* *Users can find nearby restaurants and the application can give recommendations*
-* ...
+Persona 4 
 
-*List all the use cases in text descriptions or create use case diagrams. Please refer to https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/ for use case diagram.*
+Jack, age 32, is a primary school teacher in Sydney, Australia. He teaches children aged 7-10 and is passionate about interactive and practical education. He has a background in environmental studies and enjoys incorporating real-world applications into his lessons. 
+He wants to teach his students how to identify plant diseases and understand their impact on ecosystems. He looks for engaging and interactive tools that simplify scientific concepts for young children. He prefers an app that provides educational content, interactive plant disease identification, and easy-to-understand explanations for students. 
+Jack values a blended learning approach, combining digital tools with hands-on activities like school gardening projects. The ability to share plant health reports with students and colleagues would also be beneficial. 
+
+Persona 5 
+
+Li Hua, age 29, is a financial analyst living in Shanghai. Gardening is his favorite hobby, and he grows flowers and vegetables on his apartment balcony. 
+Recently, he noticed that the leaves of his tomato plants were turning yellow, and he is unsure whether this is due to disease or improper care. He is comfortable using mobile apps but lacks expertise in plant pathology. 
+Li Hua wants a simple, intuitive app where he can upload a photo of his plants and quickly get a diagnosis. He prefers clear, non-technical explanations and practical treatment suggestions. He is also interested in joining a gardening community within the app to exchange experiences with other plant lovers. 
+
+Persona 6 
+
+Ahmed, age 50, is a government agricultural extension officer in Egypt. He works closely with small-scale farmers, helping them improve productivity and protect their crops from diseases. 
+Many farmers in his region have limited access to modern technology and often struggle to identify plant diseases early. Ahmed needs a tool that works on low-end Android devices and functions offline due to poor internet connectivity in rural areas. 
+He prefers an app that provides detailed yet accessible guidance on plant disease identification and treatment. Multilingual support (Arabic, English) and audio explanations would help him assist farmers who may not be literate. He also values the ability to store data and synchronize it later when online. 
 
 <hr> 
 
