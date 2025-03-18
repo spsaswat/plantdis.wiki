@@ -67,17 +67,12 @@ Positioned at the forefront of plant phenomics, bioinformatics, and data visuali
 The PlantDis app aligns with the APPN's mission to support groundbreaking research in plant science and foster the development of open-source, high-throughput phenomics infrastructure. By contributing to the creation of open data sets, the application will support plant science researchers both nationally and internationally, advancing the field of plant phenomics and improving our understanding of plant health and agricultural systems.
 
 
+### Application Use Stories and Personas
 
-### Problem Statement
-
-
-### Application Use Cases and Examples
-
+[User_Story](https://drive.google.com/file/d/10OjOLOJ_6RJQD3AnZSnL-GLoJ8tnYa5W/view?usp=share_link)
 
 [Persona](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
-
-[User_Story](https://drive.google.com/file/d/10OjOLOJ_6RJQD3AnZSnL-GLoJ8tnYa5W/view?usp=share_link)
 
 
 
