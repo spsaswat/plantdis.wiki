@@ -142,17 +142,27 @@ Feature Category: Firebase Integration <br>
 
 ## Team Management
 
-### Meeting Minutes
-* Link to the minutes of your meetings like above. There must be at least 4 team meetings.
-  (each committed within 2 days after the meeting)
-* Your meetings should also have a reasonable date spanning across Week 6 to 11.*
+### week 4 meeting summary
+1.Start of the Day Team Meeting (11:00 – 12:00):Most team members are still facing issues with environmental setup (Docker, Flutter), particularly with the .gradle version and deprecated methods in Flutter.
+
+2.Tutor Meeting (12:50 – 13:15):Lisi Chen explained the concepts related to milestones, issues, and answered team questions.
+She emphasized attendance criteria and outlined the current Sprint deliverables: First, create user stories and personas without rushing.
+
+3.Client Meeting (13:30 – 15:30):A more thorough introduction to the project was provided, with a focus on achieving significant progress each week.
+In-depth discussions about the milestones for this semester, which were then created on GitHub:
+Detection Model
+Segmentation Model
+UI/UX Design
+Flutter-Firebase Integration
+Data Annotation and Collection
+Flutter-Model Integration
+Specific tasks were assigned to each team member via GitHub, linking them to corresponding milestones.
+
+4.End of the Day Team Meeting (16:30 – 17:00):The content of the meetings with the tutor and clients was summarized.
+GitHub issues were created for completing user stories and personas, with tasks assigned to team members.
+Team members understood the tasks they need to work on next.
 
 
-- *[Team Meeting 1](link_to_md_file.md)*
-- ...
-- ...
-- [Team Meeting 4](link_to_md_file.md)
-- ... (Add any descriptions if needed) ...
 
 <hr>
 
