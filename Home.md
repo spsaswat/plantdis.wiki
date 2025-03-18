@@ -6,21 +6,32 @@ PlantDis is a mobile application designed to diagnose plant diseases using machi
 
 ## Table of Contents
 
-1. [Team Members and Roles](#team-members-and-roles)
-2. [Application Description](#application-description)
-3. [Application Design and Decisions](#application-design-and-decisions)
-4. [Application Features](#application-features)
-5. [Team Meetings](#team-meetings)
+1. [Technologies Overview](#technologies-overview)
+2. [Team Members and Roles](#team-members-and-roles)
+3. [Application Description](#application-description)
+4. [Application Design and Decisions](#application-design-and-decisions)
+5. [Application Features](#application-features)
+6. [Team Meetings](#team-meetings)
 
-## Administrative
+## Technologies Overview
 
-*Instruction: please place the CORRECT link to your firebase repository here (with comp21006442@gmail.com added as an Editor)*
+### Transfer Learning
+- **Pre-trained Model Selection**: Evaluated EfficientNetB2, MobileNetV2, MobileNetV3Small, and MobileNetV3Large.
+- **Final Choice**: **MobileNetV2** due to its **balance between accuracy (98%) and inference speed (0.0781s)**.
+- **Model Training**:
+  - Open-source datasets were preprocessed and fed into the MobileNetV2 model.
+  - Fine-tuned using **custom layers**, **dropout**, and **batch normalization** to improve performance.
 
-- Firebase Repository Link: <insert-link-to-firebase-repository OR write "I do not use Firebase"> // TODO
-   - Confirm: [ ] I have already added comp21006442@gmail.com as a Editor to the Firebase project prior to due date.
-- Two user accounts for markers' access are usable on the app's APK (do not change the username and password unless there are exceptional circumstances. Note that they are not real e-mail addresses in use):
-   - Username: comp2100@anu.edu.au	Password: comp2100 [ ] // TODO: check if done
-   - Username: comp6442@anu.edu.au	Password: comp6442 [ ] // TODO: check if done
+### Flutter
+- Cross-platform mobile development framework by Google.
+- Utilized to create an intuitive UI for **image capture, disease diagnosis, and results visualization**.
+- Provides **state management**, **widget-based UI components**, and **Firebase integration**.
+
+### Firebase
+- **Authentication**: Secure user login and registration.
+- **Firestore Database**: Stores user-specific **diagnosis results and feedback**.
+- **Cloud Storage**: Saves images for **future analysis and model retraining**.
+
 
 ## Team Members and Roles
 The key area(s) of responsibilities for each member
