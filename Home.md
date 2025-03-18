@@ -4,6 +4,8 @@ Welcome to the plantdis wiki!
 ### Project Background
 PlantDis is a mobile application designed to diagnose plant diseases using machine learning and computer vision. By analyzing plant leaf images, users can receive rapid and accurate disease diagnosis, empowering farmers, gardeners, and researchers with actionable insights. This project is developed with the support of the **Australian Plant Phenomics Network (APPN)** and leverages expertise from the **Australian National University (ANU)**.
 
+<br> <hr>
+
 ## Table of Contents
 
 1. [Technologies Overview](#technologies-overview)
@@ -11,6 +13,8 @@ PlantDis is a mobile application designed to diagnose plant diseases using machi
 3. [Application Description](#application-description)
 4. [Application Features](#application-features)
 5. [Team Meetings](#team-management)
+
+<br> <hr>
 
 ## Technologies Overview
 
@@ -31,6 +35,7 @@ PlantDis is a mobile application designed to diagnose plant diseases using machi
 - **Firestore Database**: Stores user-specific **diagnosis results and feedback**.
 - **Cloud Storage**: Saves images for **future analysis and model retraining**.
 
+<br> <hr>
 
 ## Team Members and Roles
 The key area(s) of responsibilities for each member
@@ -42,6 +47,7 @@ The key area(s) of responsibilities for each member
 | [uid] | [name] | [role] |
 | [uid] | [name] | [role] |
 
+<br> <hr>
 
 ## Application Description
 
@@ -50,6 +56,8 @@ The PlantDis application is an innovative mobile tool designed to facilitate the
 Positioned at the forefront of plant phenomics, bioinformatics, and data visualization, the PlantDis application offers a cutting-edge approach to plant health assessment. It is designed to be a crucial tool for a variety of users, including farmers, agricultural laboratories, botanical research facilities, and educational institutions. This application will help users monitor plant health, identify issues early, and improve agricultural productivity by enabling better decision-making in crop management and research.
 
 The PlantDis app aligns with the APPN's mission to support groundbreaking research in plant science and foster the development of open-source, high-throughput phenomics infrastructure. By contributing to the creation of open data sets, the application will support plant science researchers both nationally and internationally, advancing the field of plant phenomics and improving our understanding of plant health and agricultural systems.
+
+
 
 ### Problem Statement
 
@@ -66,8 +74,7 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 
 
 
-<hr> 
-
+<br> <hr>
 
 ## Application Features
 
