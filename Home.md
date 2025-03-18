@@ -49,7 +49,7 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 ### Application Use Cases and/or Examples
 
 
-persona link:
+persona link:https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true
 
 user_story link:https://drive.google.com/file/d/10OjOLOJ_6RJQD3AnZSnL-GLoJ8tnYa5W/view?usp=share_link
 
@@ -81,25 +81,9 @@ user_story link:https://drive.google.com/file/d/10OjOLOJ_6RJQD3AnZSnL-GLoJ8tnYa5
 
 ## Team Management
 
-### week 4 meeting summary
-1.Start of the Day Team Meeting (11:00 – 12:00):Most team members are still facing issues with environmental setup (Docker, Flutter), particularly with the .gradle version and deprecated methods in Flutter.
+### week 3 meeting summary: https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true
+### week 4 meeting summary: https://docs.google.com/document/d/1iiNTCHGYrtTQGPoVVlmn9m8kUt5fiPaV/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true
 
-2.Tutor Meeting (12:50 – 13:15):Lisi Chen explained the concepts related to milestones, issues, and answered team questions.
-She emphasized attendance criteria and outlined the current Sprint deliverables: First, create user stories and personas without rushing.
-
-3.Client Meeting (13:30 – 15:30):A more thorough introduction to the project was provided, with a focus on achieving significant progress each week.
-In-depth discussions about the milestones for this semester, which were then created on GitHub:
-Detection Model
-Segmentation Model
-UI/UX Design
-Flutter-Firebase Integration
-Data Annotation and Collection
-Flutter-Model Integration
-Specific tasks were assigned to each team member via GitHub, linking them to corresponding milestones.
-
-4.End of the Day Team Meeting (16:30 – 17:00):The content of the meetings with the tutor and clients was summarized.
-GitHub issues were created for completing user stories and personas, with tasks assigned to team members.
-Team members understood the tasks they need to work on next.
 
 
 
