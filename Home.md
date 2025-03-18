@@ -18,15 +18,10 @@ Note that you should have removed ALL TEMPLATE/INSTRUCTION textes in your submis
 ## Table of Contents
 
 1. [Team Members and Roles](#team-members-and-roles)
-2. [Summary of Individual Contributions](#summary-of-individual-contributions)
-3. [Application Description](#application-description)
-4. [Application UML](#application-uml)
-5. [Application Design and Decisions](#application-design-and-decisions)
-6. [Summary of Known Errors and Bugs](#summary-of-known-errors-and-bugs)
-7. [Testing Summary](#testing-summary)
-8. [Implemented Features](#implemented-features)
-9. [Team Meetings](#team-meetings)
-10. [Conflict Resolution Protocol](#conflict-resolution-protocol)
+2. [Application Description](#application-description)
+3. [Application Design and Decisions](#application-design-and-decisions)
+4. [Implemented Features](#implemented-features)
+5. [Team Meetings](#team-meetings)
 
 ## Administrative
 
