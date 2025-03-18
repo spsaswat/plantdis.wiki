@@ -8,7 +8,6 @@ PlantDis is an innovative mobile application designed to accurately diagnose pla
   <img src="https://github.com/user-attachments/assets/76e65ed8-4b5c-4ca2-b8f0-af7785a38091" width="300" alt="APPN"/><br>
   <img src="https://github.com/user-attachments/assets/98ba8ced-ec52-487a-98bd-069ed08ec991" width="300" alt="ANU"/>
 </div>
-
 <br> <hr>
 
 ## Table of Contents
@@ -23,7 +22,7 @@ PlantDis is an innovative mobile application designed to accurately diagnose pla
 
 ## Technologies Overview
 
-### Transfer Learning
+### Segmentation&Detection Model and Transfer Learning
 - **Pre-trained Model Selection**: Evaluated EfficientNetB2, MobileNetV2, MobileNetV3Small, and MobileNetV3Large.
 - **Final Choice**: **MobileNetV2** due to its **balance between accuracy (98%) and inference speed (0.0781s)**.
 - **Model Training**:
