@@ -4,10 +4,10 @@ Welcome to the ANU TechLauncher FLIR wiki!
 ### Project Overview
 PlantDis is an innovative mobile application designed to accurately diagnose plant diseases through advanced machine learning and computer vision techniques. By capturing and analyzing images of plant leaves, users can quickly identify diseases and receive reliable, actionable recommendations. This application aims to empower farmers, gardeners, and agricultural researchers by providing swift and precise diagnostic results, thereby enhancing productivity and plant health management. PlantDis is proudly developed with support from the **Australian Plant Phenomics Network (APPN)** and benefits from the academic and research expertise provided by **The Australian National University (ANU)**.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/76e65ed8-4b5c-4ca2-b8f0-af7785a38091" width="200" alt="APPN"/>
+<p>
+  <img src="https://github.com/user-attachments/assets/76e65ed8-4b5c-4ca2-b8f0-af7785a38091" width="400" alt="APPN"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://github.com/user-attachments/assets/98ba8ced-ec52-487a-98bd-069ed08ec991" width="200" alt="ANU"/>
+  <img src="https://github.com/user-attachments/assets/98ba8ced-ec52-487a-98bd-069ed08ec991" width="400" alt="ANU"/>
 </p>
 
 
@@ -48,12 +48,16 @@ PlantDis is an innovative mobile application designed to accurately diagnose pla
 ## Team Members and Roles
 The key area(s) of responsibilities for each member
 
-| UID   |  Name  |   Role |
+| UID   |  Name  |   Role/Team |
 |:------|:------:|-------:|
-| u7439262 | Zezhou Wang | Machine Learning Developer |
-| [uid] | [name] | [role] |
-| [uid] | [name] | [role] |
-| [uid] | [name] | [role] |
+| u7439262 | Zezhou Wang | ML/CV Model Team |
+| u7751136 | Xiaoyu Li | ML/CV Model Team |
+| u7670021 | Haoxiang Wang | ML/CV Model Team |
+| u7837495 | Jinwen Wu | Full Stack Development Team |
+| u7808532 | Yifan Jiang | Full Stack Development Team |
+| u | Srikanth Polisetty | Flutter Development Team |
+| u7562325 | Yuqian Zhang | Data Management Team|
+| u7749827 | Runfeng Li | Data Management Team|
 
 <br> <hr>
 
