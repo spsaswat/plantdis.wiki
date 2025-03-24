@@ -75,11 +75,11 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 This section presents use stories, user personas, and practical scenarios to illustrate how our application can be effectively utilized in real-world contexts.
 <br>
 <br>
-[User Stories](User_Stories.md)
+[User Stories](User-Stories)
 
-[Personas](Personas.md)
+[Personas](Personas)
 
-[Scenarios](Scenarios.md)
+[Scenarios](Scenarios)
 
 <br> <hr>
 
