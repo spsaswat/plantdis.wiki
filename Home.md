@@ -59,7 +59,7 @@ Role/Sub-team allocations for each team member:
 Key area(s) of responsibilities for each sub-team: <br>
 **-- ML/CV Model Sub-team:** Selecting and training the core image segmentation and detection model for plant disease analysis; Testing the models' performance and integrate them in the mobile application. <br>
 **-- Full Stack Development Sub-team:** <br>
-**-- Data Management Sub-team:** Manually annotate, label the plant leaf images, creating masks for leaves.
+**-- Data Management Sub-team:** Manually annotating, labelling the plant leaf images, creating masks for the collected images for future use; Managing the Datasets.
 
 
 <br> <hr>
