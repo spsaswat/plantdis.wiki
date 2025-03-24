@@ -47,19 +47,19 @@ Role/Sub-team allocations for each team member:
 
 | UID   |  Name  |   Role/Sub-team |
 |:------|:------:|-------:|
-| u7439262 | Zezhou Wang | ML/CV Model Team | 
-| u7751136 | Xiaoyu Li | ML/CV Model Team |
-| u7670021 | Haoxiang Wang | ML/CV Model Team |
-| u7837495 | Jinwen Wu | Full Stack Development Team |
-| u7808532 | Yifan Jiang | Full Stack Development Team |
-| u7142680 | Srikanth Polisetty | Full Stack Development Team |
-| u7562325 | Yuqian Zhang | Data Management Team|
-| u7749827 | Runfeng Li | Data Management Team|
+| u7439262 | Zezhou Wang | ML/CV Model Sub-team | 
+| u7751136 | Xiaoyu Li | ML/CV Model Sub-team |
+| u7670021 | Haoxiang Wang | ML/CV Model Sub-team |
+| u7837495 | Jinwen Wu | Full Stack Development Sub-team |
+| u7808532 | Yifan Jiang | Full Stack Development Sub-team |
+| u7142680 | Srikanth Polisetty | Full Stack Development Sub-team |
+| u7562325 | Yuqian Zhang | Data Management Sub-team|
+| u7749827 | Runfeng Li | Data Management Sub-team|
 
 Key area(s) of responsibilities for each sub-team: <br>
-**-- ML/CV Model Team:** Selecting and training the core image segmentation and detection model for plant disease analysis; Testing the models' performance and integrate them in the mobile application. <br>
-**-- Full Stack Development Team:** <br>
-**-- Data Management Team:** Manually annotate, label the plant leaf images, creating masks for leaves.
+**-- ML/CV Model Sub-team:** Selecting and training the core image segmentation and detection model for plant disease analysis; Testing the models' performance and integrate them in the mobile application. <br>
+**-- Full Stack Development Sub-team:** <br>
+**-- Data Management Sub-team:** Manually annotate, label the plant leaf images, creating masks for leaves.
 
 
 <br> <hr>
