@@ -18,6 +18,9 @@
 ### User Story 3 [(Issue #24)](https://github.com/spsaswat/plantdis/issues/24)
 **As a farmer**, I want to use this application to detect multiple diseases across different plant species, so that I don't need to download or rely on multiple separate apps for similar tasks.
 
+### User Story 5 [(Issue #26)](https://github.com/spsaswat/plantdis/issues/26)
+**As a famer**, I want to directly sign up and log into the app using my existing Google or Apple account, so that I can avoid complicated and time-consuming registration processes.
+
 ### User Story 6 [(Issue #27)](https://github.com/spsaswat/plantdis/issues/27)
 **As a farmer**, I want my account data stored securely so that my personal and operational information remains protected from unauthorized access or leaks.
 
@@ -50,9 +53,6 @@
 **As an agronomy student**, I want to capture leaf images and receive accurate disease diagnoses, including probable causes and recommended treatments, so I can confidently rely on the app without needing frequent external consultations.
 
 ## Home Gardeners
-
-### User Story 5 [(Issue #26)](https://github.com/spsaswat/plantdis/issues/26)
-**As a user**, I want to directly sign up and log into the app using my existing Google or Apple account, so that I can avoid complicated and time-consuming registration processes.
 
 ### User Story 9 [(Issue #28)](https://github.com/spsaswat/plantdis/issues/28)
 **As a home gardener**, I want to receive simple, actionable care instructions for my plants after disease identification, so that I can treat problems with common household items and basic techniques without needing specialized agricultural knowledge.
