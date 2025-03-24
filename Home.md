@@ -108,7 +108,8 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 
 
 ## Project Burndown Graph - Sprint 1:
-![Burndown-Graph](https://github.com/user-attachments/assets/f408d1bc-e1fa-4288-8698-2cae2798e58d)
+![Burndown-Graph](https://github.com/user-attachments/assets/2008896b-a64c-47a0-9464-f870a3cb040f)
+
 <hr>
 
 
