@@ -16,7 +16,7 @@
 **As a farmer**, I want the mobile app to have a simple, visually appealing, and intuitive interface, so that I can easily learn and quickly become proficient in using it.
 
 ### User Story 3 [(Issue #24)](https://github.com/spsaswat/plantdis/issues/24)
-**As a farmer**, I want to run the application on my iOS / Android phone so that I don't have to change my device.
+**As a farmer**, I want to use this application to detect multiple diseases across different plant species, so that I don't need to download or rely on multiple separate apps for similar tasks.
 
 ### User Story 6 [(Issue #27)](https://github.com/spsaswat/plantdis/issues/27)
 **As a farmer**, I want my account data stored securely so that my personal and operational information remains protected from unauthorized access or leaks.
@@ -26,6 +26,9 @@
 
 ### User Story 14
 **As a farmer managing large fields**, I want to take multiple leaves of different plants and upload them so I can detect early signs of crop diseases or nutrient deficiencies and take action before they spread.
+
+### User Story 18
+**As a farmer**, I want to run the application on my iOS / Android phone so that I don't have to change my device.
 
 ## Agricultural Scientists and Researchers
 
