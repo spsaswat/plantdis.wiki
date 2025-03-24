@@ -58,7 +58,7 @@ Role/Sub-team allocations for each team member:
 
 Key area(s) of responsibilities for each sub-team: <br>
 **-- ML/CV Model Sub-team:** Selecting and training the core image segmentation and detection model for plant disease analysis; Testing the models' performance and integrate them in the mobile application. <br>
-**-- Full Stack Development Sub-team:** Responsible for implementing secure user authentication (Google Sign-In, guest access), image upload and management with Firebase Storage, integrating ML models into the Flutter app, real-time results visualization, offline functionality for rural areas, robust security measures for data protection, and analytics integration for monitoring app performance and user engagement. <br>
+**-- Full Stack Development Sub-team:** Implementing secure authentication (Google Sign-In, guest access), integrating Firebase services for data storage and retrieval, connecting ML models with Flutter UI, developing responsive visualizations for disease detection results, implementing Gemini API integration for answering user queries about detected diseases, and ensuring robust security and offline functionality for rural areas. <br>
 **-- Data Management Sub-team:** Manually annotating, labelling the plant leaf images, creating masks for the collected images for future use; Managing the Datasets.
 
 <br> <hr>
