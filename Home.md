@@ -42,8 +42,8 @@ PlantDis is an innovative mobile application designed to accurately diagnose pla
 
 <br> <hr>
 
-## Team Members and Roles
-The key area(s) of responsibilities for each member and sub-teams they belong to.
+## Team Members, Roles/Sub-teams and Responsibilities
+Sub-teams for each member and key area(s) of responsibilities for each sub-team.
 
 | UID   |  Name  |   Role/Sub-team |
 |:------|:------:|-------:|
