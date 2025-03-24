@@ -56,10 +56,10 @@ Role/Sub-team allocations for each team member:
 | u7562325 | Yuqian Zhang | Data Management Team|
 | u7749827 | Runfeng Li | Data Management Team|
 
-Key area(s) of responsibilities for each sub-team:
+Key area(s) of responsibilities for each sub-team: <br>
 **-- ML/CV Model Team:** Selecting and training the core image segmentation and detection model for plant disease analysis; Testing the models' performance and integrate them in the mobile application. <br>
 **-- Full Stack Development Team:** 
-**-- Data Management Team**
+**-- Data Management Team: ** Manually annotate, label the plant leaf images, creating masks for leaves.
 
 
 <br> <hr>
