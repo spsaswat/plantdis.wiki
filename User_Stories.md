@@ -29,7 +29,7 @@
 
 ## Agricultural Scientists and Researchers
 
-### User Story 4 ([Issue #25](https://github.com/spsaswat/plantdis/issues/25), [Issue #31](https://github.com/spsaswat/plantdis/issues/31))
+### User Story 4 [(Issue #25](https://github.com/spsaswat/plantdis/issues/25), [Issue #31)](https://github.com/spsaswat/plantdis/issues/31)
 **As an agricultural scientist**, I want the mobile app to rapidly identify plant disease from images uploaded, allowing me to efficiently analyze large datasets and support my research conclusions.
 
 ### User Story 10
@@ -43,15 +43,15 @@
 
 ## Students and Educators
 
-### User Story 8 (Issue #28)
+### User Story 8 [(Issue #28)](https://github.com/spsaswat/plantdis/issues/28)
 **As an agronomy student**, I want to capture leaf images and receive accurate disease diagnoses, including probable causes and recommended treatments, so I can confidently rely on the app without needing frequent external consultations.
 
 ## Home Gardeners
 
-### User Story 5 (Issue #26)
+### User Story 5 [(Issue #26)](https://github.com/spsaswat/plantdis/issues/26)
 **As a user**, I want to directly sign up and log into the app using my existing Google or Apple account, so that I can avoid complicated and time-consuming registration processes.
 
-### User Story 9 (Issue #28)
+### User Story 9 [(Issue #28)](https://github.com/spsaswat/plantdis/issues/28)
 **As a home gardener**, I want to receive simple, actionable care instructions for my plants after disease identification, so that I can treat problems with common household items and basic techniques without needing specialized agricultural knowledge.
 
 ## Agricultural Professionals
