@@ -1,7 +1,7 @@
 Welcome to the ANU TechLauncher FLIR wiki!
 # TechLauncher-FLIR: A Plant Disease Detection Mobile Application Project (PlantDis)
 
-### Project Overview
+### Project Overview/Vision
 PlantDis is an innovative mobile application designed to accurately diagnose plant diseases through advanced machine learning and computer vision techniques. By capturing and analyzing images of plant leaves, users can quickly identify diseases and receive reliable, actionable recommendations. This application aims to empower farmers, gardeners, and agricultural researchers by providing swift and precise diagnostic results, thereby enhancing productivity and plant health management. PlantDis is proudly developed with support from the **Australian Plant Phenomics Network (APPN)** and benefits from the academic and research expertise provided by **The Australian National University (ANU)**.
 
 <div style="text-align:left;">
@@ -73,11 +73,13 @@ Positioned at the forefront of plant phenomics, bioinformatics, and data visuali
 The PlantDis app aligns with the APPN's mission to support groundbreaking research in plant science and foster the development of open-source, high-throughput phenomics infrastructure. By contributing to the creation of open data sets, the application will support plant science researchers both nationally and internationally, advancing the field of plant phenomics and improving our understanding of plant health and agricultural systems.
 
 
-### Application Use Stories and Personas
+### Application Use Stories, Personas, and Scenarios
 
 [User_Stories](https://drive.google.com/file/d/14pGLM6ubKEzDsdE4-bRhpM8z6TS9ua5k/view?usp=share_link)
 
 [Personas](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+
+[Scenarios](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
 
 
