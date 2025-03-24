@@ -43,9 +43,9 @@ PlantDis is an innovative mobile application designed to accurately diagnose pla
 <br> <hr>
 
 ## Team Members and Roles
-The key area(s) of responsibilities for each member
+The key area(s) of responsibilities for each member and sub-teams they belong to.
 
-| UID   |  Name  |   Role/Team |
+| UID   |  Name  |   Role/Sub-team |
 |:------|:------:|-------:|
 | u7439262 | Zezhou Wang | ML/CV Model Team |
 | u7751136 | Xiaoyu Li | ML/CV Model Team |
