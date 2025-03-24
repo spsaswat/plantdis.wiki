@@ -74,7 +74,8 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 
 
 ### Application Use Stories, Personas, and Scenarios
-
+This section presents use stories, user personas, and practical scenarios to illustrate how our application can be effectively utilized in real-world contexts.
+<br>
 [User_Stories](https://drive.google.com/file/d/14pGLM6ubKEzDsdE4-bRhpM8z6TS9ua5k/view?usp=share_link)
 
 [Personas](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
