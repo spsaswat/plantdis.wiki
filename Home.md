@@ -57,9 +57,9 @@ Role/Sub-team allocations for each team member:
 | u7749827 | Runfeng Li | Data Management Team|
 
 Key area(s) of responsibilities for each sub-team:
-**-- ML/CV Model Team:** 
-**Full Stack Development Team:**
-**Data Management Team**
+**-- ML/CV Model Team:** Selecting and training the core image segmentation and detection model for plant disease analysis; Testing the models' performance and integrate them in the mobile application. <br>
+**-- Full Stack Development Team:** 
+**-- Data Management Team**
 
 
 <br> <hr>
