@@ -58,9 +58,8 @@ Role/Sub-team allocations for each team member:
 
 Key area(s) of responsibilities for each sub-team: <br>
 **-- ML/CV Model Sub-team:** Selecting and training the core image segmentation and detection model for plant disease analysis; Testing the models' performance and integrate them in the mobile application. <br>
-**-- Full Stack Development Sub-team:** <br>
+**-- Full Stack Development Sub-team:** Responsible for implementing secure user authentication (Google Sign-In, guest access), image upload and management with Firebase Storage, integrating ML models into the Flutter app, real-time results visualization, offline functionality for rural areas, robust security measures for data protection, and analytics integration for monitoring app performance and user engagement. <br>
 **-- Data Management Sub-team:** Manually annotating, labelling the plant leaf images, creating masks for the collected images for future use; Managing the Datasets.
-
 
 <br> <hr>
 
@@ -72,19 +71,15 @@ Positioned at the forefront of plant phenomics, bioinformatics, and data visuali
 
 The PlantDis app aligns with the APPN's mission to support groundbreaking research in plant science and foster the development of open-source, high-throughput phenomics infrastructure. By contributing to the creation of open data sets, the application will support plant science researchers both nationally and internationally, advancing the field of plant phenomics and improving our understanding of plant health and agricultural systems.
 
-
 ### Application Use Stories, Personas, and Scenarios
 This section presents use stories, user personas, and practical scenarios to illustrate how our application can be effectively utilized in real-world contexts.
 <br>
 <br>
-[User_Stories](https://drive.google.com/file/d/14pGLM6ubKEzDsdE4-bRhpM8z6TS9ua5k/view?usp=share_link)
+[User Stories](User_Stories.md)
 
-[Personas](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+[Personas](Personas.md)
 
 [Scenarios](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
-
-
-
 
 <br> <hr>
 
@@ -109,13 +104,11 @@ This section presents use stories, user personas, and practical scenarios to ill
 
 <br> <hr>
 
-
 ## Team Management
 
 ### [week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
 ### [week 4 meeting](https://docs.google.com/document/d/1iiNTCHGYrtTQGPoVVlmn9m8kUt5fiPaV/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
-
 
 ## Project Burndown Graph - Sprint 1:
 ![Burndown-Graph](https://github.com/user-attachments/assets/2008896b-a64c-47a0-9464-f870a3cb040f)
