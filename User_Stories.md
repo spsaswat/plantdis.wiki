@@ -16,7 +16,7 @@
 **As a farmer**, I want the mobile app to have a simple, visually appealing, and intuitive interface, so that I can easily learn and quickly become proficient in using it.
 
 ### User Story 3 [(Issue #24)](https://github.com/spsaswat/plantdis/issues/24)
-**As a farmer**, I want to run the application on my iOS amyloid phone so that I don't have to change my device.
+**As a farmer**, I want to run the application on my iOS / Android phone so that I don't have to change my device.
 
 ### User Story 6 [(Issue #27)](https://github.com/spsaswat/plantdis/issues/27)
 **As a farmer**, I want my account data stored securely so that my personal and operational information remains protected from unauthorized access or leaks.
