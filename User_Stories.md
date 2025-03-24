@@ -9,7 +9,7 @@
 
 ## Farmers
 
-### User Story 1 [[Issue #22](https://github.com/spsaswat/plantdis/issues/22)](https://github.com/spsaswat/plantdis/issues/22)
+### User Story 1 [(Issue #22)](https://github.com/spsaswat/plantdis/issues/22)
 **As a farmer**, I want the app on my phone to smoothly and quickly identify plant diseases from leaf images, so that I don't have to invest in or rely on PCs or specialized equipment for accurate analysis.
 
 ### User Story 2 (Issue #23)
