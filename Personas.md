@@ -9,7 +9,6 @@
 ## Scientific and Research Personas
 
 ### Dr. Sarah Williams
-<img src="https://github.com/user-attachments/assets/placeholder-image.png" width="150" align="right" alt="Dr. Sarah Williams"/>
 
 - **Age:** 40
 - **Occupation:** Senior Plant Scientist at VentureRadar
@@ -22,7 +21,6 @@
 ## Agricultural Professionals
 
 ### Emma - Farm Owner
-<img src="https://github.com/user-attachments/assets/placeholder-image.png" width="150" align="right" alt="Emma"/>
 
 - **Age:** 45
 - **Occupation:** Medium-Scale Farm Owner in California
@@ -31,7 +29,6 @@
 - **Needs:** A simple, user-friendly app to upload plant photos and receive instant disease detection and treatment recommendations. Prefers offline functionality and clear, actionable solutions over complex explanations to prevent crop losses and maintain yields.
 
 ### Ahmed - Agricultural Extension Officer
-<img src="https://github.com/user-attachments/assets/placeholder-image.png" width="150" align="right" alt="Ahmed"/>
 
 - **Age:** 50
 - **Occupation:** Government Agricultural Extension Officer in Egypt
@@ -43,7 +40,6 @@
 ## Educational Personas
 
 ### Jack - Primary School Teacher
-<img src="https://github.com/user-attachments/assets/placeholder-image.png" width="150" align="right" alt="Jack"/>
 
 - **Age:** 32
 - **Occupation:** Primary School Teacher in Sydney, Australia
@@ -55,7 +51,6 @@
 ## Casual Users and Hobbyists
 
 ### Alex Johnson - Nature Photographer
-<img src="https://github.com/user-attachments/assets/placeholder-image.png" width="150" align="right" alt="Alex Johnson"/>
 
 - **Age:** 32
 - **Occupation:** Freelance Photographer and Avid Traveler
@@ -63,7 +58,6 @@
 - **Needs:** An intuitive app for identifying plants, analyzing characteristics, and visualizing environmental conditions. Particularly interested in tools combining thermal imaging analysis with plant data visualization to detect water stress or disease symptoms. Values contributing to scientific research through his plant exploration.
 
 ### Li Hua - Urban Gardener
-<img src="https://github.com/user-attachments/assets/placeholder-image.png" width="150" align="right" alt="Li Hua"/>
 
 - **Age:** 29
 - **Occupation:** Financial Analyst in Shanghai
