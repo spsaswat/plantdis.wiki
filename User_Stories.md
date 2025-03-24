@@ -12,16 +12,16 @@
 ### User Story 1 [(Issue #22)](https://github.com/spsaswat/plantdis/issues/22)
 **As a farmer**, I want the app on my phone to smoothly and quickly identify plant diseases from leaf images, so that I don't have to invest in or rely on PCs or specialized equipment for accurate analysis.
 
-### User Story 2 (Issue #23)
+### User Story 2 [(Issue #23)](https://github.com/spsaswat/plantdis/issues/23)
 **As a farmer**, I want the mobile app to have a simple, visually appealing, and intuitive interface, so that I can easily learn and quickly become proficient in using it.
 
-### User Story 3 (Issue #24)
+### User Story 3 [(Issue #24)](https://github.com/spsaswat/plantdis/issues/24)
 **As a farmer**, I want to run the application on my iOS amyloid phone so that I don't have to change my device.
 
-### User Story 6 (Issue #27)
+### User Story 6 [(Issue #27)](https://github.com/spsaswat/plantdis/issues/27)
 **As a farmer**, I want my account data stored securely so that my personal and operational information remains protected from unauthorized access or leaks.
 
-### User Story 7 (Issue #28)
+### User Story 7 [(Issue #28)](https://github.com/spsaswat/plantdis/issues/28)
 **As a farmer**, I want to chat with an AI assistant within the app to quickly obtain professional, personalized treatment recommendations for identified plant diseases, so that I can promptly take effective action and minimize crop damage and yield loss.
 
 ### User Story 14
@@ -29,7 +29,7 @@
 
 ## Agricultural Scientists and Researchers
 
-### User Story 4 (Issue #25, Issue #31)
+### User Story 4 ([Issue #25](https://github.com/spsaswat/plantdis/issues/25), [Issue #31](https://github.com/spsaswat/plantdis/issues/31))
 **As an agricultural scientist**, I want the mobile app to rapidly identify plant disease from images uploaded, allowing me to efficiently analyze large datasets and support my research conclusions.
 
 ### User Story 10
