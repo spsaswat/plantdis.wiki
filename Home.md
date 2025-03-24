@@ -79,7 +79,7 @@ This section presents use stories, user personas, and practical scenarios to ill
 
 [Personas](Personas.md)
 
-[Scenarios](https://docs.google.com/document/d/1o126Hd41FZVuyZHI8piYe1QmuGl5WzWG/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+[Scenarios](Scenarios.md)
 
 <br> <hr>
 
