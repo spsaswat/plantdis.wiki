@@ -27,6 +27,9 @@
 ### User Story 7 [(Issue #28)](https://github.com/spsaswat/plantdis/issues/28)
 **As a farmer**, I want to chat with an AI assistant within the app to quickly obtain professional, personalized treatment recommendations for identified plant diseases, so that I can promptly take effective action and minimize crop damage and yield loss.
 
+### User Story 9 [(Issue #28)](https://github.com/spsaswat/plantdis/issues/28)
+**As a farmer**, I want to receive simple, actionable care instructions for my plants after disease identification, so that I can treat problems with common household items and basic techniques without needing specialized agricultural knowledge.
+
 ### User Story 14
 **As a farmer managing large fields**, I want to take multiple leaves of different plants and upload them so I can detect early signs of crop diseases or nutrient deficiencies and take action before they spread.
 
@@ -38,6 +41,9 @@
 ### User Story 4 [(Issue #25](https://github.com/spsaswat/plantdis/issues/25), [Issue #31)](https://github.com/spsaswat/plantdis/issues/31)
 **As an agricultural scientist**, I want the mobile app to rapidly identify plant disease from images uploaded, allowing me to efficiently analyze large datasets and support my research conclusions.
 
+### User Story 8 [(Issue #28)](https://github.com/spsaswat/plantdis/issues/28)
+**As an agronomy student**, I want to capture leaf images and receive accurate disease diagnoses, including probable causes and recommended treatments, so I can confidently rely on the app without needing frequent external consultations.
+
 ### User Story 10
 **As a plant pathologist**, I want to access historical disease data for specific fields and crops, so that I can analyze seasonal patterns and develop more effective preventive strategies for common regional diseases.
 
@@ -47,15 +53,6 @@
 ### User Story 12
 **As an agricultural researcher**, I want to be able to upload images to the software so I can quickly and easily analyze the health of leaves.
 
-## Students and Educators
-
-### User Story 8 [(Issue #28)](https://github.com/spsaswat/plantdis/issues/28)
-**As an agronomy student**, I want to capture leaf images and receive accurate disease diagnoses, including probable causes and recommended treatments, so I can confidently rely on the app without needing frequent external consultations.
-
-## Home Gardeners
-
-### User Story 9 [(Issue #28)](https://github.com/spsaswat/plantdis/issues/28)
-**As a home gardener**, I want to receive simple, actionable care instructions for my plants after disease identification, so that I can treat problems with common household items and basic techniques without needing specialized agricultural knowledge.
 
 ## Agricultural Professionals
 
