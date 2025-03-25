@@ -17,7 +17,7 @@ PlantDis is an innovative mobile application designed to accurately diagnose pla
 ## Table of Contents
 
 1. [Technologies Overview](#technologies-overview)
-2. [Team Members and Roles](#team-members-rolessub-teams-and-responsibilities)
+2. [Team Members, Roles/Sub-teams and Responsibilities](#team-members-rolessub-teams-and-responsibilities)
 3. [Application Description](#application-description)
 4. [Application Features](#application-features)
 5. [Team Management](#team-management)
