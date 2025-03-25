@@ -13,8 +13,7 @@
 - **Age:** 40
 - **Occupation:** Senior Plant Scientist at VentureRadar
 - **Background:** Dedicated over 15 years to sustainable agriculture research and data analysis. Born in Sydney, inspired by her horticulturalist parents. Holds a Ph.D. in Plant Biology from the University of Sydney.
-- **Challenges:** Uses Python programming to analyze plant data, which is troublesome as she must write new code for each objective's analysis system.
-- **Needs:** An intuitive, user-friendly software interface that doesn't require programming skills. The app should be scalable to adapt to various agricultural environments, experimental conditions, or research projects, aligning with her phenomics research goals.
+- **Needs:** Uses Python programming to analyze plant data, which is troublesome as she must write new code for each objective's analysis system. An intuitive, user-friendly software interface that doesn't require programming skills. The app should be scalable to adapt to various agricultural environments, experimental conditions, or research projects, aligning with her phenomics research goals.
 
 ---
 
@@ -25,8 +24,7 @@
 - **Age:** 45
 - **Occupation:** Medium-Scale Farm Owner in California
 - **Background:** Specializes in citrus and apple cultivation with a background in agricultural management. Skilled in traditional farming techniques.
-- **Challenges:** Managing a large farm makes detecting and preventing plant diseases efficiently difficult. Limited network coverage on her farm.
-- **Needs:** A simple, user-friendly app to upload plant photos and receive instant disease detection and treatment recommendations. Prefers offline functionality and clear, actionable solutions over complex explanations to prevent crop losses and maintain yields.
+- **Needs:** Managing a large farm makes detecting and preventing plant diseases efficiently difficult. Limited network coverage on her farm. A simple, user-friendly app to upload plant photos and receive instant disease detection and treatment recommendations. Prefers offline functionality and clear, actionable solutions over complex explanations to prevent crop losses and maintain yields.
 
 ### Ahmed - Agricultural Extension Officer
 
