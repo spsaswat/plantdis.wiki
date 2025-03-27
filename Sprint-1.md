@@ -1,5 +1,19 @@
-## Sprint Review and Reflection
-### Sprint 1 Review Summary:
+## 1. Team Management
+
+### [week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+
+### [week 4 meeting](https://docs.google.com/document/d/1iiNTCHGYrtTQGPoVVlmn9m8kUt5fiPaV/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+
+### [week 5 meeting](https://docs.google.com/document/d/1mcUJQRNXtVfuR12yoShdeVeoEe76KZY3/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
+
+### [week 6 meeting](https://docs.google.com/document/d/1CKbkgsmLsJa2jA46DFC9GtOpnStnT6tO/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
+
+## 2. Project Burndown Graph - Sprint 1:
+![Burndown-Graph](https://github.com/user-attachments/assets/2008896b-a64c-47a0-9464-f870a3cb040f)
+
+
+## 3. Sprint Review and Reflection
+### 3.1. Sprint 1 Review Summary:
 During our Sprint 1 Review, we presented the planning and execution progress of our project, highlighting our teamwork, stakeholder engagement, technical foundation, and deliverables.
 1. Project Vision:
 We showcased our GitHub wiki, which includes a comprehensive overview of our project’s technologies, team roles and responsibilities, application features, and vision. The tutor appreciated the clarity and completeness of our project vision. He suggested that we align it more closely with the provided project vision template. We have already incorporated this feedback and updated our wiki accordingly.
@@ -17,13 +31,13 @@ We demonstrated our current GitHub commit history and branching strategy, includ
 7. Challenges:
 Some challenges were discussed, including tool integration and setting up the dataset pipeline. However, the team has been collaborating effectively to address these issues or considering the issues in future iterations.
 ---
-### Stakeholder feedback and how it was addressed
+### 3.2. Stakeholder feedback and how it was addressed
 
 
 
 
 ---
-### Sprint Retrospective:
+### 3.3. Sprint Retrospective:
 **What went well**
 1. We discussed with clients and divided our team into three sub-teams, with each team’s responsibilities and tasks thoroughly discussed and planned. Every member clearly knows which module and specific work they are responsible for, ensuring a clear division of responsibilities throughout the project.
 2. Team meetings are held every Tuesday, with all members attending punctually, which helps share progress updates and address potential issues in a timely manner. The client meeting is held every Tuesday at 1:30 P.M., the stakeholders are actively engaged and discussed real problem with us.
@@ -39,7 +53,7 @@ Some challenges were discussed, including tool integration and setting up the da
 2. Members from different sub-teams should increase communication by sharing their current work focuses and challenges to enhance mutual understanding.
 
 ---
-### Adjustments For Next Sprint
+### 3.4. Adjustments For Next Sprint
 Based on the execution and review of the previous round of Sprint, our team conducted an in-depth analysis of the existing project processes and collaboration methods and formulated a number of optimization and adjustment strategies to ensure that the next round of Sprint can be carried out more efficiently and orderly.
 
 1. **Determination of fixed meeting times:** We should try to fix the time of the weekly meeting on Tuesday (including the meeting with the tutor, the meeting with the client, and the meeting with the internal discussion of the group), in which the meeting of the group discussion can be held multiple times or combined into one according to the actual situation, try to avoid the meeting except Tuesday, and whenever encounter any problems, we can discuss it online through Teams.
