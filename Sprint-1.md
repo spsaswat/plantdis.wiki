@@ -16,8 +16,8 @@ Although not graded, the tutor asked if we maintain meeting records. We confirme
 We demonstrated our current GitHub commit history and branching strategy, including linked merge requests that reflect collaborative development. A working demo of our initial data labelling process was shown. We are currently labeling images using a custom solution provided by the client, which we found to be more effective than existing SAM-based tools like SALT.
 7. Challenges:
 Some challenges were discussed, including tool integration and setting up the dataset pipeline. However, the team has been collaborating effectively to address these issues or considering the issues in future iterations.
-
-
+---
+## Stakeholder feedback and how it was addressed
 
 
 
@@ -38,6 +38,7 @@ Some challenges were discussed, including tool integration and setting up the da
 1. In each meeting, review the assigned tasks and gather feedback from team members regarding the task descriptions and any issues encountered during execution. Adjust and provide clarifications in a timely manner.
 2. Members from different sub-teams should increase communication by sharing their current work focuses and challenges to enhance mutual understanding.
 
+---
 ### Adjustments For Next Sprint
 Based on the execution and review of the previous round of Sprint, our team conducted an in-depth analysis of the existing project processes and collaboration methods and formulated a number of optimization and adjustment strategies to ensure that the next round of Sprint can be carried out more efficiently and orderly.
 
@@ -49,8 +50,8 @@ Based on the execution and review of the previous round of Sprint, our team cond
    * Daily task coordination
    * Progress reporting
    * Problem recording and feedback
-The team leader must report to the project manager in the weekly meeting, providing updates on the module’s progress, obstacles encountered, and 
-  necessary support.
+
+The team leader must report to the project manager in the weekly meeting, providing updates on the module’s progress, obstacles encountered, and necessary support.
 
 4. **Unified Work Record Mechanism:** To address issues such as unclear progress tracking and delayed problem resolution, we have established a unified work recording system. All members must update task statuses in GitHub Issues in a timely manner, including:
    * Task name
