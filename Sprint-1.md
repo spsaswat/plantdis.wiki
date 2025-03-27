@@ -1,4 +1,4 @@
-## 1. Team Management
+## 1. Meeting Records of Sprint 1
 
 ### [week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
