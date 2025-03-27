@@ -17,7 +17,7 @@ We demonstrated our current GitHub commit history and branching strategy, includ
 7. Challenges:
 Some challenges were discussed, including tool integration and setting up the dataset pipeline. However, the team has been collaborating effectively to address these issues or considering the issues in future iterations.
 ---
-## Stakeholder feedback and how it was addressed
+### Stakeholder feedback and how it was addressed
 
 
 
