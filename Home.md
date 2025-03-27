@@ -117,9 +117,9 @@ This section presents use stories, user personas, and practical scenarios to ill
 <br> <hr>
 
 ## 7. Sprints 
-### 7.1 [Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1)
+### [Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1)
 
-## 8. Team Management
+## 8. Meeting Records
 
 ### [week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
@@ -128,9 +128,6 @@ This section presents use stories, user personas, and practical scenarios to ill
 ### [week 5 meeting](https://docs.google.com/document/d/1mcUJQRNXtVfuR12yoShdeVeoEe76KZY3/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
 
 ### [week 6 meeting](https://docs.google.com/document/d/1CKbkgsmLsJa2jA46DFC9GtOpnStnT6tO/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
-
-## Project Burndown Graph - Sprint 1:
-![Burndown-Graph](https://github.com/user-attachments/assets/2008896b-a64c-47a0-9464-f870a3cb040f)
 
 <hr>
 
