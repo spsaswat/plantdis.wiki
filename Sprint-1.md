@@ -46,7 +46,17 @@ Based on the execution and review of the previous round of Sprint, our team cond
 2. **Modification of User Stories:** We should determine the specific classification of user roles for user stories, i.e. cases with similar personas can be simplified or merged and continue to supplement user stories cases according to the newly developed features in subsequent sprints.
 
 3. **Team Structure Division:** At present, the entire project is divided into three main modules: ML/CV Model Sub-team, Full Stack Development Sub-team, and Data Management Sub-team. However, in order to improve execution efficiency and clarify responsibilities, we need to designate a team leader for each module. The team leader will be responsible for: 
-* Daily task coordination
-* Progress reporting
-* Problem recording and feedback
-The team leader must report to the project manager in the weekly meeting, providing updates on the module’s progress, obstacles encountered, and necessary support.
+   * Daily task coordination
+   * Progress reporting
+   * Problem recording and feedback
+The team leader must report to the project manager in the weekly meeting, providing updates on the module’s progress, obstacles encountered, and 
+  necessary support.
+
+4. **Unified Work Record Mechanism:** To address issues such as unclear progress tracking and delayed problem resolution, we have established a unified work recording system. All members must update task statuses in GitHub Issues in a timely manner, including:
+   * Task name
+   * Person in charge
+   * Completion time
+   * Execution status
+   * Existing problems and solution process
+
+Additionally, we will create a document specification template to ensure consistent formatting, making retrieval and review more efficient.
