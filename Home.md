@@ -1,10 +1,10 @@
 Welcome to the ANU TechLauncher FLIR wiki!
 # TechLauncher-FLIR: A Plant Disease Detection Mobile Application Project (PlantDis)
 
-### Project Overview
+### 1. Project Overview
 PlantDis is an innovative mobile application designed to accurately diagnose plant diseases through advanced machine learning and computer vision techniques. By capturing and analyzing images of plant leaves, users can quickly identify diseases and receive reliable, actionable recommendations. This application aims to empower farmers, gardeners, and agricultural researchers by providing swift and precise diagnostic results, thereby enhancing productivity and plant health management. PlantDis is proudly developed with support from the **Australian Plant Phenomics Network (APPN)** and benefits from the academic and research expertise provided by **The Australian National University (ANU)**.
 
-### Project Vision
+### 1.1 Project Vision
 _For_ farmers, gardeners, and agricultural researchers <br>
 _Who_ need fast and accurate plant disease diagnosis to enhance crop health and productivity <br>
 _The_ PlantDis _is a_ mobile application for plant disease identification <br>
@@ -22,7 +22,7 @@ _Our product_ offers image-based, scientifically validated results supported by 
 </div>
 <br> <hr>
 
-## Table of Contents
+## 2. Table of Contents
 
 1. [Technologies Overview](#technologies-overview)
 2. [Team Members, Roles/Sub-teams and Responsibilities](#team-members-rolessub-teams-and-responsibilities)
@@ -32,9 +32,9 @@ _Our product_ offers image-based, scientifically validated results supported by 
 
 <br> <hr>
 
-## Technologies Overview
+## 3. Technologies Overview
 
-### Segmentation, Detection Model and Transfer Learning
+### 3.1 Segmentation, Detection Model and Transfer Learning
 - **Pre-trained Segmentation Model**: Segment-Anything (SAM), Fast-SAM, Mask R-CNN (testing and training still in progress).
 - **Pre-trained Detection Model Selection**: Evaluated EfficientNetB2, MobileNetV2, MobileNetV3Small, and MobileNetV3Large.
 - **Final Choice**: **MobileNetV2** due to its **balance between accuracy (98%) and inference speed (0.0781s)**.
@@ -42,19 +42,19 @@ _Our product_ offers image-based, scientifically validated results supported by 
   - Open-source datasets were preprocessed and fed into the MobileNetV2 model with pre-trained weights.
   - Fine-tuned using **custom layers**, **dropout**, and **batch normalization** to improve performance.
 
-### Flutter
+### 3.2 Flutter
 - Cross-platform mobile development framework by Google.
 - Utilized to create an intuitive UI for **image capture, disease diagnosis, and results visualization**.
 - Provides **state management**, **widget-based UI components**, and **Firebase integration**.
 
-### Firebase
+### 3.3 Firebase
 - **Authentication**: Secure user login and registration.
 - **Firestore Database**: Stores user-specific **diagnosis results and feedback**.
 - **Cloud Storage**: Saves images for **future analysis and model retraining**.
 
 <br> <hr>
 
-## Team Members, Roles/Sub-teams and Responsibilities
+## 4. Team Members, Roles/Sub-teams and Responsibilities
 Role/Sub-team allocations for each team member:
 
 | UID   |  Name  |   Role/Sub-team |
@@ -75,7 +75,7 @@ Key area(s) of responsibilities for each sub-team: <br>
 
 <br> <hr>
 
-## Application Description
+## 5. Application Description
 
 The PlantDis application is an innovative mobile tool designed to facilitate the rapid and convenient diagnosis of plant leaf health. Developed with the support of the Australian Plant Phenomics Network (APPN), this project builds upon the extensive expertise of the Plant Phenomics Group at the Australian National University (ANU). By utilizing advanced machine learning techniques, the app enables users to capture leaf images and receive immediate, accurate diagnostic results, providing valuable insights into the health status of plants.
 
@@ -95,28 +95,28 @@ This section presents use stories, user personas, and practical scenarios to ill
 
 <br> <hr>
 
-## Application Features
+## 6. Application Features
 
-### Login & Registration
+### 6.1 Login & Registration
 - **Firebase Authentication** used for user sign-in and registration.
 - Allows **guest access**.
 
-### Main Page
+### 6.2 Main Page
 - Users **select plant type**, upload images via **camera or gallery**.
 - Machine learning model **analyzes plant diseases**.
 - Displays **real-time classification results**.
 
-### Result Page
+### 6.3 Result Page
 - Displays **diagnosis result**, **confidence level**, and allows **feedback submission**.
 - Users can **store results** in Firebase for future reference.
 
-### Settings Page
+### 6.4 Settings Page
 - **Dark Mode** for better user experience.
 - **Text-to-Speech (TTS)** to **read out disease results aloud**.
 
 <br> <hr>
 
-## Team Management
+## 7. Team Management
 
 ### [week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
