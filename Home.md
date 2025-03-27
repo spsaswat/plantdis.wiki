@@ -117,7 +117,7 @@ This section presents use stories, user personas, and practical scenarios to ill
 <br> <hr>
 
 ## 7. Sprints 
-### 7.1 [Sprint 1]()
+### 7.1 [Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1)
 
 ## 8. Team Management
 
