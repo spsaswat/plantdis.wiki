@@ -1,7 +1,7 @@
 Welcome to the ANU TechLauncher FLIR wiki!
 # TechLauncher-FLIR: A Plant Disease Detection Mobile Application Project (PlantDis)
 
-### 1. Project Overview
+## 1. Project Overview
 PlantDis is an innovative mobile application designed to accurately diagnose plant diseases through advanced machine learning and computer vision techniques. By capturing and analyzing images of plant leaves, users can quickly identify diseases and receive reliable, actionable recommendations. This application aims to empower farmers, gardeners, and agricultural researchers by providing swift and precise diagnostic results, thereby enhancing productivity and plant health management. PlantDis is proudly developed with support from the **Australian Plant Phenomics Network (APPN)** and benefits from the academic and research expertise provided by **The Australian National University (ANU)**.
 
 ### 1.1 Project Vision
@@ -83,7 +83,7 @@ Positioned at the forefront of plant phenomics, bioinformatics, and data visuali
 
 The PlantDis app aligns with the APPN's mission to support groundbreaking research in plant science and foster the development of open-source, high-throughput phenomics infrastructure. By contributing to the creation of open data sets, the application will support plant science researchers both nationally and internationally, advancing the field of plant phenomics and improving our understanding of plant health and agricultural systems.
 
-### Application Use Stories, Personas, and Scenarios
+### 5.1 Application Use Stories, Personas, and Scenarios
 This section presents use stories, user personas, and practical scenarios to illustrate how our application can be effectively utilized in real-world contexts.
 <br>
 <br>
@@ -116,7 +116,10 @@ This section presents use stories, user personas, and practical scenarios to ill
 
 <br> <hr>
 
-## 7. Team Management
+## 7. Sprints 
+### 7.1 [Sprint 1]()
+
+## 8. Team Management
 
 ### [week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
