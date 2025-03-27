@@ -34,23 +34,19 @@ Some challenges were discussed, including tool integration and setting up the da
 
 ### 3.2. Stakeholder Feedback and How It Was Addressed
 
-The team received valuable feedback from two key stakeholders during Sprint-1, which has been carefully considered for implementation in Sprint-2.
+The team received valuable feedback from two key stakeholders during Sprint-1—Saswat (Project Lead) and Ming (Project Co-Lead)—which has been carefully considered for implementation in Sprint-2.
 
-**Client 1 (Saswat Panda - APPN Research Officer, Machine Learning and Computer Vision)**  
-- **Feedback:** The stakeholder expressed satisfaction with the team's progress in Sprint-1, particularly regarding the implementation of MobileNetV2. The model's impressive accuracy and inference speed were noted as excellent fits for the application's requirements. The initial dataset preparation was also commended as a strong foundation for future development. The stakeholder recommended implementing MaskRCNN as requested, with a focus on mobile deployment optimization. This would ensure efficient offline use while maintaining accuracy. Additionally, emphasis was placed on seamless ML model integration with the mobile app, including robust error handling and fallback mechanisms for limited connectivity scenarios. For Sprint-2, a detailed plan for model training, including timelines for fine-tuning and testing MaskRCNN on diverse datasets, was requested.  
-- **Response:** The team acknowledges the positive feedback regarding MobileNetV2 and dataset preparation. For Sprint-2, the following actions will be implemented:  
+**Saswat (Lead) and Ming (Co-Lead)**  
+- **Feedback:** Saswat and Ming expressed satisfaction with the team's progress in Sprint-1, particularly noting the implementation of MobileNetV2 for its impressive accuracy and inference speed, making it an excellent fit for the application's requirements, and the image upload feature paired with Gemini integration for educational content, aligning well with creating a practical, user-friendly field tool. The initial dataset preparation was also commended as a strong foundation for future development. They recommended implementing MaskRCNN as previously requested, with a focus on mobile deployment optimization to ensure efficient offline use while maintaining accuracy, and refining Gemini-delivered content to be more concise and relevant, with seamless integration as quick summaries linked to diagnoses. Additional suggestions included seamless ML model integration with the mobile app, incorporating robust error handling and fallback mechanisms for limited connectivity scenarios, and implementing a user feedback mechanism within the app to gather insights on usability and accuracy. For Sprint-2, they requested a detailed plan for model training, including timelines for fine-tuning and testing MaskRCNN on diverse datasets, alongside a functional prototype that builds upon the image upload feature by integrating diagnosis functionality.  
+- **Response:** The team acknowledges the positive feedback regarding MobileNetV2, dataset preparation, image upload, and Gemini integration. For Sprint-2, the following actions will be implemented:  
   1. Prioritize MaskRCNN implementation and mobile deployment optimization  
   2. Integrate the model into the existing training pipeline  
   3. Develop comprehensive error handling and fallback mechanisms  
   4. Create a detailed training plan with specific timelines for fine-tuning and testing  
-
-**Client 2 (Mr. Ming-Dao Chia - APPN Technical Officer)**
-- **Feedback:** The stakeholder commended the team's progress in Sprint-1, particularly the image upload feature and Gemini integration for educational content. These developments were noted as aligning well with creating a practical, user-friendly field tool. Recommendations included refining Gemini-delivered content to be more concise and relevant, with seamless integration as quick summaries linked to diagnoses. Additionally, implementing a user feedback mechanism within the app was suggested to gather insights on usability and accuracy. For Sprint-2, the stakeholder requested a functional prototype that builds upon the image upload feature by integrating diagnosis functionality.  
-- **Response:** The team will address these points in Sprint-2 through the following actions:  
-  1. Refine Gemini content into concise, diagnosis-linked summaries  
-  2. Implement a user feedback mechanism within the app  
-  3. Develop a functional prototype integrating diagnosis with image upload  
-  4. Conduct field-like testing to ensure reliability
+  5. Refine Gemini content into concise, diagnosis-linked summaries  
+  6. Implement a user feedback mechanism within the app  
+  7. Develop a functional prototype integrating diagnosis with image upload  
+  8. Conduct field-like testing to ensure reliability  
 
 ---
 ### 3.3. Sprint Retrospective:
