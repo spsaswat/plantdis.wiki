@@ -172,5 +172,5 @@ Meeting notes are documented weekly to capture key discussions, stakeholder feed
 
 [week 6 meeting](https://docs.google.com/document/d/1CKbkgsmLsJa2jA46DFC9GtOpnStnT6tO/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
 
-
+[week 7 meeting](https://docs.google.com/document/d/1lDorZ64sdyOiFM2GMYnyUAXW7dOK64LcrMK6ZDxmRtQ/edit?usp=sharing)
 
