@@ -18,8 +18,8 @@ Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentatio
 
 ## Planning & Execution
 
-8. [Product Backlog](https://github.com/users/spsaswat/projects/3)  
-9. [Milestone Timeline](https://github.com/spsaswat/plantdis/milestones)  
+8. [Product Backlog](#product-backlog)  
+9. [Milestone Timeline](#milestone-timeline)  
 
 ##  Sprint Retrospectives
 
@@ -143,29 +143,34 @@ This section presents use stories, user personas, and practical scenarios to ill
 <br> <hr>
 
 ## Product Backlog
-https://github.com/users/spsaswat/projects/3
+Our [Product Backlog](https://github.com/users/spsaswat/projects/3) outlines all planned features, technical tasks, and user stories. It is maintained via GitHub Project Board with clearly prioritized items, story points, and progress tracking.
 
 <br> <hr>
 
 ## Milestone Timeline
-https://github.com/spsaswat/plantdis/milestones
+The [Milestones](https://github.com/spsaswat/plantdis/milestones) define major delivery targets across the project lifecycle. Each milestone reflects sprint goals and key deliverables, ensuring timely progress evaluation.
 
 <br> <hr>
 
 ## Sprints 
-### [Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1)
+This section contains sprint summaries, key accomplishments, blockers, and goals for each sprint phase.
+
+[Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1): Covers early planning, stakeholder engagement, and technical groundwork.
+
+_→ Add links to Sprint 2 and Sprint 3 once they are ready._
 
 <br> <hr>
 
 ## Meeting Records
+Meeting notes are documented weekly to capture key discussions, stakeholder feedback, and assigned actions. This ensures transparency, accountability, and alignment with project goals.
 
-### [week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+[week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
-### [week 4 meeting](https://docs.google.com/document/d/1iiNTCHGYrtTQGPoVVlmn9m8kUt5fiPaV/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+[week 4 meeting](https://docs.google.com/document/d/1iiNTCHGYrtTQGPoVVlmn9m8kUt5fiPaV/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
-### [week 5 meeting](https://docs.google.com/document/d/1mcUJQRNXtVfuR12yoShdeVeoEe76KZY3/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
+[week 5 meeting](https://docs.google.com/document/d/1mcUJQRNXtVfuR12yoShdeVeoEe76KZY3/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
 
-### [week 6 meeting](https://docs.google.com/document/d/1CKbkgsmLsJa2jA46DFC9GtOpnStnT6tO/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
+[week 6 meeting](https://docs.google.com/document/d/1CKbkgsmLsJa2jA46DFC9GtOpnStnT6tO/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
 
 
 
