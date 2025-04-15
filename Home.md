@@ -25,12 +25,16 @@ Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentatio
 
 10. [Sprints](#sprints)
 
+## Meeting Minutes
+
+11. [Meeting Records](#meeting-records)
+
 ---
 
-## 1. Project Introduction
+## Project Introduction
 PlantDis is an innovative mobile application designed to accurately diagnose plant diseases through advanced machine learning and computer vision techniques. By capturing and analyzing images of plant leaves, users can quickly identify diseases and receive reliable, actionable recommendations. This application aims to empower farmers, gardeners, and agricultural researchers by providing swift and precise diagnostic results, thereby enhancing productivity and plant health management. PlantDis is proudly developed with support from the **Australian Plant Phenomics Network (APPN)** and benefits from the academic and research expertise provided by **The Australian National University (ANU)**.
 
-## 2. Project Vision
+## Project Vision
 _For_ farmers, gardeners, and agricultural researchers <br>
 _Who_ need fast and accurate plant disease diagnosis to enhance crop health and productivity <br>
 _The_ PlantDis _is a_ mobile application for plant disease identification <br>
@@ -49,7 +53,7 @@ _Our product_ offers image-based, scientifically validated results supported by 
 <br> <hr>
 
 
-## 3. Technologies Overview
+## Technologies Overview
 
 ### 3.1 Segmentation, Detection Model and Transfer Learning
 - **Pre-trained Segmentation Model**: Segment-Anything (SAM), Fast-SAM, Mask R-CNN (testing and training still in progress).
@@ -72,7 +76,7 @@ _Our product_ offers image-based, scientifically validated results supported by 
 <br> <hr>
 
 
-## 4. Team Members and Responsibilities
+## Team Members and Responsibilities
 Role/Sub-team allocations for each team member:
 
 | UID   |  Name  |   Role/Sub-team |
@@ -94,7 +98,7 @@ Key area(s) of responsibilities for each sub-team: <br>
 <br> <hr>
 
 
-## 5. Application Description
+## Application Description
 
 The PlantDis application is an innovative mobile tool designed to facilitate the rapid and convenient diagnosis of plant leaf health. Developed with the support of the Australian Plant Phenomics Network (APPN), this project builds upon the extensive expertise of the Plant Phenomics Group at the Australian National University (ANU). By utilizing advanced machine learning techniques, the app enables users to capture leaf images and receive immediate, accurate diagnostic results, providing valuable insights into the health status of plants.
 
@@ -103,10 +107,9 @@ Positioned at the forefront of plant phenomics, bioinformatics, and data visuali
 The PlantDis app aligns with the APPN's mission to support groundbreaking research in plant science and foster the development of open-source, high-throughput phenomics infrastructure. By contributing to the creation of open data sets, the application will support plant science researchers both nationally and internationally, advancing the field of plant phenomics and improving our understanding of plant health and agricultural systems.
 
 
-
 <br> <hr>
 
-## 6. Core Features
+## Core Features
 
 ### 6.1 Login & Registration
 - **Firebase Authentication** used for user sign-in and registration.
@@ -127,7 +130,7 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 
 <br> <hr>
 
-## 7. User Stories, Personas, and Scenarios
+## User Stories, Personas, and Scenarios
 This section presents use stories, user personas, and practical scenarios to illustrate how our application can be effectively utilized in real-world contexts.
 <br>
 <br>
@@ -139,22 +142,22 @@ This section presents use stories, user personas, and practical scenarios to ill
 
 <br> <hr>
 
-## 8. Product Backlog
+## Product Backlog
 https://github.com/users/spsaswat/projects/3
 
 <br> <hr>
 
-## 9. Milestone Timeline
+## Milestone Timeline
 https://github.com/spsaswat/plantdis/milestones
 
 <br> <hr>
 
-## 10. Sprints 
+## Sprints 
 ### [Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1)
 
 <br> <hr>
 
-## 11. Meeting Records
+## Meeting Records
 
 ### [week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
@@ -164,10 +167,5 @@ https://github.com/spsaswat/plantdis/milestones
 
 ### [week 6 meeting](https://docs.google.com/document/d/1CKbkgsmLsJa2jA46DFC9GtOpnStnT6tO/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
 
-<br> <hr>
-
-
-
-<hr>
 
 
