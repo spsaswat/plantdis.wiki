@@ -150,6 +150,9 @@ Our [Product Backlog](https://github.com/users/spsaswat/projects/3) outlines all
 ## Milestone Timeline
 The [Milestones](https://github.com/spsaswat/plantdis/milestones) define major delivery targets across the project lifecycle. Each milestone reflects sprint goals and key deliverables, ensuring timely progress evaluation.
 
+Milestone 1 – Data Annotation and Collection  
+→ [See detailed process here]（）
+
 <br> <hr>
 
 ## Sprints 
