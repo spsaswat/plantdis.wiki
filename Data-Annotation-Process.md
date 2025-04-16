@@ -1,5 +1,3 @@
-# Data Annotation Process
-
 This page documents the full workflow our team follows to annotate plant leaf images for segmentation model training. This process supports **Milestone 1 – Data Annotation and Collection** and lays the foundation for **Milestone 3 – Segmentation Model**.
 
 ---
