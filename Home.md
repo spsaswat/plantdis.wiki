@@ -167,13 +167,15 @@ _→ Add links to Sprint 2 and Sprint 3 once they are ready._
 ## Meeting Records
 Meeting notes are documented weekly to capture key discussions, stakeholder feedback, and assigned actions. This ensures transparency, accountability, and alignment with project goals.
 
-[week 3 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+[week 3 meetings](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
-[week 4 meeting](https://docs.google.com/document/d/1iiNTCHGYrtTQGPoVVlmn9m8kUt5fiPaV/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+[week 4 meetings](https://docs.google.com/document/d/1iiNTCHGYrtTQGPoVVlmn9m8kUt5fiPaV/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
-[week 5 meeting](https://docs.google.com/document/d/1mcUJQRNXtVfuR12yoShdeVeoEe76KZY3/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
+[week 5 meetings](https://docs.google.com/document/d/1mcUJQRNXtVfuR12yoShdeVeoEe76KZY3/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
 
-[week 6 meeting](https://docs.google.com/document/d/1CKbkgsmLsJa2jA46DFC9GtOpnStnT6tO/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
+[week 6 meetings](https://docs.google.com/document/d/1CKbkgsmLsJa2jA46DFC9GtOpnStnT6tO/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
 
-[week 7 meeting](https://docs.google.com/document/d/1lDorZ64sdyOiFM2GMYnyUAXW7dOK64LcrMK6ZDxmRtQ/edit?usp=sharing)
+[week 7 meetings](https://docs.google.com/document/d/1lDorZ64sdyOiFM2GMYnyUAXW7dOK64LcrMK6ZDxmRtQ/edit?usp=sharing)
+
+[week 8 meetings](https://docs.google.com/document/d/1N9dED7lpBKDFz9CoX-8Aj2cl-tjPhooF/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
 
