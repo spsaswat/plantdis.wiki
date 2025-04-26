@@ -160,7 +160,9 @@ This section contains sprint summaries, key accomplishments, blockers, and goals
 
 [Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1): Covers early planning, stakeholder engagement, and technical groundwork.
 
-_→ Add links to Sprint 2 and Sprint 3 once they are ready._
+[Sprint 2](https://github.com/spsaswat/plantdis/wiki/Sprint-2)
+
+_→ Add links Sprint 3 once they are ready._
 
 <br> <hr>
 
