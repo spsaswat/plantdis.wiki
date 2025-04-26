@@ -6,3 +6,29 @@
 
 ## 2. Project Burndown Graph - Sprint 2:
 ![Burndown-Graph](https://github.com/user-attachments/assets/2008896b-a64c-47a0-9464-f870a3cb040f)
+
+
+
+## 3. Sprint Review and Reflection
+### 3.1. Sprint 1 Review Summary:
+
+---
+
+### 3.2. Stakeholder Feedback and How It Was Addressed
+
+---
+### 3.3. Sprint Retrospective:
+**What went well**
+1. 
+2. 
+
+**What didn’t**
+1. 
+2. 
+
+**Actions**
+1. 
+2. 
+
+---
+### 3.4. Adjustments For Next Sprint
