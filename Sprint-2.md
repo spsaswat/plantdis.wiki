@@ -1,5 +1,5 @@
 ## 1. Meeting Records of Sprint 2
 
-### [week 7 meeting](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+### [week 7 meetings](https://docs.google.com/document/d/1lDorZ64sdyOiFM2GMYnyUAXW7dOK64LcrMK6ZDxmRtQ/edit?usp=sharing)
 
-### [week 8 meeting](https://docs.google.com/document/d/1iiNTCHGYrtTQGPoVVlmn9m8kUt5fiPaV/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
+### [week 8 meetings](https://docs.google.com/document/d/1N9dED7lpBKDFz9CoX-8Aj2cl-tjPhooF/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
