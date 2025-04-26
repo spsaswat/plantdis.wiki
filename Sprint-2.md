@@ -17,18 +17,15 @@
 ### 3.2. Stakeholder Feedback and How It Was Addressed
 
 ---
-### 3.3. Sprint Retrospective:
+### 3.3. Sprint Retrospective
 **What went well**
-1. 
-2. 
+
 
 **What didn’t**
-1. 
-2. 
+
 
 **Actions**
-1. 
-2. 
+
 
 ---
 ### 3.4. Adjustments For Next Sprint
