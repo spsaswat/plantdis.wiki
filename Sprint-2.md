@@ -5,8 +5,7 @@
 ### [week 8 meetings](https://docs.google.com/document/d/1N9dED7lpBKDFz9CoX-8Aj2cl-tjPhooF/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
 
 ## 2. Project Burndown Graph - Sprint 2:
-![Burndown-Graph](https://github.com/user-attachments/assets/2008896b-a64c-47a0-9464-f870a3cb040f)
-
+![Burndown-Graph](https://github.com/user-attachments/assets/05917a7d-8118-4ecd-93d3-3899aae8da72)
 
 
 ## 3. Sprint Review and Reflection
