@@ -32,10 +32,10 @@ Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentatio
 ---
 
 
-## Project Introduction
+## 1.Project Introduction
 PlantDis is an innovative mobile application designed to accurately diagnose plant diseases through advanced machine learning and computer vision techniques. By capturing and analyzing images of plant leaves, users can quickly identify diseases and receive reliable, actionable recommendations. This application aims to empower farmers, gardeners, and agricultural researchers by providing swift and precise diagnostic results, thereby enhancing productivity and plant health management. PlantDis is proudly developed with support from the **Australian Plant Phenomics Network (APPN)** and benefits from the academic and research expertise provided by **The Australian National University (ANU)**.
 
-## Project Vision
+## 2.Project Vision
 _For_ farmers, gardeners, and agricultural researchers <br>
 _Who_ need fast and accurate plant disease diagnosis to enhance crop health and productivity <br>
 _The_ PlantDis _is a_ mobile application for plant disease identification <br>
@@ -54,7 +54,7 @@ _Our product_ offers image-based, scientifically validated results supported by 
 <br> <hr>
 
 
-## Technologies Overview
+## 3.Technologies Overview
 
 ### 3.1 Segmentation, Detection Model and Transfer Learning
 - **Pre-trained Segmentation Model**: Segment-Anything (SAM), Fast-SAM, Mask R-CNN (testing and training still in progress).
@@ -77,7 +77,7 @@ _Our product_ offers image-based, scientifically validated results supported by 
 <br> <hr>
 
 
-## Team Members and Responsibilities
+## 4.Team Members and Responsibilities
 Role/Sub-team allocations for each team member:
 
 | UID   |  Name  |   Role/Sub-team |
@@ -99,7 +99,7 @@ Key area(s) of responsibilities for each sub-team: <br>
 <br> <hr>
 
 
-## Application Description
+## 5.Application Description
 
 The PlantDis application is an innovative mobile tool designed to facilitate the rapid and convenient diagnosis of plant leaf health. Developed with the support of the Australian Plant Phenomics Network (APPN), this project builds upon the extensive expertise of the Plant Phenomics Group at the Australian National University (ANU). By utilizing advanced machine learning techniques, the app enables users to capture leaf images and receive immediate, accurate diagnostic results, providing valuable insights into the health status of plants.
 
@@ -110,7 +110,7 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 
 <br> <hr>
 
-## Core Features
+## 6.Core Features
 
 ### 6.1 Login & Registration
 - **Firebase Authentication** used for user sign-in and registration.
@@ -131,7 +131,7 @@ The PlantDis app aligns with the APPN's mission to support groundbreaking resear
 
 <br> <hr>
 
-## User Stories, Personas, and Scenarios
+## 7.User Stories, Personas, and Scenarios
 This section presents use stories, user personas, and practical scenarios to illustrate how our application can be effectively utilized in real-world contexts.
 <br>
 <br>
@@ -143,12 +143,12 @@ This section presents use stories, user personas, and practical scenarios to ill
 
 <br> <hr>
 
-## Product Backlog
+## 8.Product Backlog
 Our [Product Backlog](https://github.com/users/spsaswat/projects/3) outlines all planned features, technical tasks, and user stories. It is maintained via GitHub Project Board with clearly prioritized items, story points, and progress tracking.
 
 <br> <hr>
 
-## Milestone Timeline
+## 9.Milestone Timeline
 The [Milestones](https://github.com/spsaswat/plantdis/milestones) define major delivery targets across the project lifecycle. Each milestone reflects sprint goals and key deliverables, ensuring timely progress evaluation.
 
 Milestone 1 – Data Annotation
@@ -156,7 +156,7 @@ Milestone 1 – Data Annotation
 
 <br> <hr>
 
-## Sprints 
+## 10.Sprints 
 This section contains sprint summaries, key accomplishments, blockers, and goals for each sprint phase.
 
 [Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1): Covers early planning, stakeholder engagement, and technical groundwork.
@@ -167,7 +167,7 @@ _→ Add links Sprint 3 once they are ready._
 
 <br> <hr>
 
-## Meeting Records
+## 11.Meeting Records
 Meeting notes are documented weekly to capture key discussions, stakeholder feedback, and assigned actions. This ensures transparency, accountability, and alignment with project goals.
 
 [week 3 meetings](https://docs.google.com/document/d/1Vov19CUXsm4HVIbiS_1MgmH3hJE-PGuJ/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
