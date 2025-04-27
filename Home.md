@@ -5,31 +5,6 @@ Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentatio
 
 ## Project Overview
 
-1. [Project Introduction](#project-introduction)
-2. [Project Vision](#project-vision)
-3. [Technologies Overview](#technologies-overview)
-4. [Team Members and Responsibilities](#team-members-and-responsibilities)
-
-## Application Design
-
-5. [Application Description](#application-description)
-6. [Core Features](#core-features)
-7. [User Stories, Personas, and Scenarios](#user-stories-personas-and-scenarios)
-
-## Planning & Execution
-
-8. [Product Backlog](#product-backlog)  
-9. [Milestone Timeline](#milestone-timeline)  
-
-##  Sprint Retrospectives
-
-10. [Sprints](#sprints)
-
-## Meeting Minutes
-
-11. [Meeting Records](#meeting-records)
-
----
 | Section | Contents |
 |:--------|:---------|
 | **Project Overview** | 1. [Project Introduction](#project-introduction)<br>2. [Project Vision](#project-vision)<br>3. [Technologies Overview](#technologies-overview)<br>4. [Team Members and Responsibilities](#team-members-and-responsibilities) |
