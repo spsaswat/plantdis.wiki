@@ -30,24 +30,20 @@ Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentatio
 11. [Meeting Records](#meeting-records)
 
 ---
-| Section | Contents |
-|:--------|:---------|
-| **Project Overview** | |
-|  • | [Project Introduction](#project-introduction) |
-|  • | [Project Vision](#project-vision) |
-|  • | [Technologies Overview](#technologies-overview) |
-|  • | [Team Members and Responsibilities](#team-members-and-responsibilities) |
-| **Application Design** | |
-|  • | [Application Description](#application-description) |
-|  • | [Core Features](#core-features) |
-|  • | [User Stories, Personas, and Scenarios](#user-stories-personas-and-scenarios) |
-| **Planning & Execution** | |
-|  • | [Product Backlog](#product-backlog) |
-|  • | [Milestone Timeline](#milestone-timeline) |
-| **Sprint Retrospectives** | |
-|  • | [Sprints](#sprints) |
-| **Meeting Minutes** | |
-|  • | [Meeting Records](#meeting-records) |
+| # | Section | Contents |
+|:-:|:--------|:---------|
+| 1 | Project Overview | [Project Introduction](#project-introduction) |
+| 2 | Project Overview | [Project Vision](#project-vision) |
+| 3 | Project Overview | [Technologies Overview](#technologies-overview) |
+| 4 | Project Overview | [Team Members and Responsibilities](#team-members-and-responsibilities) |
+| 5 | Application Design | [Application Description](#application-description) |
+| 6 | Application Design | [Core Features](#core-features) |
+| 7 | Application Design | [User Stories, Personas, and Scenarios](#user-stories-personas-and-scenarios) |
+| 8 | Planning & Execution | [Product Backlog](#product-backlog) |
+| 9 | Planning & Execution | [Milestone Timeline](#milestone-timeline) |
+|10 | Sprint Retrospectives | [Sprints](#sprints) |
+|11 | Meeting Minutes | [Meeting Records](#meeting-records) |
+
 ---
 
 ## 1. Project Introduction
