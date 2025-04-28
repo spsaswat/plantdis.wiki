@@ -6,20 +6,21 @@
 <h2>Goals</h2>
 <ul>
 <li>
-<p>Review Sprint 1 feedback from tutor</p>
+<p>Refine user stories, label issues, and assign tasks to team members.</p>
 </li>
 <li>
-<p>Fix identified issues in project documentation and planning</p>
+<p>Create a project wiki and plan the Sprint 1 burndown chart.</p>
 </li>
 <li>
-<p>Clarify task allocations for Sprint 2 based on client meeting</p>
+<p>Discuss feature feasibility with the client and explore solutions to technical issues.</p>
 </li>
 </ul>
 <h2>Discussion Topics</h2>
 
 Time | Item | Presenter | Notes
 -- | -- | -- | --
-Start of the Day Team Meeting(10:30–11:00) | 1. Prepare for Sprint 1 review2. Organize commit history, risk lists, and branch records | Team | - Reviewed project status to prepare for tutor review
+Start of the Day Team Meeting(10:30–11:00) | 1. Prepare for wiki<br>2. discuss the sprint 1 burndown chart | Team | - All members aligned on preparation requirements for tutor and client discussions
+
 Tutor Sprint 1 Review Feedback(12:30–13:00) | 1.Modify the user stories<br>2. Label the issues, enabling multiple filter conditions<br>3. Create a project wiki, which should include User Stories, Personas<br>4. Draw the burndown graph for sprint 1 (bonus) | Team & Sasha Pak (Tutor) | Sprint 1 review feedback (provided by Tutor Sasha Pak): - Change the current Project Vision based on the template (fixed). - Check how many roles should we have in the User Stories and make modifications (fixed). - Some Personas have challenges and some don’t (fixed). - Suggestions for setting the project manager and the team leader (Not Required). - Add risks to the issues. 
 Client Meeting(13:30-14:00) | 1. Discussed about what features we could implement and what we couldn’t:<br>&nbsp;&nbsp;* Couldn’t implement Apple sign-in as it integrating the app with the Apple API requires a developer account which isn’t free of cost.<br>&nbsp;&nbsp;* Some of the images didn’t have any mask files associated with them, so couldn’t mask the leaves.<br>&nbsp;&nbsp;* The segmentation method used to segment the leaves from the background was not able to perform well with some Corn dataset folders, adding the comments and exploring other tools to complete it.<br>2.Discussed some possible fixed to some of the issues we encountered.<br>3. Made sure everyone in the team has a task assigned to them via GitHub.
 End of the Day Team Meeting(16:30–17:00) | 1. Discuss Sprint 1 feedback2. Confirm Sprint 2 tasks | Team | - Finalized fixes for Sprint 1 feedback- Discussed and confirmed individual Sprint 2 assignments
