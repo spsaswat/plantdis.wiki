@@ -20,7 +20,7 @@ Time | Item | Presenter | Notes
 -- | -- | -- | --
 Start of the Day Team Meeting (10:00–10:30) | 1. Confirmed current progress2. Finalized preparation points for meetings later in the day | Team | All members aligned on preparation requirements for tutor and client discussions
 Tutor Meeting (12:30–13:00) | 1. Sprint 1 assessment results2. Key feedback regarding GitHub issue quality3. Project status check and milestone coverage4. Review of Sprint 2 goals and task division5. Individual progress sharing and collaboration dynamics | Team & Sasha Pak (Tutor) | 1. Improve GitHub issue documentation: issues must be team-generated, clear, consistent, and actionable2. Refine Sprint 2 task assignments based on feedback3. Address current individual blockers collaboratively
-Client Meeting (14:00–14:30) | Milestone Status | Team, Saswat Panda (Client), Ming Dao (Client), Yash Srivastava (Client’s Coworker) | Sprint 2 Target Milestones: M1, M2, M5, M6Deferred Milestones to Sprint 3: M3, M4
+Client Meeting (14:00–14:30) | Milestone Status  (details below) | Team, Saswat Panda (Client), Ming Dao (Client), Yash Srivastava (Client’s Coworker) | Sprint 2 Target Milestones: M1, M2, M5, M6Deferred Milestones to Sprint 3: M3, M4
 End of the Day Team Meeting (16:30–17:00) | 1. Key points and feedback from tutor and client meetings2. GitHub Wiki page updates3. Reassign and prioritize issues for Sprint 2 | Team |  
 <h2>Feedback</h2>
 <ul>
