@@ -158,7 +158,7 @@ Meeting notes are documented weekly to capture key discussions, stakeholder feed
 
 [week 4 meetings](https://docs.google.com/document/d/1iiNTCHGYrtTQGPoVVlmn9m8kUt5fiPaV/edit?usp=share_link&ouid=103500761673592235004&rtpof=true&sd=true)
 
-[week 5 meetings](https://docs.google.com/document/d/1mcUJQRNXtVfuR12yoShdeVeoEe76KZY3/edit?usp=sharing&ouid=103500761673592235004&rtpof=true&sd=true)
+[week 5 meetings](https://github.com/spsaswat/plantdis/wiki/Week-5-Meetings-Summary)
 
 [week 6 meetings](https://github.com/spsaswat/plantdis/wiki/Week-6-Meetings-Summary)
 
