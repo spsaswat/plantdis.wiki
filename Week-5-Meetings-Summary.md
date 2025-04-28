@@ -26,19 +26,19 @@ End of the Day Team Meeting(16:30–17:00) | 1. Summarized today’s meeting wit
 <h2>Action Items</h2>
 <ul>
 <li>
-<p>Update the Project Vision to align with the template.</p>
+<p>Modify user stories based on tutor feedback.</p>
 </li>
 <li>
-<p>Modify User Stories to ensure appropriate role coverage.</p>
+<p>Label GitHub issues to enable multiple filter conditions.</p>
 </li>
 <li>
-<p>Add challenges to all Personas.</p>
+<p>Build and populate the project wiki (User Stories, Personas).</p>
 </li>
 <li>
-<p>Add identified risks to GitHub issue tracking.</p>
+<p>Draw and update the Sprint 1 burndown chart.</p>
 </li>
 <li>
-<p>Start executing the Sprint 2 allocated tasks based on sub-team assignments.</p>
+<p>Explore better segmentation methods for the corn dataset.</p>
 </li>
 </ul>
 <h2>Decisions/Feedback</h2>
