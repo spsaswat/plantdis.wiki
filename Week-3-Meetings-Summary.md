@@ -73,7 +73,7 @@
 </li>
 </ul>
 
-<h2>Sprint 1 Task Allocations</h2>
+<h2> Task Allocations</h2>
 
 <table>
 <thead>
