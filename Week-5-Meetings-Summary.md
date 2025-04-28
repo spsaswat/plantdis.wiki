@@ -44,24 +44,55 @@ End of the Day Team Meeting(16:30–17:00) | 1. Summarized today’s meeting wit
 <h2>Decisions/Feedback</h2>
 <ul>
 <li>
-<p>Setting a Project Manager and Team Leader is not required at this stage.</p>
+<p>Modify user stories and label GitHub issues to improve task tracking and filtering.</p>
 </li>
 <li>
-<p>Focus on integrating risk management into issue tracking.</p>
+<p>Create and populate a project wiki, including User Stories and Personas, to enhance documentation.</p>
 </li>
 <li>
-<p>Sprint 2 work assignments clearly distributed among members.</p>
+<p>Drawing the Sprint 1 burndown graph is encouraged to better visualize project progress.</p>
+</li>
+<li>
+<p>Feature limitations (e.g., Apple sign-in) were clarified and alternative approaches will be explored.</p>
+</li>
+<li>
+<p>Each team member has been assigned tasks via GitHub to ensure clear accountability.</p>
+</li>
+<li>
+<p>Ongoing technical challenges (e.g., segmentation issues) require further investigation and tool exploration.</p>
 </li>
 </ul>
-<h2>Sprint 2 Task Allocations</h2>
 
-Sub-team | Member(s) | Task
--- | -- | --
-ML/CV Model Sub-team | Zezhou Wang | Re-train detection model for plant leaf diseases
-ML/CV Model Sub-team | Haoxiang Wang & Xiaoyu Li | Explore Mask R-CNN mobile compatibility and prepare mobile format
-Data Management Sub-team | Runfeng Li & Yuqian Zhang | Continue data labeling of top-down plant images using SAM
-Full-stack Development Sub-team | Yifan Jiang | Update and optimize Q&A interface for faster response
-Full-stack Development Sub-team | Jinwen Wu | Design and implement a new Q&A page in Flutter
-Full-stack Development Sub-team | Srikanth Polisetty | Flutter-Firebase connection for image and user data storage
+<h2>Sprint 1 Task Allocations</h2>
 
-</div></div>
+<table>
+<thead>
+<tr>
+<th>Sub-team</th>
+<th>Member(s)</th>
+<th>Task</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Documentation & Planning Sub-team</td>
+<td>All Members</td>
+<td>Modify user stories, label issues, and create project wiki</td>
+</tr>
+<tr>
+<td>Data Management Sub-team</td>
+<td>Runfeng Li, Yuqian Zhang</td>
+<td>Identify missing mask files and support data completion</td>
+</tr>
+<tr>
+<td>ML/CV Exploration Sub-team</td>
+<td>Zezhou Wang, Haoxiang Wang</td>
+<td>Explore better segmentation methods for corn datasets</td>
+</tr>
+<tr>
+<td>Full-stack Coordination Sub-team</td>
+<td>Srikanth Polisetty, Yifan Jiang, Jinwen Wu, Xiaoyu Li</td>
+<td>Organize GitHub issues, set up project wiki structure, and manage task assignments</td>
+</tr>
+</tbody>
+</table>
