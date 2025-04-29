@@ -14,11 +14,10 @@
 | Sprint 2 | 14                | 14                     | 100%            |
 
 ## 2.3 Sprint Velocity Trend
-![Velocity Trend](https://github.com/user-attachments/assets/e5f9d554-4b89-4a15-abf4-427e4d1bbe1b)
-
+![image](https://github.com/user-attachments/assets/de80abfd-c63d-4edf-8a69-27f3ff1eeff8)
 
 The average velocity for Sprint 1 and Sprint 2 is:
-$(9 + 12) / 2 = 10.5$
+$(9 + 14) / 2 = 11.5$
 
 
 ## 3. Sprint 2 Review and Reflection
