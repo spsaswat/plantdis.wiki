@@ -155,7 +155,7 @@ This section contains sprint summaries, key accomplishments, blockers, and goals
 
 [Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1): Covers early planning, stakeholder engagement, and technical groundwork.
 
-[Sprint 2](https://github.com/spsaswat/plantdis/wiki/Sprint-2)
+[Sprint 2](https://github.com/spsaswat/plantdis/wiki/Sprint-2): Completed the core app functionalities and trained the machine learning model, laying the groundwork for refinement and integration in Sprint 3
 
 _→ Add links Sprint 3 once they are ready._
 
