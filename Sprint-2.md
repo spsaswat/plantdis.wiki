@@ -18,7 +18,7 @@
 **Average Velocity**
 
 The average velocity for Sprint 1 and Sprint 2 is:
-$(9 + 14) / 2 = 11.5$
+$(9 + 12) / 2 = 10.5$
 
 
 ## 3. Sprint 2 Review and Reflection
