@@ -31,7 +31,8 @@ $(9 + 14) / 2 = 11.5$
 ---
 ### 3.3. Sprint Retrospective
 **What went well**<br>1.High Milestone Achievement Rates
-M1,M2,M3,M6 are completely finished.
+M1,M2,M3,M6 are completely finished.<br>2.Responsiveness to Challenges
+The team quickly identified and addressed blockers such as the GPU detection issue on APPN equipment, ensuring technical problems were escalated and action plans were formed without significant delays.<br>3.
 
 
 **What didn’t**
