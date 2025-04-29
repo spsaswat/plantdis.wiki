@@ -143,7 +143,7 @@ Milestone | Title | Status
 M1 | Data Annotation and Collection | ~100%
 M2 | Detection Model | ~100%
 M3 | Segmentation Model | ~100%
-M4 | Flutter-Model Integration | ~100% 
+M4 | Flutter-Model Integration | ~75% 
 M5 | UI/UX Design | ~80%
 M6 | Flutter-Firebase Integration | ~100%
 
