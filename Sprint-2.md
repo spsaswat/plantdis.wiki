@@ -45,3 +45,19 @@ Despite technical challenges, the team successfully prepared and presented demos
 
 ---
 ### 3.4. Adjustments For Next Sprint
+Based on the execution and review of the current Sprint, where we completed mobile segmentation model testing, API integration, and optimization of the Q&A interface, our team conducted a comprehensive analysis and formulated the following adjustments and improvement strategies to guide the next Sprint:
+
+**System Integration and Mobile Deployment Plan**:
+As the next major goal is to integrate the segmentation and detection systems and deploy them on mobile platforms, we will set up a detailed integration and deployment plan. This plan will outline system interface definitions, model conversion workflows, performance benchmarks, and device compatibility requirements, ensuring smooth and efficient integration.
+
+**Optimization of LLM-Based Analysis**:
+To enhance the functionality of generating analysis results based on uploaded images, we will focus on optimizing the LLM (Large Language Model) interaction. Specific improvements include fine-tuning prompts, improving the relevance and interpretability of outputs, and implementing fallback mechanisms for uncertain cases.
+
+**Mobile-Specific Testing Expansion**:
+Building upon the initial mobile testing in the last Sprint, we will expand the testing scope to cover the newly integrated segmentation and detection functionalities. Comprehensive device testing, stress testing, and real-world usage simulations will be introduced to identify edge cases and optimize user experience.
+
+**Automation of Image-to-Analysis Workflow**:
+To streamline user interaction, we will design and implement an automatic pipeline where users can upload an image and directly receive system-generated analysis results. This pipeline will include automatic image preprocessing, result generation, and user-friendly output formatting.
+
+**Continuous Documentation and Review Mechanism**:
+To ensure sustainable development and efficient team collaboration, we will enhance the documentation process by introducing regular documentation review sessions. Each major feature or module update must be accompanied by corresponding technical documentation updates.
