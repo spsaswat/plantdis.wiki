@@ -33,9 +33,9 @@ Saswat mentioned that UI/UX was a little bit behind last week, and the full stac
 ---
 ### 3.3. Sprint Retrospective
 **What went well**<br>1.High Milestone Achievement Rates
-M1,M2,M3,M6 are completely finished.<br>2.Responsiveness to Challenges
-The team quickly identified and addressed blockers such as the GPU detection issue on APPN equipment, ensuring technical problems were escalated and action plans were formed without significant delays.<br>3.
-
+:M1,M2,M3,M6 are completely finished.<br>2.Responsiveness to Challenges:
+The team quickly identified and addressed blockers such as the GPU detection issue on APPN equipment, ensuring technical problems were escalated and action plans were formed without significant delays.<br>3.Successful Demo Preparation and Delivery:
+Despite technical challenges, the team successfully prepared and presented demos to the client, showcasing tangible outcomes like the mobile UI, segmentation model, and detection model with high accuracy (98%).
 
 **What didn’t**
 
