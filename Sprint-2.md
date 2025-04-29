@@ -31,6 +31,7 @@ $(9 + 14) / 2 = 11.5$
 ---
 ### 3.3. Sprint Retrospective
 **What went well**<br>1.High Milestone Achievement Rates
+M1,M2,M3,M6 are completely finished.
 
 
 **What didn’t**
