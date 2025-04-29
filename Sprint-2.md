@@ -5,7 +5,7 @@
 ### [week 8 meetings](https://github.com/spsaswat/plantdis/wiki/Week-8-Meetings-Summary)
 
 ## 2. Project Burndown Graph - Sprint 2:
-![Burndown-Graph](https://github.com/user-attachments/assets/05917a7d-8118-4ecd-93d3-3899aae8da72)
+![Burndown-Graph](https://github.com/user-attachments/assets/8c484e30-f473-4f1d-ac69-b8e7bd2c1c27)
 
 
 ## 3. Sprint Review and Reflection
