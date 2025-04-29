@@ -139,7 +139,7 @@ Milestone 1 – Data Annotation
 → [See detailed process here](https://github.com/spsaswat/plantdis/wiki/Data-Annotation-Process)
 
 Milestone | Title | Status
--- | -- | -- | --
+-- | -- | -- 
 M1 | Data Annotation and Collection | ~100%
 M2 | Detection Model | ~100%
 M3 | Segmentation Model | ~100%
