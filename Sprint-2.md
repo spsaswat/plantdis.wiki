@@ -30,7 +30,8 @@ $(9 + 14) / 2 = 11.5$
 
 ---
 ### 3.3. Sprint Retrospective
-**What went well**
+**What went well**<br>1.High Milestone Achievement Rates<br>
+Critical milestones like Data Annotation (M1), Detection Model (M2), UI/UX Design (M5), and Flutter-Firebase Integration (M6) reached over 75% completion by the end of Sprint 2, indicating strong overall project momentum.
 
 
 **What didn’t**
