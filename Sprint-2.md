@@ -13,6 +13,11 @@
 | Sprint 1 | 9                | 9                     | 100%            |
 | Sprint 2 | 14                | 14                     | 100%            |
 
+## 2.3 Velocity Trend
+![Velocity Trend](https://github.com/user-attachments/assets/4c327486-317e-46bd-ae04-368cf1bc8489)
+
+
+
 ## 3. Sprint Review and Reflection
 ### 3.1. Sprint 1 Review Summary:
 
