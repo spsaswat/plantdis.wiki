@@ -4,9 +4,14 @@
 
 ### [week 8 meetings](https://github.com/spsaswat/plantdis/wiki/Week-8-Meetings-Summary)
 
-## 2. Project Burndown Graph - Sprint 2:
+## 2.1 Project Burndown Graph - Sprint 2:
 ![Burndown-Graph](https://github.com/user-attachments/assets/8c484e30-f473-4f1d-ac69-b8e7bd2c1c27)
+## 2.2 Historical Sprint Velocity Data
 
+| Sprint   | Plan Story Points | Complete Story Points | Completion Rate |
+|----------|-------------------|------------------------|-----------------|
+| Sprint 1 | 9                | 9                     | 100%            |
+| Sprint 2 | 14                | 14                     | 100%            |
 
 ## 3. Sprint Review and Reflection
 ### 3.1. Sprint 1 Review Summary:
