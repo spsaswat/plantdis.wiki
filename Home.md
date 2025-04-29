@@ -138,6 +138,16 @@ The [Milestones](https://github.com/spsaswat/plantdis/milestones) define major d
 Milestone 1 – Data Annotation
 → [See detailed process here](https://github.com/spsaswat/plantdis/wiki/Data-Annotation-Process)
 
+Milestone | Title | Status
+-- | -- | -- | --
+M1 | Data Annotation and Collection | ~100%
+M2 | Detection Model | ~100%
+M3 | Segmentation Model | ~100%
+M4 | Flutter-Model Integration | ~100% 
+M5 | UI/UX Design | ~80%
+M6 | Flutter-Firebase Integration | ~100%
+
+
 <br> <hr>
 
 ## Sprints 
