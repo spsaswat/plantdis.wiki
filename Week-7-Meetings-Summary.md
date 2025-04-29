@@ -42,7 +42,7 @@ M1 | Data Annotation and Collection | 90% | Near completion
 M2 | Detection Model | 90% | Accuracy: 98%Current data split: 75%/15%/10%→ Aim for: 70%/15%/15%
 M3 | Segmentation Model | 60% | Expected to continue in Sprint 3Begin considering Flutter integration
 M4 | Flutter-Model Integration | ~55% |  
-M5 | UI/UX Design | ~95% | Almost complete
+M5 | UI/UX Design | ~80% | Almost complete
 M6 | Flutter-Firebase Integration | 90% | Minor bug fixes remaining
 
 </div></div>
