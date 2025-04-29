@@ -15,7 +15,7 @@
 
 ## 2.3 Sprint Velocity Trend
 ![Velocity Trend](https://github.com/user-attachments/assets/4c327486-317e-46bd-ae04-368cf1bc8489)
-** Average Velocity **
+**Average Velocity**
 
 The average velocity for Sprint 1 and Sprint 2 is:
 $(9 + 14) / 2 = 11.5$
