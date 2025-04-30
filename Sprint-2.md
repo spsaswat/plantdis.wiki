@@ -40,7 +40,8 @@ Overall, the experience of Sprint 2 reinforced the importance of pragmatic plann
 
 ### 3.2. Stakeholder Feedback and How It Was Addressed
 The clients, Saswat and Ming, expressed high satisfaction with the team's overall performance in Sprint-2, highlighting the excellent collaboration between different sub-teams. He noted that tasks were completed efficiently and on time, with communication and coordination being both prompt and effective. They look forward to continued collaboration in future sprints, commending the team’s strong teamwork and dedication.
-Saswat mentioned that UI/UX was a little bit behind last week, and the full stack development sub-team quickly realized it and accelerated the pace, finishing it within this week; for retrained detection model, mobilenetv2, Saswat said that it can be trained and tested with different train/validation/test dataset split, the machine learning sub-team trained the model with new split percentage (70%/15%/15%), and achieved higher testing accuracy, 98.4%, compared to previous 98.1%.
+
+Saswat mentioned that UI/UX was a little bit behind last week, and the full stack development sub-team quickly realized it and accelerated the pace, finishing it within this week; for retrained detection model, mobilenetv2, Saswat said that it can be trained and tested with different train/validation/test dataset split, the machine learning sub-team trained the model with new split percentage (70%/15%/15%), and achieved higher testing accuracy, 98.59%, compared to previous 98.2%.
 
 ---
 ### 3.3. Sprint Retrospective
