@@ -24,23 +24,6 @@
 - Improve coordination between sub-teams  
 - Expand mobile testing coverage and automate image-to-analysis workflow  
 
-## 3.2 Sprint Retrospective
-
-**What went well**
-1. **High Milestone Achievement Rates**: M1, M2, M3, and M6 are completely finished.  
-2. **Responsiveness to Challenges**: The team quickly identified and addressed blockers such as the GPU detection issue on APPN equipment, ensuring technical problems were escalated and action plans were formed without significant delays.  
-3. **Successful Demo Preparation and Delivery**: Despite technical challenges, the team successfully prepared and presented demos to the client, showcasing tangible outcomes like the mobile UI, segmentation model, and detection model with high accuracy (98%).
-
-**What didn’t go well**
-- **Version control issues**: A pull request included over 5,000 unnecessary files due to an improperly configured `.gitignore`, causing confusion and delaying reviews.  
-- **Code integration challenges**: Merging branches from different sub-teams led to conflicts, slowing development and highlighting the need for better coordination.  
-- **Client concerns over implementation pace**: The client expressed dissatisfaction with the initial slow progress on Gemini integration and fine-tuning, though the team regained momentum and addressed these concerns effectively.
-
-**Actions**
-- In each meeting, review version control practices and task progress: Discuss issues with commits, pull requests, or implementation delays, and adjust guidelines or plans accordingly.  
-- Increase communication between sub-teams: Encourage members to share their current work focuses, branch statuses, and challenges to enhance mutual understanding and reduce integration issues.  
-- Provide timely support and clarifications: Address technical or client-related challenges promptly in meetings or through direct communication to maintain alignment and pace.
-
 ## Final Feedback Summary
 
 The team successfully achieved key Sprint 2 milestones and delivered high-quality demos, including a detection model with 98% accuracy.  
