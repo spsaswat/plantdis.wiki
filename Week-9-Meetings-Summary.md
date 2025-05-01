@@ -2,8 +2,7 @@
 **Apr 29, 2025**
 
 ## Participants
-**Srikanth Polisetty, Zezhou Wang, Runfeng Li, Yifan Jiang, Haoxiang Wang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Saswat Panda (Client), Ming Dao (Client), Yash Srivastava (Client’s Coworker)**
-
+**Srikanth Polisetty, Zezhou Wang, Runfeng Li, Yifan Jiang, Haoxiang Wang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Saswat Panda (Client)**
 ## Goals
 - Cross-check progress across sub-teams and prepare visual demos for tutor feedback  
 - Present mobile UI, segmentation and detection model demos, and key results  
@@ -15,8 +14,8 @@
 
 | Time | Item | Presenter | Notes |
 |------|------|-----------|-------|
-| **Start of the Day Team Meeting (10:30–11:00)** | 1. Cross-check sub-team progress and demo readiness<br>2. Address technical issues with APPN equipment<br>3. Coordinate mobile platform preparation | Team | - Team aligned on current status and demo readiness<br>- APPN office equipment had GPU detection issues affecting data labeling, prompt action was taken to resolve this<br>- Mobile UI, segmentation, and detection model demos were finalized for review |
-| **Tutor Meeting (12:30–14:00)** | 1. Sprint 2 Review with tutor<br>2. Reflect on team-client communication evolution<br>3. Identify communication improvements and technical progress<br>4. Discuss MobileNetV2 retraining and accuracy improvements | Team & Tutor | - Discussed shift from formal to informal communication via Teams<br>- Tutor emphasized the importance of proactive issue reporting and expectation setting<br>- Team shared actions taken on missed deadlines and GPU issues<br>- Reported improvement in detection model accuracy (98.59%) with revised data split (70/15/15) |
+| **Start of the Day Team Meeting (10:30–11:00)** | 1. Review sub-team deliverables and track progress<br>2. Finalize preparation for tutor demos<br>3. Identify blockers and assign quick resolution tasks | Team | - Sub-teams completed mobile UI, segmentation, and detection model components<br>- GPU detection problem on APPN machine blocked local data labeling; assigned urgent resolution task<br>- Prepared slides and interactive demos for tutor feedback session |
+| **Tutor Meeting (12:30–14:00)** | 1. Present Sprint 2 results and visual demos<br>2. Discuss model accuracy improvements<br>3. Reflect on UI/UX delays and recovery<br>4. Receive tutor feedback on communication and delivery practices | Team & Tutor | - Showcased detection model retrained with 70/15/15 split, achieving 98.59% test accuracy (up from 98.2%)<br>- Tutor praised inter-subteam coordination and agility in addressing issues<br>- Full-stack team responded quickly to UI/UX backlog and completed deliverables on time<br>- Tutor emphasized continuing strong transparency and suggested refining delivery estimations in future sprints |
 | **End of the Day Team Meeting (16:30–17:00)** | 1. Assign issues and sub-tasks based on Sprint retrospective<br>2. Review version control challenges<br>3. Plan integration and testing for next Sprint | Team | - Version control problems with large pull request due to `.gitignore` misconfig<br>- Code integration issues noted; better coordination needed<br>- Finalized next steps for model integration and mobile deployment |
 
 ## Action Items
@@ -26,18 +25,38 @@
 - Improve coordination between sub-teams  
 - Expand mobile testing coverage and automate image-to-analysis workflow  
 
-## 3.1 Sprint 2 Review Summary
-During the Sprint 2 Review, our mentor asked us to reflect on the communication dynamics between the team and the client. In the early stages of the project, communication was primarily conducted through formal regular meetings, usually led by the mentor or supervisor. As trust was established and the project progressed, we transitioned to more direct and informal communication methods. During the regular weekly meetings, we first held a full-team meeting to track overall project progress, followed by sub-team check-ins with the client. In addition to scheduled meetings, we also used a messaging platform (Microsoft Teams) to quickly clarify issues when needed.
+## 3.2 Sprint Retrospective
 
-Throughout Sprint 2, we encountered few communication challenges. However, when it became clear that we would not be able to meet some of the initial deadlines, we proactively explained the situation to the client in a timely manner. We provided clear reasons, such as unforeseen technical challenges and the need to maintain the quality of deliverables rather than rushing incomplete work. The client responded with understanding and appreciated the transparency and professionalism of our communication. We also added new issues as appropriate, and when a problem arose related to the model GPU required for data collection, we promptly visited the office to resolve it.
+**What went well**
+1. **High Milestone Achievement Rates**: M1, M2, M3, and M6 are completely finished.  
+2. **Responsiveness to Challenges**: The team quickly identified and addressed blockers such as the GPU detection issue on APPN equipment, ensuring technical problems were escalated and action plans were formed without significant delays.  
+3. **Successful Demo Preparation and Delivery**: Despite technical challenges, the team successfully prepared and presented demos to the client, showcasing tangible outcomes like the mobile UI, segmentation model, and detection model with high accuracy (98%).
 
-The tutor also encouraged us to reflect on how we could improve communication and delivery management. Looking back on this experience, we identified several areas for improvement. In future sprints, we aim to:
+**What didn’t go well**
+- **Version control issues**: A pull request included over 5,000 unnecessary files due to an improperly configured `.gitignore`, causing confusion and delaying reviews.  
+- **Code integration challenges**: Merging branches from different sub-teams led to conflicts, slowing development and highlighting the need for better coordination.  
+- **Client concerns over implementation pace**: The client expressed dissatisfaction with the initial slow progress on Gemini integration and fine-tuning, though the team regained momentum and addressed these concerns effectively.
 
-- Perform more thorough task breakdowns and complexity assessments before committing to deliverables.
-- Include buffer time in proposed timelines to account for unforeseen challenges.
-- Set clearer expectations with the client early on regarding the possibility of scope adjustments based on effort estimates.
+**Actions**
+- In each meeting, review version control practices and task progress: Discuss issues with commits, pull requests, or implementation delays, and adjust guidelines or plans accordingly.  
+- Increase communication between sub-teams: Encourage members to share their current work focuses, branch statuses, and challenges to enhance mutual understanding and reduce integration issues.  
+- Provide timely support and clarifications: Address technical or client-related challenges promptly in meetings or through direct communication to maintain alignment and pace.
 
-Overall, the experience of Sprint 2 reinforced the importance of pragmatic planning, transparent communication, and proactive expectation management in maintaining effective client relationships.
+## 3.3 Adjustments For Next Sprint
 
-## 3.2 Stakeholder Feedback and How It Was Addressed
-The clients, Saswat and Ming, expressed a high level of satisfaction with the team's overall performance in Sprint 2, particularly praising the smooth and effective collaboration between various sub-teams. They noted that tasks
+Based on the execution and review of the current Sprint, where we completed mobile segmentation model testing, API integration, and optimization of the Q&A interface, our team conducted a comprehensive analysis and formulated the following adjustments and improvement strategies to guide the next Sprint:
+
+1. **System Integration and Mobile Deployment Plan**  
+   As the next major goal is to integrate the segmentation and detection systems and deploy them on mobile platforms, we will set up a detailed integration and deployment plan. This plan will outline system interface definitions, model conversion workflows, performance benchmarks, and device compatibility requirements, ensuring smooth and efficient integration.
+
+2. **Optimization of LLM-Based Analysis**  
+   To enhance the functionality of generating analysis results based on uploaded images, we will focus on optimizing the LLM (Large Language Model) interaction. Specific improvements include fine-tuning prompts, improving the relevance and interpretability of outputs, and implementing fallback mechanisms for uncertain cases.
+
+3. **Mobile-Specific Testing Expansion**  
+   Building upon the initial mobile testing in the last Sprint, we will expand the testing scope to cover the newly integrated segmentation and detection functionalities. Comprehensive device testing, stress testing, and real-world usage simulations will be introduced to identify edge cases and optimize user experience.
+
+4. **Automation of Image-to-Analysis Workflow**  
+   To streamline user interaction, we will design and implement an automatic pipeline where users can upload an image and directly receive system-generated analysis results. This pipeline will include automatic image preprocessing, result generation, and user-friendly output formatting.
+
+5. **Continuous Documentation and Review Mechanism**  
+   To ensure sustainable development and efficient team collaboration, we will enhance the documentation process by introducing regular documentation review sessions. Each major feature or module update must be accompanied by corresponding technical documentation updates.
