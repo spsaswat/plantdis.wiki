@@ -3,7 +3,7 @@
 
 ## Participants
 **Srikanth Polisetty, Zezhou Wang, Runfeng Li, Yifan Jiang, Haoxiang Wang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Saswat Panda (Client)**
-## Goals
+## Goalshttps://github.com/spsaswat/plantdis/wiki/_new
 - Cross-check progress across sub-teams and prepare visual demos for tutor feedback  
 - Present mobile UI, segmentation and detection model demos, and key results  
 - Assign and track tasks and issues through GitHub  
@@ -14,7 +14,7 @@
 
 | Time | Item | Presenter | Notes |
 |------|------|-----------|-------|
-| **Start of the Day Team Meeting (10:30–11:00)** | 1. Review sub-team deliverables and track progress<br>2. Finalize preparation for tutor demos<br>3. Identify blockers and assign quick resolution tasks | Team | - Sub-teams completed mobile UI, segmentation, and detection model components<br>- Prepared  and interactive demos for tutor feedback session |
+| **Start of the Day Team Meeting (10:30–11:00)** | 1. Review sub-team deliverables and track progress<br>2. Finalize preparation for tutor demos<br>3. Identify blockers and assign quick resolution tasks | Team | - Sub-teams completed mobile UI, segmentation, and detection model components<br>- Prepared  and interactive demos for sprint 2 |
 | **Tutor Meeting (12:30–14:00)** | 1. Present Sprint 2 results and visual demos<br>2. Discuss model accuracy improvements<br>3. Reflect on UI/UX delays and recovery<br>4. Receive tutor feedback on communication and delivery practices | Team & Tutor | - Showcased detection model retrained with 70/15/15 split, achieving 98.59% test accuracy (up from 98.2%)<br>- Tutor praised inter-subteam coordination and agility in addressing issues<br>- Full-stack team responded quickly to UI/UX backlog and completed deliverables on time<br>- Tutor emphasized continuing strong transparency and suggested refining delivery estimations in future sprints |
 | **End of the Day Team Meeting (16:30–17:00)** | 1. Assign issues and sub-tasks based on Sprint retrospective<br>2. Review version control challenges<br>3. Plan integration and testing for next Sprint | Team | - Version control problems with large pull request due to `.gitignore` misconfig<br>- Code integration issues noted; better coordination needed<br>- Finalized next steps for model integration and mobile deployment |
 
