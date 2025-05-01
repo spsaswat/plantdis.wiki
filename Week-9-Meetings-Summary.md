@@ -8,7 +8,7 @@
 - Present mobile UI, segmentation and detection model demos, and key results  
 - Assign and track tasks and issues through GitHub  
 - Reflect on and improve team-client communication strategies  
-- Discuss technical progress (e.g., GPU issues, MobileNetV2 model improvement)
+- Discuss technical progress (e.g. MobileNetV2 model improvement)
 
 ## Discussion Topics
 
