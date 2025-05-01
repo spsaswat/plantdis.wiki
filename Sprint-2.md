@@ -52,8 +52,15 @@ Despite technical challenges, the team successfully prepared and presented demos
 
 **What didn’t**
 
+- **Version control issues**: A pull request included over 5,000 unnecessary files due to an improperly configured `.gitignore`, causing confusion and delaying reviews.
+- **Code integration challenges**: Merging branches from different sub-teams led to conflicts, slowing development and highlighting the need for better coordination.
+- **Development delays**: Unforeseen technical issues, such as GPU problems, and a temporary lag in UI/UX development required accelerated efforts.
 
 **Actions**
+
+- In each meeting, review version control practices and task progress: Discuss any issues with commits, pull requests, or development delays, and adjust guidelines or plans accordingly.
+- Increase communication between sub-teams: Encourage members to share their current work focuses, branch statuses, and challenges to enhance mutual understanding and reduce integration issues.
+- Provide timely support and clarifications: When issues arise, such as technical challenges or resource constraints, address them promptly in meetings or through direct communication.
 
 
 ---
