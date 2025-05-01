@@ -19,7 +19,6 @@
 | **End of the Day Team Meeting (16:30–17:00)** | 1. Assign issues and sub-tasks based on Sprint retrospective<br>2. Review version control challenges<br>3. Plan integration and testing for next Sprint | Team | - Version control problems with large pull request due to `.gitignore` misconfig<br>- Code integration issues noted; better coordination needed<br>- Finalized next steps for model integration and mobile deployment |
 
 ## Action Items
-- Resolve GPU detection issue on APPN equipment  
 - Prepare mobile deployment plan and integration steps  
 - Review Git versioning practices and prevent large PR errors  
 - Improve coordination between sub-teams  
