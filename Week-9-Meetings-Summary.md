@@ -2,7 +2,7 @@
 **Apr 29, 2025**
 
 ## Participants
-**Srikanth Polisetty, Zezhou Wang, Runfeng Li, Yifan Jiang, Haoxiang Wang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Saswat Panda (Client), Ming Dao (Client), Yash Srivastava (Client’s Coworker)**
+**Srikanth Polisetty, Zezhou Wang, Runfeng Li, Yifan Jiang, Haoxiang Wang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Saswat Panda (Client)**
 
 ## Goals
 - Cross-check sub-team progress and prepare demos for the client meeting  
