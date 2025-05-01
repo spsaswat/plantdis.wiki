@@ -3,7 +3,7 @@
 
 ## Participants
 **Srikanth Polisetty, Zezhou Wang, Runfeng Li, Yifan Jiang, Haoxiang Wang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Saswat Panda (Client)**
-## Goalshttps://github.com/spsaswat/plantdis/wiki/_new
+## Goals
 - Cross-check progress across sub-teams and prepare visual demos for tutor feedback  
 - Present mobile UI, segmentation and detection model demos, and key results  
 - Assign and track tasks and issues through GitHub  
