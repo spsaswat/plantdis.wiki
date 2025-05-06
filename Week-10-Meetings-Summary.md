@@ -15,9 +15,7 @@
 | Time | Item | Presenter | Notes |
 |------|------|-----------|-------|
 | **Start of the Day Team Meeting (10:30–11:00)** | 1. Review risk categories and prepare scoring sheet<br>2. Align on tutor and client meeting agenda<br>3. Confirm current progress status and blockers | Team | - Compiled list of project risks for tutor meeting<br>- Reviewed delivery status of app and documentation<br>- Clarified roles for client meeting and final task responsibilities |
-| **Tutor Meeting (12:30–14:00)** | 1. Risk Identification and Evaluation<br>2. Questions to consider before scoring<br>3. Assign manual impact and likelihood values (1–5) | Team & Tutor | 
-- **Risk Items for Evaluation (all initially scored 0):**  
-  - Client gets sick  
+| **Tutor Meeting (12:30–14:00)** | 1. Risk Identification and Evaluation<br>2. Questions to consider before scoring<br>3. Assign manual impact and likelihood values (1–5) | Team & Tutor | - **Risk Items for Evaluation (all initially scored 0):- Client gets sick  
   - Team member gets sick  
   - Weather conditions prevent transportation  
   - Lab Machine broke  
