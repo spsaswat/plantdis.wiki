@@ -15,7 +15,31 @@
 | Time | Item | Presenter | Notes |
 |------|------|-----------|-------|
 | **Start of the Day Team Meeting (10:30–11:00)** | 1. Review risk categories and prepare scoring sheet<br>2. Align on tutor and client meeting agenda<br>3. Confirm current progress status and blockers | Team | - Compiled list of project risks for tutor meeting<br>- Reviewed delivery status of app and documentation<br>- Clarified roles for client meeting and final task responsibilities |
-| **Tutor Meeting (12:30–13:00)** | 1. Risk Identification and Evaluation<br>2. Score each risk based on Impact and Likelihood (1–5)<br>3. Provide manual justification if needed | Team & Tutor | - Risk scores:<br>Client gets sick <br>Team member gets sick <br>Weather conditions prevent transportation <br>Lab Machine broke <br>Software issues with the annotation model <br>Huge merge conflicts <br>API key leaking problem <br>Segmentation And Detection model merge problem <br>Firestore storage limit hit <br>Unexpected Sprint Documentation <br>Unsatisfied client by the end of semester <br>Human mistakes in data labeling <br>Cross-platform compatibility issues <br>- Not all risks can be measured in man-hours; reasoning provided where needed |
+| **Tutor Meeting (12:30–14:00)** | 1. Risk Identification and Evaluation<br>2. Questions to consider before scoring<br>3. Assign manual impact and likelihood values (1–5) | Team & Tutor | 
+- **Risk Items for Evaluation (all initially scored 0):**  
+  - Client gets sick  
+  - Team member gets sick  
+  - Weather conditions prevent transportation  
+  - Lab Machine broke  
+  - Software issues with the annotation model  
+  - Huge merge conflicts  
+  - API key leaking problem  
+  - Segmentation and Detection model merge problem  
+  - Firestore storage limit hit  
+  - Unexpected Sprint Documentation  
+  - Unsatisfied client by the end of semester  
+  - Human mistakes in data labeling  
+  - Cross-platform compatibility issues  
+
+- **Questions to Ask Before Assessing the Impact and Likelihood of Risks:**  
+  1. Has this risk occurred in previous projects?  
+  2. Would this risk cause significant project delays?  
+  3. Is this risk outside the team's direct control?  
+  4. Would this risk require additional resources to resolve?  
+  5. Would this risk impact project deliverables or quality?  
+  6. How does it impact the next semester's project?  
+  7. How many people is it going to impact?  
+
 | **Client Meeting (13:00–13:30)** | 1. Confirm database access<br>2. Clarify pitch requirement<br>3. Discuss delivery deadline | Team & Client | - Client provided database access<br>- No pitch required<br>- Final app and documentation to be completed before next week |
 | **End of the Day Team Meeting (16:30–17:00)** | 1. Finalize risk justifications for documentation<br>2. Assign integration and testing tasks<br>3. Update GitHub issues and checklist for final delivery | Team | - Submitted risk matrix with manual scores and explanations<br>- Assigned tasks for app finishing and model integration<br>- Reviewed GitHub issue board and set internal deadlines before next client review |
 
