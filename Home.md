@@ -3,7 +3,7 @@
 Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentation hub for **PlantDis**, a cross-platform mobile application for accurate plant disease detection using machine learning and computer vision.
 
 
-## Project Overview
+## Table of contents
 
 | Section | Contents |
 |:--------|:---------|
