@@ -13,13 +13,14 @@ Saswat Panda (Client), Ming Dao (Client)
 - Present updates to the client and confirm milestone completion
 - Finalize deliverables: demo video, APK, and documentation
 
-
+## Discussion Topics
 ## Discussion Topics
 
-| Time       | Item                                                                                                                                                      | Presenter                    | Notes                                                                                                                                                                   |
-|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 10:30–11:00 | Start of the Day Team Meeting                                                                                                                             | Team                         | - Reviewed Sprint 2 feedback from tutor and checked for any unclear points  <br> - Reviewed team members’ progress since last week, including segmentation review <br> - Verified status of GitHub issues and checked for any missing or misassigned tasks |
-| 13:36      | Client Meeting                                                                                                                                             | Team, Saswat Panda, Ming Dao | - Mask segmentation model integrated locally (not yet pushed) <br> - Model runtime: approx. 10s - client is satisfied <br> - All Sprint 2 milestones completed <br> - todo: send demo video + APK <br> - Discussed preparations for Sprint 3 Review and documentation improvement |
+| Time        | Item                                                                                                           | Presenter                    | Notes |
+|-------------|----------------------------------------------------------------------------------------------------------------|------------------------------|-------|
+| 10:30–11:00 | 1. Review Sprint 2 feedback from tutor<br>2. Check sub-team progress since last week<br>3. Check integrated segmentation model <br>4. Review GitHub issue status and assignments | Team                         | - Identified minor clarification needed from tutor feedback<br>- Verified segmentation model has been integrated locally and demo was reviewed<br>- No major blockers reported; team members progressing steadily<br>- GitHub issues were up to date with no major omissions |
+| 13:36       | 1. Present integrated segmentation model to client<br>2. Report runtime and current status<br>3. Confirm milestone completion<br>4. Agree on next deliverables (video, APK)<br>5. Discuss Sprint 3 focus | Team, Saswat Panda, Ming Dao | - Model runs in ~10 seconds and client is satisfied<br>- All Sprint 2 milestones marked as completed<br>- Team to deliver demo video and APK soon<br>- Discussed next priorities: Sprint 3 Review and documentation enhancement |
+
 
 
 ## Action Items
