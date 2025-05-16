@@ -1,8 +1,8 @@
 ## 1. Meeting Records of Sprint 3
 
-### [week 7 meetings](https://github.com/spsaswat/plantdis/wiki/Week-10-Meetings-Summary)
+### [week 10 meetings](https://github.com/spsaswat/plantdis/wiki/Week-10-Meetings-Summary)
 
-### [week 8 meetings](https://github.com/spsaswat/plantdis/wiki/Week-11-Meetings-Summary)
+### [week 11 meetings](https://github.com/spsaswat/plantdis/wiki/Week-11-Meetings-Summary)
 
 
 ## 2.1 Project Burndown Graph - Sprint 3:
