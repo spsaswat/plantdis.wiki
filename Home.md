@@ -157,7 +157,7 @@ This section contains sprint summaries, key accomplishments, blockers, and goals
 
 [Sprint 2](https://github.com/spsaswat/plantdis/wiki/Sprint-2): Completed the core app functionalities and trained the machine learning model, laying the groundwork for refinement and integration in Sprint 3
 
-_→ Add links Sprint 3 once they are ready._
+[Sprint 3](https://github.com/spsaswat/plantdis/wiki/Sprint-3): 
 
 <br> <hr>
 
