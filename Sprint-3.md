@@ -6,6 +6,8 @@
 
 
 ## 2.1 Project Burndown Graph - Sprint 3:
+![Sprint3 Borndown](https://github.com/user-attachments/assets/9e3db1c7-f47d-481b-9ddc-4b45f1b93c52)
+
 
 ## 2.2 Historical Sprint Velocity Data
 
