@@ -36,7 +36,7 @@ Across the three sprints, the team demonstrated consistent and reliable delivery
 
 On average, the team completed **12.33 story points per sprint**, reflecting a stable and manageable workload. The increase from 9 story points in Sprint 1 to 14 in later sprints suggests improved team capacity and confidence over time.
 
-The use of a one-issue-one-point estimation model provided a clear and efficient way to track progress. The consistent velocity and full completion across all sprints show that this estimation method was effective for our project's scope and scale.
+The use of a one-issue-one-point estimation model provided a clear and efficient way to track progress. The consistent velocity and full completion across all sprints show that this estimation approach was effective for our project's scope and scale.
 
 ## 3. Sprint 3 Review and Reflection
 ### 3.1. Sprint 3 Review Summary:
