@@ -25,10 +25,18 @@ We used a simple but efficient estimation approach where **each issue equals one
 - It **reduced planning overhead**, allowing us to focus more on development and documentation.
 - It made **velocity tracking simple and consistent**.
 
-This lightweight method suited our team's size and sprint structure. For more complex projects, we would consider more granular estimation models.
+This estimation approach suited our team's size and sprint structure. For more complex projects, we would consider more granular estimation models.
 ## 2.3 Sprint Velocity Trend
 
+![1](https://github.com/user-attachments/assets/9c1e3bf1-3d4b-4cfe-904f-5cf9416788a6)
 
+### Sprint Velocity Analysis
+
+Across the three sprints, the team demonstrated consistent and reliable delivery. The planned story points were 9, 14, and 14 respectively, with all sprints achieving a **100% completion rate**. This indicates strong alignment between planning and execution.
+
+On average, the team completed **12.33 story points per sprint**, reflecting a stable and manageable workload. The increase from 9 story points in Sprint 1 to 14 in later sprints suggests improved team capacity and confidence over time.
+
+The use of a one-issue-one-point estimation model provided a clear and efficient way to track progress. The consistent velocity and full completion across all sprints show that this estimation method was effective for our project's scope and scale.
 
 ## 3. Sprint 3 Review and Reflection
 ### 3.1. Sprint 3 Review Summary:
