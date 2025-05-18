@@ -143,8 +143,8 @@ Milestone | Title | Status
 M1 | Data Annotation and Collection | ~100%
 M2 | Detection Model | ~100%
 M3 | Segmentation Model | ~100%
-M4 | Flutter-Model Integration | ~75% 
-M5 | UI/UX Design | ~80%
+M4 | Flutter-Model Integration | ~100% 
+M5 | UI/UX Design | ~100%
 M6 | Flutter-Firebase Integration | ~100%
 
 
@@ -157,7 +157,7 @@ This section contains sprint summaries, key accomplishments, blockers, and goals
 
 [Sprint 2](https://github.com/spsaswat/plantdis/wiki/Sprint-2): Completed the core app functionalities and trained the machine learning model, laying the groundwork for refinement and integration in Sprint 3
 
-[Sprint 3](https://github.com/spsaswat/plantdis/wiki/Sprint-3): 
+[Sprint 3](https://github.com/spsaswat/plantdis/wiki/Sprint-3): Optimized the core app functionalities and UI, added additional features, completed the "segmentation + detection" pipeline. Generated the usable APK and demo for the app.
 
 <br> <hr>
 
