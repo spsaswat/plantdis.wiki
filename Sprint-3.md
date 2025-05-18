@@ -17,7 +17,15 @@
 | Sprint 2 | 14                | 14                     | 100%            |
 | Sprint 3 | 14                | 14                     | 100%            |
 
+### 2.2.1 Why One Issue = One Story Point
 
+We used a simplified estimation method where **each issue equals one story point**. This approach was chosen because:
+
+- Our issues were designed to be **roughly equal in complexity**.
+- It **reduced planning overhead**, allowing us to focus more on development.
+- It made **velocity tracking simple and consistent**.
+
+This lightweight method suited our team's size and sprint structure. For more complex projects, we would consider more granular estimation models.
 ## 2.3 Sprint Velocity Trend
 
 
