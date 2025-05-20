@@ -4,6 +4,8 @@
 
 ### [week 11 meetings](https://github.com/spsaswat/plantdis/wiki/Week-11-Meetings-Summary)
 
+### [week 12 meetings](https://github.com/spsaswat/plantdis/wiki/Week-12-Meetings-Summary)
+
 
 ## 2.1 Project Burndown Graph - Sprint 3:
 ![Sprint3 Borndown](https://github.com/user-attachments/assets/9e3db1c7-f47d-481b-9ddc-4b45f1b93c52)
@@ -40,6 +42,22 @@ The use of a one-issue-one-point estimation model provided a clear and efficient
 
 ## 3. Sprint 3 Review and Reflection
 ### 3.1. Sprint 3 Review Summary:
+During the Sprint 3 review session, our team met with tutor Sasha Pak to demonstrate progress and receive feedback. The session included a comprehensive walkthrough of our development outcomes, individual reflections, and suggestions for improvements.
+
+#### Key Activities:
+- We outlined the plan for this week. 
+- The tutor reviewed the current state of our app. 
+- We demonstrated:
+  - Real-time plant disease classification and segmentation output
+  - AI suggestion logic
+  - Updated UI/UX features for displaying results and recommendations
+
+#### Individual Reflections: 
+- Each team member shared their contributions and challenges during Sprint 3.
+
+#### Tutor Feedback: 
+- The tutor expressed satisfaction with our steady progress and well-coordinated teamwork.
+- One key recommendation was to implement a clear user guide on how to safely use AI model and the app, particularly addressing responsible AI usage and interpreting model outputs.
 
 ---
 
