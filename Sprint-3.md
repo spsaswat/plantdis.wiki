@@ -97,3 +97,5 @@ During the Sprint 3 review session, our team met with tutor Sasha Pak to demonst
 
 ---
 ### 3.4. Adjustments For Next Sprint
+
+1. **Expanded Training Dataset and Model Retraining**: To address the accuracy shortcomings of both models, we will curate and integrate additional labeled data from diverse sources, including underrepresented leaf disease variants and varied lighting conditions. A comprehensive data augmentation pipeline (geometric transformations, color jitter, synthetic occlusions) will be implemented to further enrich the dataset. We will retrain both the segmentation and detection networks end-to-end using this expanded dataset, leveraging transfer learning and learning rate schedules to accelerate convergence and improve generalization.
