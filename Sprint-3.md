@@ -67,33 +67,31 @@ During the Sprint 3 review session, our team met with tutor Sasha Pak to demonst
 ### 3.3. Sprint Retrospective
 **What went well**
 
-- **Positive Stakeholder Reception**: Received encouraging feedback on UI/UX implementation and overall project progress
-- **Model Integration Progress**: Successfully identified and prepared TensorFlow.js model assets for web integration
-- **User Experience Enhancements**: Successfully implemented onboarding tutorial and "About Us" page
-- **Codebase Improvements**: Made progress in centralizing application constants and improving code structure
-- **Issue Resolution**: Proactively identified and addressed authentication issues in DatabaseService
+- **TensorFlow.js Web Integration**: Successfully integrated TensorFlow.js for web-based plant disease detection, enabling cross-platform functionality
+- **Segmentation-Detection Model Pipeline**: Established a robust pipeline for running both segmentation and detection models in sequence
+- **Model Asset Management**: Properly organized and optimized model assets (model.json and bin files) for efficient loading and deployment
+- **Positive Stakeholder Reception**: Received encouraging feedback on the implemented features and overall progress
+- **Real-time Disease Classification**: Implemented functionality for real-time plant disease classification with visual feedback
 
 **What didn't**
 
-- **Model Accuracy Goals**: Need to prioritize improving segmentation and detection model accuracy
-- **Technical Challenges**:
-  - Automated tooling issues for code modifications
-  - External dependency and environment configuration delays
-- **Incomplete Tasks**: Dynamic model output integration remains pending
-- **Integration Issues**: Time spent resolving previous integration challenges
+- **Model Accuracy Limitations**: Current model accuracy requires improvement to meet production-level reliability
+- **Technical Integration Challenges**:
+  - Complexity in handling different model formats between web (TensorFlow.js) and mobile (TFLite)
+  - Cross-platform compatibility issues requiring platform-specific code paths
+- **Performance Optimization**: Model inference time needs further optimization for better user experience
 
 **Actions**
 
 - **Model Enhancement**:
-  - Initiate data annotation efforts for improved model accuracy
-  - Research model architecture improvements and fine-tuning techniques
-- **Process Improvement**:
-  - Address code editing tool reliability issues
-  - Implement structured approach for external blocker resolution
-- **Integration Completion**:
-  - Dedicate resources to complete TensorFlow.js model integration
-  - Implement comprehensive testing for web model performance
-- **Knowledge Management**: Document model integration process and troubleshooting steps
+  - Initiate comprehensive data annotation efforts for improved model accuracy
+  - Research and implement architecture improvements for both segmentation and detection models
+- **Performance Optimization**:
+  - Optimize model loading and inference time for web platform
+  - Implement model compression techniques to reduce size without sacrificing accuracy
+- **Platform-specific Testing**:
+  - Establish rigorous testing protocols for both web and mobile implementations
+  - Create benchmark suite to measure and compare model performance across platforms
 
 ---
 ### 3.4. Adjustments For Next Sprint
