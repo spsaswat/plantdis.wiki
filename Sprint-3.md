@@ -1,0 +1,75 @@
+## 1. Meeting Records of Sprint 3
+
+### [week 10 meetings](https://github.com/spsaswat/plantdis/wiki/Week-10-Meetings-Summary)
+
+### [week 11 meetings](https://github.com/spsaswat/plantdis/wiki/Week-11-Meetings-Summary)
+
+### [week 12 meetings](https://github.com/spsaswat/plantdis/wiki/Week-12-Meetings-Summary)
+
+
+## 2.1 Project Burndown Graph - Sprint 3:
+![Sprint3 Borndown](https://github.com/user-attachments/assets/9e3db1c7-f47d-481b-9ddc-4b45f1b93c52)
+
+
+## 2.2 Historical Sprint Velocity Data
+
+| Sprint   | Plan Story Points | Complete Story Points | Completion Rate |
+|----------|-------------------|------------------------|-----------------|
+| Sprint 1 | 9                | 9                     | 100%            |
+| Sprint 2 | 14                | 14                     | 100%            |
+| Sprint 3 | 14                | 14                     | 100%            |
+
+### Why One Issue = One Story Point
+
+We used a simple but efficient estimation approach where **each issue equals one story point**. This approach was chosen because:
+
+- Issues were organised based on **certain topics and events**, which are roughly equal in complexity.
+- It **reduced planning overhead**, allowing us to focus more on development and documentation.
+- It made **velocity tracking simple and consistent**.
+
+This estimation approach suited our team's size and sprint structure. For more complex projects, we would consider more granular estimation models.
+## 2.3 Sprint Velocity Trend
+
+![1](https://github.com/user-attachments/assets/9c1e3bf1-3d4b-4cfe-904f-5cf9416788a6)
+
+### Sprint Velocity Analysis
+
+Across the three sprints, the team demonstrated consistent and reliable delivery. The planned story points were 9, 14, and 14 respectively, with all sprints achieving a **100% completion rate**. This indicates strong alignment between planning and execution.
+
+On average, the team completed **12.33 story points per sprint**, reflecting a stable and manageable workload. The increase from 9 story points in Sprint 1 to 14 in later sprints suggests improved team capacity and confidence over time.
+
+The use of a one-issue-one-point estimation model provided a clear and efficient way to track progress. The consistent velocity and full completion across all sprints show that this estimation approach was effective for our project's scope and scale.
+
+## 3. Sprint 3 Review and Reflection
+### 3.1. Sprint 3 Review Summary:
+During the Sprint 3 review session, our team met with tutor Sasha Pak to demonstrate progress and receive feedback. The session included a comprehensive walkthrough of our development outcomes, individual reflections, and suggestions for improvements.
+
+#### Key Activities:
+- We outlined the plan for this week. 
+- The tutor reviewed the current state of our app. 
+- We demonstrated:
+  - Real-time plant disease classification and segmentation output
+  - AI suggestion logic
+  - Updated UI/UX features for displaying results and recommendations
+
+#### Individual Reflections: 
+- Each team member shared their contributions and challenges during Sprint 3.
+
+#### Tutor Feedback: 
+- The tutor expressed satisfaction with our steady progress and well-coordinated teamwork.
+- One key recommendation was to implement a clear user guide on how to safely use AI model and the app, particularly addressing responsible AI usage and interpreting model outputs.
+
+---
+
+### 3.2. Stakeholder Feedback and How It Was Addressed
+
+---
+### 3.3. Sprint Retrospective
+**What went well**
+
+**What didn’t**
+
+**Actions**
+
+---
+### 3.4. Adjustments For Next Sprint
