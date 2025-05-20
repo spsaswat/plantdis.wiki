@@ -67,9 +67,33 @@ During the Sprint 3 review session, our team met with tutor Sasha Pak to demonst
 ### 3.3. Sprint Retrospective
 **What went well**
 
-**What didn’t**
+- **Positive Stakeholder Reception**: Received encouraging feedback on UI/UX implementation and overall project progress
+- **Model Integration Progress**: Successfully identified and prepared TensorFlow.js model assets for web integration
+- **User Experience Enhancements**: Successfully implemented onboarding tutorial and "About Us" page
+- **Codebase Improvements**: Made progress in centralizing application constants and improving code structure
+- **Issue Resolution**: Proactively identified and addressed authentication issues in DatabaseService
+
+**What didn't**
+
+- **Model Accuracy Goals**: Need to prioritize improving segmentation and detection model accuracy
+- **Technical Challenges**:
+  - Automated tooling issues for code modifications
+  - External dependency and environment configuration delays
+- **Incomplete Tasks**: Dynamic model output integration remains pending
+- **Integration Issues**: Time spent resolving previous integration challenges
 
 **Actions**
+
+- **Model Enhancement**:
+  - Initiate data annotation efforts for improved model accuracy
+  - Research model architecture improvements and fine-tuning techniques
+- **Process Improvement**:
+  - Address code editing tool reliability issues
+  - Implement structured approach for external blocker resolution
+- **Integration Completion**:
+  - Dedicate resources to complete TensorFlow.js model integration
+  - Implement comprehensive testing for web model performance
+- **Knowledge Management**: Document model integration process and troubleshooting steps
 
 ---
 ### 3.4. Adjustments For Next Sprint
