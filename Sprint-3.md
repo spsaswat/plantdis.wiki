@@ -63,13 +63,12 @@ During the Sprint 3 review session, our team met with tutor Sasha Pak to demonst
 
 ### 3.2. Stakeholder Feedback and How It Was Addressed
 ## Client Feedback (Saswat & Ming)
-Feedback
-Saswat and Ming were generally satisfied with the project’s progress and acknowledged that the current system is shaping up well. However, they provided the following suggestions:
+Saswat and Ming were generally satisfied with the project’s progress and acknowledged that the current application is well. However, they provided the following suggestions:
 
 The detection model still shows inaccuracies in some edge cases and needs further refinement to improve robustness.
 The existing dataset is limited. They recommended that the data annotation sub-team schedule another session at the office to label more samples, particularly those the model currently struggles with.
 They raised concerns about the vulnerability of password-based logins and suggested integrating Google OAuth to enhance account security and user convenience.
-How It Was Addressed
+# How It Was Addressed
 
 The model team has begun analyzing failure cases and retraining the model with a focus on problematic examples.
 A follow-up data annotation session was arranged to expand and diversify the training set.
