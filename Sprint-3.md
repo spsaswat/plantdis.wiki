@@ -97,5 +97,8 @@ During the Sprint 3 review session, our team met with tutor Sasha Pak to demonst
 
 ---
 ### 3.4. Adjustments For Next Sprint
+In this sprint, we completed the integration of the segmentation and detection models and successfully deployed them on both the web and Android platforms; however, we also observed that the performance of both models remains below our expectations. Therefore, we have formulated the following adjustment strategies for the next sprint:
 
 1. **Expanded Training Dataset and Model Retraining**: To address the accuracy shortcomings of both models, we will curate and integrate additional labeled data from diverse sources, including underrepresented leaf disease variants and varied lighting conditions. A comprehensive data augmentation pipeline (geometric transformations, color jitter, synthetic occlusions) will be implemented to further enrich the dataset. We will retrain both the segmentation and detection networks end-to-end using this expanded dataset, leveraging transfer learning and learning rate schedules to accelerate convergence and improve generalization.
+
+2. Regarding the user data security issues that may be caused by the Q&A function in the chat interface of the app calling a large model: In the next sprint, we can use end-to-end encryption (E2EE) and other methods to reduce the risk of server leakage or attacks by others. In addition, the firebase data security issue has been solved by hacking google locks, and there are no problems in this regard for the time being.
