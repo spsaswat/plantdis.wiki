@@ -68,13 +68,13 @@ Saswat and Ming were generally satisfied with the project’s progress and ackno
 The detection model still shows inaccuracies in some edge cases and needs further refinement to improve robustness.
 The existing dataset is limited. They recommended that the data annotation sub-team schedule another session at the office to label more samples, particularly those the model currently struggles with.
 They raised concerns about the vulnerability of password-based logins and suggested integrating Google OAuth to enhance account security and user convenience.
+
 **How It Was Addressed**
 
-The model team has begun analyzing failure cases and planning the retrain process the model with a focus on problematic examples.
+The machine learning sub-team has begun analyzing failure cases and planning the retrain process the model with a focus on problematic examples in the future.
 A follow-up data annotation session will be arranged to expand and diversify the training set.
 Google OAuth will be added to the development backlog, and initial investigation into Firebase Authentication integration is underway.
 ## Tutor Feedback (Sasha)
-Feedback
 Sasha reviewed each team member’s progress and emphasized the importance of data security. He raised the same concern about login vulnerabilities and stressed the need to protect user data from potential attacks.
 
 **How It Was Addressed**
