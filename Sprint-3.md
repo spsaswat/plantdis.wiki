@@ -63,24 +63,23 @@ During the Sprint 3 review session, our team met with tutor Sasha Pak to demonst
 
 ### 3.2. Stakeholder Feedback and How It Was Addressed
 ## Client Feedback (Saswat & Ming)
-Saswat and Ming were generally satisfied with the project’s progress and acknowledged that the current application is well. However, they provided the following suggestions:
+Saswat and Ming were generally satisfied with the project’s progress and acknowledged that the current application is mostly complete. However, they provided the following suggestions:
 
 The detection model still shows inaccuracies in some edge cases and needs further refinement to improve robustness.
 The existing dataset is limited. They recommended that the data annotation sub-team schedule another session at the office to label more samples, particularly those the model currently struggles with.
 They raised concerns about the vulnerability of password-based logins and suggested integrating Google OAuth to enhance account security and user convenience.
-# How It Was Addressed
+**How It Was Addressed**
 
-The model team has begun analyzing failure cases and retraining the model with a focus on problematic examples.
-A follow-up data annotation session was arranged to expand and diversify the training set.
-Google OAuth was added to the development backlog, and initial investigation into Firebase Authentication integration is underway.
+The model team has begun analyzing failure cases and planning the retrain process the model with a focus on problematic examples.
+A follow-up data annotation session will be arranged to expand and diversify the training set.
+Google OAuth will be added to the development backlog, and initial investigation into Firebase Authentication integration is underway.
 ## Tutor Feedback (Sasha)
 Feedback
-Sasha reviewed each team member’s progress and emphasized the importance of data security. She echoed client concerns about login vulnerabilities and stressed the need to protect user data from potential attacks.
+Sasha reviewed each team member’s progress and emphasized the importance of data security. He raised the same concern about login vulnerabilities and stressed the need to protect user data from potential attacks.
 
-How It Was Addressed
+**How It Was Addressed**
 
-The team discussed security risks and began drafting a checklist to guide secure development practices.
-HTTPS was enforced across all endpoints, and OAuth login integration has been prioritized for future development.
+Same with previous solution: Google OAuth will be added to the development backlog, and initial investigation into Firebase Authentication integration is underway.
 
 ---
 ### 3.3. Sprint Retrospective
