@@ -72,6 +72,7 @@ During the Sprint 3 review session, our team met with tutor Sasha Pak to demonst
 - **Model Asset Management**: Properly organized and optimized model assets (model.json and bin files) for efficient loading and deployment
 - **Positive Stakeholder Reception**: Received encouraging feedback on the implemented features and overall progress
 - **Real-time Disease Classification**: Implemented functionality for real-time plant disease classification with visual feedback
+- **Improved Pull Requests (PRs)**: The number of pull requests has increased compared to previous sprint, and the reviews are more thorough.
 
 **What didn't**
 
