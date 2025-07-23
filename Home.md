@@ -159,6 +159,12 @@ This section contains sprint summaries, key accomplishments, blockers, and goals
 
 [Sprint 3](https://github.com/spsaswat/plantdis/wiki/Sprint-3): Optimized the core app functionalities and UI, added additional features, completed the "segmentation + detection" pipeline. Generated the usable APK and demo for the app.
 
+[Sprint 4]( ): Build the introduction website for the app, annotate image data, preprocess segmentation and detection datasets, and train the initial segmentation model. 
+
+[Sprint 5]( ): Continue image data annotation, test model performance, and retrain segmentation model based on evaluation results. 
+
+[Sprint 6]( ): Integrate the trained models with the Flutter app, continue training the detection model, evaluate performance, and provide feedback based on test results.
+
 <br> <hr>
 
 ## Meeting Records
