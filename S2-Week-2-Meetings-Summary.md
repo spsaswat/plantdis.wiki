@@ -25,7 +25,6 @@ Saswat Panda (Client), Ming Dao (Client), Ethan Teber-Rossi (Tutor)
 - Add segmentation module timeline to backlog.  
 - Flutter Team to continue Sprint 4 (Website Development).  
 - Update GitHub roadmap and documentation as per tutor’s feedback.  
-- Prepare retraining plan using confidence thresholds.  
 
 ## Feedback  
 The meetings were productive and set a clear path forward.  
