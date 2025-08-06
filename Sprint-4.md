@@ -38,8 +38,8 @@
 **4.3.1 What went well**
  - **On-time delivery, high efficiency**: Every committed task was finished on or before the target date. We maintained a smooth flow in our Kanban board, closed all sprint stories, and needed no spill-over to the next iteration.
  - **Noticeable model-performance gains**: After data augmentation and hyper-parameter tuning, the segmentation model improved by more than 5 pp, now exceeding 90 % IoU / accuracy. The newly-built leaf-species classifier (MobileNet V2 backbone) reached > 96 % accuracy on the test set.
- - **UI / UX upgrades to meet stakeholder feedback**: We refreshed the web front-end: clearer copy to explain the product purpose, streamlined navigation, and full compatibility fixes for iOS. Early feedback from the customer demo was positive.
- - **Strong team dynamics**: Collaboration was easy and fast—pair-programming sessions and open Slack threads helped us remove blockers quickly and keep morale high.
+ - **UI / UX upgrades to meet stakeholder feedback**: We updated the web frontend with clearer product descriptions, simplified navigation, and added numerous vivid images to illustrate the app. We also fully addressed iOS compatibility issues with the web version. Client feedback was very positive.
+ - **Strong team dynamics**: Our team collaborated well, communicated effectively, and maintained a positive atmosphere. This allowed us to overcome many challenges together.
 
 **4.3.2 What didn’t**
  - **Overly Broad Issue Scopes**: Some issues were defined with themes that were too large or general, making them difficult to execute and track progress effectively.
