@@ -38,6 +38,8 @@
 **What went well**
 
 **What didn’t**
+ - **Overly Broad Issue Scopes**: Some issues were defined with themes that were too large or general, making them difficult to execute and track progress effectively.
+ - **Lack of Documentation for Client Feedback**: Client feedback was not consistently documented, which may result in misunderstandings, loss of important requirements, or repeated discussions in future meetings.
 
 **Actions**
 
