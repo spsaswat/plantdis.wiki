@@ -12,12 +12,14 @@
 
 ## 3. Issues In Sprint 4
 
-| Issue Link                                                | Issue Title                                            |
-|-----------------------------------------------------------|--------------------------------------------------------|
-| [issue 78](https://github.com/spsaswat/plantdis/issues/78) | Train segmentation model with prepared datasets         |
-| [issue 79](https://github.com/spsaswat/plantdis/issues/79) | Collect more segment dataset for training              |
-| [issue 81](https://github.com/spsaswat/plantdis/issues/81) | Prepare Plant Species Recognition Dataset              |
-| [issue 88](https://github.com/spsaswat/plantdis/issues/88) | Set up CI Pipeline with GitHub Actions                 |
-| [issue 89](https://github.com/spsaswat/plantdis/issues/89) | Design and Create Background for Hero Section Phone Mockup |
-| [issue 90](https://github.com/spsaswat/plantdis/issues/90) | Upgrade Google Sign-In to fix IOS building failed problem |
-| [issue 91](https://github.com/spsaswat/plantdis/issues/91) | Merge New and Existing Segmentation Datasets           |
+| Issue Link                                                | Issue Title                                            | State      |
+|-----------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
+| [issue 76](https://github.com/spsaswat/plantdis/issues/76) | Create a Simple Introduction Website for Plant-dis        | In review |
+| [issue 78](https://github.com/spsaswat/plantdis/issues/78) | Train segmentation model with prepared datasets         | Done |
+| [issue 79](https://github.com/spsaswat/plantdis/issues/79) | Collect more segment dataset for training              | Done |
+| [issue 81](https://github.com/spsaswat/plantdis/issues/81) | Prepare Plant Species Recognition Dataset              | Done |
+| [issue 88](https://github.com/spsaswat/plantdis/issues/88) | Set up CI Pipeline with GitHub Actions                 | Done |
+| [issue 89](https://github.com/spsaswat/plantdis/issues/89) | Design and Create Background for Hero Section Phone Mockup | Done |
+| [issue 90](https://github.com/spsaswat/plantdis/issues/90) | Upgrade Google Sign-In to fix IOS building failed problem | Done |
+| [issue 91](https://github.com/spsaswat/plantdis/issues/91) | Merge New and Existing Segmentation Datasets           | Done |
+| [issue 92](https://github.com/spsaswat/plantdis/issues/92) | Sprint 4 Meetings Summary           | In progress |
