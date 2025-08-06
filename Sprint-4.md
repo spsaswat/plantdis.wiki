@@ -23,3 +23,22 @@
 | [issue 90](https://github.com/spsaswat/plantdis/issues/90) | Upgrade Google Sign-In to fix IOS building failed problem | Done |
 | [issue 91](https://github.com/spsaswat/plantdis/issues/91) | Merge New and Existing Segmentation Datasets           | Done |
 | [issue 92](https://github.com/spsaswat/plantdis/issues/92) | Sprint 4 Meetings Summary           | In progress |
+
+
+
+## 4. Sprint 4 Review and Reflection
+### 4.1. Sprint 4 Review Summary:
+
+---
+
+### 4.2. Stakeholder Feedback and How It Was Addressed
+
+---
+### 4.3. Sprint Retrospective
+**What went well**<br>
+
+**What didn’t**
+
+**Actions**
+---
+### 4.4. Adjustments For Next Sprint
