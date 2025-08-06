@@ -4,6 +4,7 @@
 
 ### [week 2 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-2-Meetings-Summary)
 
+### [week 3 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-3-Meetings-Summary)
 
 ## 2. Backlog, Team Items and Roadmap
 ### [sprint 4 backlog](https://github.com/users/spsaswat/projects/3/views/1?filterQuery=label%3ASPRINT-4)  
