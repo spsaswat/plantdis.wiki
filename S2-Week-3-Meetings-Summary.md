@@ -27,7 +27,8 @@ Saswat Panda (Client), Ethan Teber-Rossi (Tutor)
 • Prepare contingency or backup plans to deal with unforeseen events — the tutor strongly supported this idea and encouraged incorporating it into sprint planning.<br>
 - The backlog should include task ownership, estimated time, and clear prioritization.<br>
 - High-priority tasks: model retraining, segmentation module.<br>
-- Low-priority tasks: UI polish, visual animations.| **End of the Day Team Meeting (16:30–17:00)** | 1. Reflect on feedback.<br>2. Finalize Sprint 4 backlog.<br>3. Plan Sprint 5 assignments. | All Team Members | - Reviewed and implemented feedback from both the client and tutor.<br>- Closed completed Sprint 4 tasks.<br>- Reorganized Sprint 5 backlog, added time estimates, and assigned task ownership.<br>- Updated GitHub board and documentation accordingly. |
+- Low-priority tasks: UI polish, visual animations.|
+| **End of the Day Team Meeting (16:30–17:00)** | 1. Reflect on feedback.<br>2. Finalize Sprint 4 backlog.<br>3. Plan Sprint 5 assignments. | All Team Members | - Reviewed and implemented feedback from both the client and tutor.<br>- Closed completed Sprint 4 tasks.<br>- Reorganized Sprint 5 backlog, added time estimates, and assigned task ownership.<br>- Updated GitHub board and documentation accordingly. |
 
 ## Action Items  
 - Break down and refine Sprint 5 backlog with time estimates and assigned owners.  
