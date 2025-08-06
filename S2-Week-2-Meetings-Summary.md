@@ -2,7 +2,7 @@
 **July 30, 2025**
 
 ## Participants  
-Haoxiang Wang, Runfeng Li, Yifan Jiang, Yuqian Zhang, Jinwen Wu, Srikanth Polisetty
+Haoxiang Wang, Runfeng Li, Yifan Jiang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Srikanth Polisetty
 Saswat Panda (Client), Ming Dao (Client), Ethan Teber-Rossi (Tutor)
 
 ## Goals  
