@@ -35,17 +35,17 @@
 
 ---
 ### 4.3. Sprint Retrospective
-**What went well**
+**4.3.1 What went well**
  - **On-time delivery, high efficiency**: Every committed task was finished on or before the target date. We maintained a smooth flow in our Kanban board, closed all sprint stories, and needed no spill-over to the next iteration.
  - **Noticeable model-performance gains**: After data augmentation and hyper-parameter tuning, the segmentation model improved by more than 5 pp, now exceeding 90 % IoU / accuracy. The newly-built leaf-species classifier (MobileNet V2 backbone) reached > 96 % accuracy on the test set.
  - **UI / UX upgrades to meet stakeholder feedback**: We refreshed the web front-end: clearer copy to explain the product purpose, streamlined navigation, and full compatibility fixes for iOS. Early feedback from the customer demo was positive.
  - **Strong team dynamics**: Collaboration was easy and fast—pair-programming sessions and open Slack threads helped us remove blockers quickly and keep morale high.
 
-**What didn’t**
+**4.3.2 What didn’t**
  - **Overly Broad Issue Scopes**: Some issues were defined with themes that were too large or general, making them difficult to execute and track progress effectively.
- - **Lack of Documentation for Client Feedback**: Client feedback was not consistently documented, which may result in misunderstandings, loss of important requirements, or repeated discussions in future meetings.
+ - **Lack of Documentation for Client Feedback**: Client feedback was not documented, which may cause some requests or suggestions might get forgotten or misunderstood later on.
 
-**Actions**
+**4.3.3 Actions**
 
 ---
 ### 4.4. Adjustments For Next Sprint
