@@ -32,7 +32,13 @@
 ---
 
 ### 4.2. Stakeholder Feedback and How It Was Addressed
+During this phase, the client actively engaged with the team by asking about the overall website development process and provided relevant text content and documentation to support the creation of the web pages. Their input helped streamline the layout and ensure that the messaging aligned with their goals.
 
+We also discussed logo options and general web aesthetics, including layout, color schemes, and typography. Based on this feedback, adjustments were made to improve visual coherence and user experience.
+
+One specific request was to add a clickable button that, when triggered, would show a prompt message stating “This feature is not yet implemented.” This request was implemented to provide clear communication to users during staged development.
+
+The client expressed high satisfaction with both the machine learning model and the website prototype, appreciating the team’s responsiveness and the clarity of the deliverables. This feedback reinforced our direction and ensured alignment with the client's expectations. Overall, the open and collaborative feedback loop significantly contributed to the success of the current development stage.
 ---
 ### 4.3. Sprint Retrospective
 **4.3.1 What went well**
