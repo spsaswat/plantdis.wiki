@@ -53,6 +53,8 @@ The client expressed high satisfaction with both the machine learning model and 
  - **Lack of Documentation for Client Feedback**: Client feedback was not documented, which may cause some requests or suggestions might get forgotten or misunderstood later on.
 
 **4.3.3 Actions**
+ - **Break down large issues into smaller, manageable tasks**: When creating new issues, ensure each one has a clear, focused objective that can be completed and tracked within a sprint. Encourage team members to split big themes into actionable steps.
 
+ - **Assign responsibility for documenting client feedback**: At each client meeting, designate a note-taker to promptly record all feedback, requests, and suggestions in a shared document or issue comment. This helps ensure nothing important gets lost or overlooked.
 ---
 ### 4.4. Adjustments For Next Sprint
