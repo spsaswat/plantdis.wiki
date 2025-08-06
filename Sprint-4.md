@@ -5,5 +5,13 @@
 ### [week 2 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-2-Meetings-Summary)
 
 ## 2. Solved Issues In Sprint 4
-| [issue 78](https://github.com/spsaswat/plantdis/issues/78) | [issue 79](https://github.com/spsaswat/plantdis/issues/79) | [issue 81](https://github.com/spsaswat/plantdis/issues/81) | [issue 88](https://github.com/spsaswat/plantdis/issues/88) | [issue 89](https://github.com/spsaswat/plantdis/issues/89) | [issue 90](https://github.com/spsaswat/plantdis/issues/90) | [issue 91](https://github.com/spsaswat/plantdis/issues/91) |
-|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|------------------------------------------------------------|
+
+| Issue Link                                                | Issue Title                                            |
+|-----------------------------------------------------------|--------------------------------------------------------|
+| [issue 78](https://github.com/spsaswat/plantdis/issues/78) | Train segmentation model with prepared datasets         |
+| [issue 79](https://github.com/spsaswat/plantdis/issues/79) | Collect more segment dataset for training              |
+| [issue 81](https://github.com/spsaswat/plantdis/issues/81) | Prepare Plant Species Recognition Dataset              |
+| [issue 88](https://github.com/spsaswat/plantdis/issues/88) | Set up CI Pipeline with GitHub Actions                 |
+| [issue 89](https://github.com/spsaswat/plantdis/issues/89) | Design and Create Background for Hero Section Phone Mockup |
+| [issue 90](https://github.com/spsaswat/plantdis/issues/90) | Upgrade Google Sign-In to fix IOS building failed problem |
+| [issue 91](https://github.com/spsaswat/plantdis/issues/91) | Merge New and Existing Segmentation Datasets           |
