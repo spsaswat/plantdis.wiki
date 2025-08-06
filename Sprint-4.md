@@ -35,10 +35,11 @@
 
 ---
 ### 4.3. Sprint Retrospective
-**What went well**<br>
+**What went well**
 
 **What didn’t**
 
 **Actions**
+
 ---
 ### 4.4. Adjustments For Next Sprint
