@@ -28,7 +28,31 @@
 
 ## 4. Sprint 4 Review and Reflection
 ### 4.1. Sprint 4 Review Summary:
+During the Sprint 4 review meeting, our team met with tutor to demonstrate the progress we had made and to receive further feedback. The meeting included a detailed demonstration of newly implemented features, a discussion of the challenges encountered, and our reflections on the sprint's outcomes.
 
+**Key Activities:**
+
+* We summarized the key achievements of Sprint 4, highlighting our response to previous feedback.
+* The tutor reviewed the significant updates to the application, particularly the new user-centric features.
+* We demonstrated:
+    * A fully functional introductory website.
+    * Improvements in model performance.
+    * A fix for an issue on the iOS system.
+    * The addition of a CI/CD (Continuous Integration/Continuous Deployment) pipeline.
+
+**Individual Reflections:**
+
+* Each team member presented their individual contributions, the challenges they faced, and their key learnings from Sprint 4.
+
+**Tutor Feedback:**
+
+The tutor commended the team's technical execution and offered several key recommendations to optimize your project management and development processes:
+
+1.  **Establish a Systematic Requirements Documentation Process:** The tutor advised that you should not only listen to user communication and feedback but also document it systematically. This includes maintaining a clear stakeholder communication log and a user requirements document to ensure that all feature development has traceability. This means that every feature can be traced back to its original requirement source.
+
+2.  **Decompose Large Topics into Smaller, Manageable Units:** The tutor emphasized the importance of decomposing large topics or features (Epics) into specific User Stories and technical Tasks. This iterative approach not only reduces development risk and makes issues easier to locate, but it also enables the team to deliver concrete, measurable value in each Sprint.
+
+3.  **Optimize Work Planning and Respond to Unforeseen Situations:** The team mentioned that they had to work extra hours over the weekend due to online discussions with the client and making minor adjustments to the website. Regarding the team member's suggestion to "prepare backup plans for special situations," the tutor strongly agreed and considered it an excellent idea. At the same time, he added that the team should strive to schedule all project work within the designated project days to avoid using personal time and to ensure the project's sustainability.
 ---
 
 ### 4.2. Stakeholder Feedback and How It Was Addressed
