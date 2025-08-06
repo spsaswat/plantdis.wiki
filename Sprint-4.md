@@ -58,3 +58,7 @@ The client expressed high satisfaction with both the machine learning model and 
  - **Assign responsibility for documenting client feedback**: At each client meeting, designate a note-taker to promptly record all feedback, requests, and suggestions in a shared document or issue comment. This helps ensure nothing important gets lost or overlooked.
 ---
 ### 4.4. Adjustments For Next Sprint
+- Refine Issue Scope Definition: Implement a more structured approach to issue scoping by breaking down broad themes into specific, measurable tasks with clear acceptance criteria. 
+- Strengthen Communication and Documentation Practices: Enhance regular communication between team members and stakeholders through scheduled feedback sessions and follow-up meetings. Implement consistent documentation practices to record all client feedback, decisions, and action items in meeting notes and shared documents to ensure nothing gets forgotten or misunderstood.
+- Model Performance Testing and Optimization: Conduct comprehensive testing of the current segmentation model and leaf-species classifier using diverse datasets to identify potential performance bottlenecks. Plan iterative model refinement sessions to optimize accuracy and efficiency based on real-world usage patterns and edge cases.
+- Stakeholder Communication Improvements: Enhance schedule regular check-ins with stakeholders to ensure alignment and capture feedback in real-time, reducing the risk of miscommunication and ensuring all requirements are properly documented and addressed.
