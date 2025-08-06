@@ -38,7 +38,7 @@
 **4.3.1 What went well**
  - **On-time delivery, high efficiency**: Every committed task was finished on or before the target date. We maintained a smooth flow in our Kanban board, closed all sprint stories, and needed no spill-over to the next iteration.
  - **Noticeable model-performance gains**: After data augmentation and hyper-parameter tuning, the segmentation model improved by more than 5 pp, now exceeding 90 % IoU / accuracy. The newly-built leaf-species classifier (MobileNet V2 backbone) reached > 96 % accuracy on the test set.
- - **UI / UX upgrades to meet stakeholder feedback**: We updated the web frontend with clearer product descriptions, simplified navigation, and added numerous vivid images to illustrate the app. We also fully addressed iOS compatibility issues with the web version. Client feedback was very positive.
+ - **UI / UX upgrades to meet stakeholder feedback**: We updated the web frontend with clearer product descriptions, simplified navigation, and added numerous vivid images to illustrate the app. We also solved the web version. Client feedback was very positive.
  - **Strong team dynamics**: Our team collaborated well, communicated effectively, and maintained a positive atmosphere. This allowed us to overcome many challenges together.
 
 **4.3.2 What didn’t**
