@@ -163,6 +163,11 @@ M6 | Flutter-Firebase Integration | ~100%
 
 <br> <hr>
 
+## Reflective & Execution
+Our [Consolidated Risk Log](https://github.com/spsaswat/plantdis/wiki/Consolidated-Risk-Log) records the potential risks identified during the project development process, impact analysis, and corresponding response plans.
+
+<br> <hr>
+
 ## Sprints 
 This section contains sprint summaries, key accomplishments, blockers, and goals for each sprint phase.
 
