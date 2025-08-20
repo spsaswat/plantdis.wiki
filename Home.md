@@ -9,7 +9,7 @@ Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentatio
 |:--------|:---------|
 | **Project Overview** | 1. [Project Introduction](#project-introduction)<br>2. [Project Vision](#project-vision)<br>3. [Technologies Overview](#technologies-overview)<br>4. [Team Members and Responsibilities](#team-members-and-responsibilities) |
 | **Application Design** | 5. [Application Description](#application-description)<br>6. [Core Features](#core-features)<br>7. [User Stories, Personas, and Scenarios](#user-stories-personas-and-scenarios) |
-| **Planning & Execution** | 8. [Product Backlog](#product-backlog)<br> 9. [Consolidated Risk Log](#consolidated-risk-log) <br> 10.[Milestone Timeline](#milestone-timeline)<br>11. [Reflective & Execution](#reflective & execution) |
+| **Planning & Execution** | 8. [Product Backlog](#product-backlog)<br> 9. [Consolidated Risk Log](#consolidated-risk-log) <br> 10.[Milestone Timeline](#milestone-timeline)<br>11. [Reflective & Execution](#Reflective & Execution) |
 | **Sprint Retrospectives** | 12. [Sprints](#sprints) |
 | **Meeting Minutes** | 13. [Meeting Records](#meeting-records) |
 
@@ -164,7 +164,7 @@ M6 | Flutter-Firebase Integration | ~100%
 <br> <hr>
 
 ## Reflective & Execution
-Our [Consolidated Risk Log](https://github.com/spsaswat/plantdis/wiki/Consolidated-Risk-Log) records the potential risks identified during the project development process, impact analysis, and corresponding response plans.
+Our [Reflective & Execution](https://github.com/spsaswat/plantdis/wiki/Reflective-Execution) table is a project reflection log that tracks feedback, issues, improvement actions, and assigned responsibilities to ensure continuous project progress and quality.
 
 <br> <hr>
 
