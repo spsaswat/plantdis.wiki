@@ -202,7 +202,8 @@ Meeting notes are documented weekly to capture key discussions, stakeholder feed
 | [S1 week 4 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-4-Meetings-Summary)   | [S2 week 2 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-2-Meetings-Summary)   |
 | [S1 week 5 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-5-Meetings-Summary)   | [S2 week 3 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-3-Meetings-Summary)   |                                                                          
 | [S1 week 6 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-6-Meetings-Summary)   | [S2 week 4 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-4-Meetings-Summary)   |
-| [S1 week 7 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-7-Meetings-Summary)   |                                                                            |
+| [S1 week 7 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-7-Meetings-Summary)   | [S2 week 5 meetings]
+(https://github.com/spsaswat/plantdis/wiki/S2-Week-5-Meetings-Summary)   |
 | [S1 week 8 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-8-Meetings-Summary)   |                                                                            |
 | [S1 week 9 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-9-Meetings-Summary)   |                                                                            |
 | [S1 week 10 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-10-Meetings-Summary) |                                                                            |
