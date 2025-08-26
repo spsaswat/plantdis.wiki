@@ -7,13 +7,13 @@ Two sets of leaf images with **XML annotations** were selected for evaluation.
 
 Example outputs are shown below:  
 
-** predicted mask 001 **
+**predicted mask 001**
 <div style="display: flex; gap: 10px;">
   <img src="https://github.com/spsaswat/plantdis/blob/main/leaf_001_001_mask_union.png?raw=true" width="300">
   <img src="https://github.com/spsaswat/plantdis/blob/main/leaf_001_001_vis.jpg?raw=true" width="300">
 </div> 
 
-**　predicted mask 002 **
+**predicted mask 002**
 
 <div style="display: flex; gap: 10px;">
   <img src="https://github.com/spsaswat/plantdis/blob/main/leaf_001_003_mask_union.png?raw=true" width="300">
