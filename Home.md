@@ -174,8 +174,6 @@ This section will contain links to detailed test reports, such as the analysis o
 
 [Test Report: Background Detection Model](https://github.com/spsaswat/plantdis/wiki/Test-Report:-Background-Detection-Model)
 
-<br> <hr>
-
 [Test Report: Segmentation Detection Model](https://github.com/spsaswat/plantdis/wiki/Test-Report:-Segmentation-Detection-Model)
 
 <br> <hr>
