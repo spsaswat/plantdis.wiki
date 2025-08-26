@@ -9,7 +9,7 @@ Example outputs are shown below:
 
 **Ground truth vs. predicted mask**  
 ![mask_example](https://github.com/spsaswat/plantdis/blob/main/leaf_001_001_mask_union.png?raw=true)
-![vis_example](leaf_001_001_vis.jpg)  
+![vis_example](https://github.com/spsaswat/plantdis/blob/main/leaf_001_001_vis.jpg?raw=true)  
 
 **Another sample**  
 ![mask_example2](leaf_001_003_mask_union.png)  
