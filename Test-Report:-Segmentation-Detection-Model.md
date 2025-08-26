@@ -8,7 +8,7 @@ Two sets of leaf images with **XML annotations** were selected for evaluation.
 Example outputs are shown below:  
 
 **Ground truth vs. predicted mask**  
-![mask_example](leaf_001_001_mask_union.png)  
+![mask_example](leaf_001_001_mask_union.png)
 ![vis_example](leaf_001_001_vis.jpg)  
 
 **Another sample**  
