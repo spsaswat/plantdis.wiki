@@ -176,6 +176,10 @@ This section will contain links to detailed test reports, such as the analysis o
 
 <br> <hr>
 
+[Test Report: Segmentation Detection Model](https://github.com/spsaswat/plantdis/wiki/Test-Report:-Segmentation-Detection-Model)
+
+<br> <hr>
+
 ## Sprints 
 This section contains sprint summaries, key accomplishments, blockers, and goals for each sprint phase.
 
