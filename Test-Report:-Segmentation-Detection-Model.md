@@ -7,13 +7,13 @@ Two sets of leaf images with **XML annotations** were selected for evaluation.
 
 Example outputs are shown below:  
 
-**Ground truth vs. predicted mask**  
+**predicted mask 001**  
 ![mask_example](https://github.com/spsaswat/plantdis/blob/main/leaf_001_001_mask_union.png?raw=true)
 ![vis_example](https://github.com/spsaswat/plantdis/blob/main/leaf_001_001_vis.jpg?raw=true)  
 
-**Another sample**  
-![mask_example2](leaf_001_003_mask_union.png)  
-![vis_example2](leaf_001_003_vis.jpg)  
+**predicted mask 002**  
+![mask_example2](https://github.com/spsaswat/plantdis/blob/main/leaf_001_003_mask_union.png?raw=true)  
+![vis_example2](https://github.com/spsaswat/plantdis/blob/main/leaf_001_003_vis.jpg?raw=true)  
 
 ---
 
