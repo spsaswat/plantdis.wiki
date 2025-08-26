@@ -1,9 +1,9 @@
 # Segmentation Detection Model
 
-## 1. Data Preparation
+## Data Preparation
 Two sets of leaf images with **XML annotations** were selected for evaluation.  
 - Each image has an associated XML file that stores the **normalized polygon** of the leaf boundary.  
-- A pre-trained **segmentation model** was applied to these images to generate predicted segmentation masks.  
+- **segmentation model** was applied to these images to generate predicted segmentation masks.  
 
 Example outputs are shown below:  
 
