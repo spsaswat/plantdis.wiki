@@ -1,4 +1,4 @@
 # Sprint Velocity
 # Risks
 # Tasks
- - **Haoxiang Wang:** 
+ - **Haoxiang Wang:** During Sprint 5, I successfully trained disease detection models for corn, pepper, and grape, completing their respective training pipelines with MobileNet V2 as the backbone and validating performance on the dedicated datasets ([issue 105](https://github.com/spsaswat/plantdis/issues/105) and [issue 104](https://github.com/spsaswat/plantdis/issues/104)). In addition, I experimented with more advanced backbones to improve the accuracy and robustness of our plant classification models, which provided insights into potential directions for future optimization ([issue 108](https://github.com/spsaswat/plantdis/issues/108)).
