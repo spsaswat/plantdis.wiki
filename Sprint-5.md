@@ -94,3 +94,8 @@ The team conducted a self-assessment of its performance across several dimension
 - **Enhance communication.** Use weekly in-person meetings to actively clarify responsibilities and align on tasks, reducing the need for long online discussions. At the same time, check Teams regularly to avoid missing messages and keep replies timely.
 ---
 ### 4.4. Adjustments For Next Sprint
+**Resolve UI and Format Conflicts in AI Suggestion Feature**: Address the display issues in light mode where text becomes unreadable, and fix the mismatch between Markdown rendering on the frontend and plain text output from the backend. Confirm with the client whether the final output should be plain text or Markdown to ensure consistent rendering.
+
+**Optimize Risk Log Management**: Improve the risk tracking process by adding a clear responsibility column to assign ownership for each risk, and introducing a status column (e.g., Solved / Not Solved) to provide better visibility into the lifecycle of identified risks.
+
+**Enhance Cross-Team Communication**: Strengthen collaboration between different groups to improve interaction models with the app. Establish regular knowledge-sharing sessions and progress syncs to reduce miscommunication, align priorities, and accelerate issue resolution efficiency.
