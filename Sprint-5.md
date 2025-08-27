@@ -30,7 +30,42 @@
 
 ## 4. Sprint 5 Review and Reflection
 ### 4.1. Sprint 5 Review Summary:
+#### **4.1.1. Sprint 5 Accomplishments Review**
+The meeting began with each team member presenting their individual contributions during Sprint 5. The core tasks for the sprint were successfully completed, with significant progress made in documentation, web optimization, and model testing.
 
+#### **4.1.2. Current Blockers and Challenges**
+During the review, the team identified a critical blocker that requires urgent communication with the client:
+
+* **UI and Format Conflict in the AI Suggestion Feature:**
+    * **UI Display Issue:** Recent UI modifications made by the client for the "AI Suggestion" section have caused a visibility problem in **light mode**, where the text color is white, rendering it unreadable against the light background.
+    * **Content Format Mismatch:** The new UI applies **Markdown styling** to render the text. However, our backend prompt is currently configured to output **plain text** only. This creates a conflict between the generated output and the front-end rendering.
+
+    **Next Steps:** An immediate follow-up with the client is required to confirm whether the "AI Suggestion" text should be plain text or Markdown, allowing us to make the necessary technical adjustments.
+
+
+#### **4.1.3. Process Improvement Suggestions**
+Based on the experiences from this sprint, the team proposed the following process improvements:
+
+* **Optimize the Risk Log:**
+    1.  **Clarify Ownership:** Add a `Responsibility` column to the risk log to assign a clear owner to each risk.
+    2.  **Track Risk Status:** Add a status column (e.g., `Solved` or `Not Solved`) to more intuitively track the lifecycle of each risk.
+
+
+#### **4.1.4. Sprint 6 Preliminary Plan & Potential Obstacles**
+The team discussed the initial outlook for Sprint 6 and identified a primary potential challenge:
+
+* **Main Challenge:** Achieving a sufficiently high **test coverage** for the entire application. As feature integration increases, comprehensive testing will be critical to ensuring product quality and will be a key focus for Sprint 6 planning.
+
+
+#### **4.1.5. Team Self-Assessment**
+The team conducted a self-assessment of its performance across several dimensions:
+
+* **Planning and Organization:**
+    * **Strengths:** The team has a very clear and shared understanding of the overall project goals and direction.
+    * **Areas for Improvement:** There is a need for more detailed task planning, specifically to "create more detailed plans for smaller parts" by breaking down high-level objectives into more granular, executable sub-tasks.
+
+* **Execution and Collaboration:**
+    * **Areas for Improvement:** Communication between sub-teams should be more frequent to enhance synergy, resolve dependencies faster, and ensure alignment.
 
 ---
 
