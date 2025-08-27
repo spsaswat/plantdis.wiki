@@ -5,7 +5,6 @@
 | Category   | Risk                                                                 | Mitigation                                                                                   |
 |------------|----------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
 | **Data**   | The datasets for different plants are imbalanced, leading to biased model performance (low recall for minority classes). | Apply data augmentation and weighted loss functions to balance class performance.             |
-|            | Real-world test images may differ significantly from training datasets, reducing generalization ability. | Use domain adaptation techniques and enrich datasets with additional real-world samples.      |
 | **Technical** | Advanced backbones (e.g., MobileNetV3-Large, EfficientNet-Lite0) may not improve performance. | Adjust training strategies (learning rate, batch size) and compare results with baseline models. |
 |            | Quantization and lightweight deployment could cause accuracy loss on mobile devices. | Test multiple quantization methods (e.g., INT8, mixed precision) and evaluate trade-offs.     |
 | **Progress**  | Hyperparameter tuning may take longer than expected, delaying model integration and testing. | Use automated tuning methods (grid search, Bayesian optimization) and prioritize key parameters. |
