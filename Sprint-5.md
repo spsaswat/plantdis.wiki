@@ -1,5 +1,17 @@
 # Sprint Velocity
+
 # Risks
+
+| Category   | Risk                                                                 | Mitigation                                                                                   |
+|------------|----------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
+| **Data**   | The datasets for different plants are imbalanced, leading to biased model performance (low recall for minority classes). | Apply data augmentation and weighted loss functions to balance class performance.             |
+|            | Real-world test images may differ significantly from training datasets, reducing generalization ability. | Use domain adaptation techniques and enrich datasets with additional real-world samples.      |
+| **Technical** | Advanced backbones (e.g., MobileNetV3-Large, EfficientNet-Lite0) may not improve performance. | Adjust training strategies (learning rate, batch size) and compare results with baseline models. |
+|            | Quantization and lightweight deployment could cause accuracy loss on mobile devices. | Test multiple quantization methods (e.g., INT8, mixed precision) and evaluate trade-offs.     |
+| **Progress**  | Hyperparameter tuning may take longer than expected, delaying model integration and testing. | Use automated tuning methods (grid search, Bayesian optimization) and prioritize key parameters. |
+|            | GPU resources may be insufficient when training multiple models simultaneously. | Schedule training tasks in batches and optimize code for faster convergence.                  |
+
+
 # Tasks
  - **Haoxiang Wang:** During Sprint 5, I successfully trained disease detection models for corn, pepper, and grape, completing their respective training pipelines with MobileNet V2 as the backbone and validating performance on the dedicated datasets ([issue 105](https://github.com/spsaswat/plantdis/issues/105) and [issue 104](https://github.com/spsaswat/plantdis/issues/104)). In addition, I experimented with more advanced backbones to improve the accuracy and robustness of our plant classification models, which provided insights into potential directions for future optimization ([issue 108](https://github.com/spsaswat/plantdis/issues/108)).
 - **Runfeng Li**: During Sprint 5, my main contributions were concentrated in three areas: project documentation improvement, front-end web page optimization, and key model testing. 1. Documentation: (1) Created [Consolidated Risk Log](https://github.com/spsaswat/plantdis/wiki/Consolidated-Risk-Log) of the project. (2) Completed  [Reflective Execution](https://github.com/spsaswat/plantdis/wiki/Reflective-Execution) documentation in collaboration with Yuqian. 2. Web Optimization: According to customer requirements, the illustrations of all core functions of the official website have been updated([Issue #111](https://github.com/spsaswat/plantdis/issues/111)). For the final effect, please visit: [plantdis.github.io](https://plantdis.github.io/). 3. Model Testing: Completed testing of the background detection model ([Issue #107](https://github.com/spsaswat/plantdis/issues/107)) And wrote a detailed [Test Report: Background Detection Model](https://github.com/spsaswat/plantdis/wiki/Test-Report:-Background-Detection-Model)。
