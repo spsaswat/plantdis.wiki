@@ -1,6 +1,6 @@
 # Sprint Velocity
 ## Sprint 5 Burndown Graph
-<img alt="sprint5_burndown" src="https://github.com/user-attachments/assets/9acd6372-cc9c-4d99-85a6-0f8deb5cad39" />
+<img alt="Sprint 5 Burndown Graph" src="https://github.com/user-attachments/assets/ea0d4582-1f04-42eb-ab12-d2ff1941eefc" />
 
 
 # Risks
