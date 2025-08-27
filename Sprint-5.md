@@ -28,8 +28,8 @@
 - **Yifan Jiang**: During Sprint 5, I established a comprehensive unit testing foundation for the Flutter plant disease detection application, completing several test files covering core data models and utility classes with proper mock implementations and edge case validation ([issue 112](https://github.com/spsaswat/plantdis/issues/112)). Additionally, I started UI tests for key UI components including plant list views, camera capture functionality, and analysis result displays, providing solid test coverage for the application's user interface layer ([issue 114](https://github.com/spsaswat/plantdis/issues/114)).
 
 
-## 4. Sprint 4 Review and Reflection
-### 4.1. Sprint 4 Review Summary:
+## 4. Sprint 5 Review and Reflection
+### 4.1. Sprint 5 Review Summary:
 
 
 ---
