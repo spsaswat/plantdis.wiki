@@ -7,8 +7,8 @@ Haoxiang Wang, Runfeng Li, Yifan Jiang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Sasw
 ### Goals
 1.  Prepare for the Sprint 5 review.
 2.  Present Sprint 5 progress to the academic tutor and gather actionable feedback.
-3.  Discuss the preliminary plan and potential obstacles for Sprint 6.
-4.  Identify key areas for team process improvement based on tutor suggestions.
+3.  Sync with the client on recent feature changes and identify any blockers.
+4.  Consolidate feedback and define immediate action items for the team.
 
 ---
 
@@ -17,18 +17,21 @@ Haoxiang Wang, Runfeng Li, Yifan Jiang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Sasw
 | Time | Item | Presenter | Notes |
 | :--- | :--- | :--- | :--- |
 | **Start of the Day Team Meeting** (10:00-10:20) | 1. Align on Sprint 5 final tasks.<br>2. Coordinate the completion of Wiki documentation. | All Team Members | - The team confirmed the remaining tasks required to successfully conclude Sprint 5.<br>- A coordinated effort was planned to complete and polish all relevant documentation on the GitHub Wiki. |
-| **Tutor Meeting** (11:00-11:45) | 1. Report individual progress for Sprint 5.<br>2. Discuss project documentation and receive feedback.<br>3. Identify current blockers and Sprint 6 risks.<br>4. Discuss team process improvements. | Team & Tutor | - Each team member presented their individual contributions and work completed during Sprint 5.<br>- The tutor reviewed the project's **Risk Log** and provided two specific suggestions:<br>  1. Add a **'Responsibility'** column to assign ownership for each identified risk.<br>  2. Add a status column to track if a risk has **'Been solved or not'**.<br>- The team reported a minor blocker concerning **Markdown** formatting but confirmed it is not impeding overall progress.<br>- Looking ahead to Sprint 6, achieving adequate **test coverage** was identified as a potential obstacle.<br>- Improvements in two areas:<br>  1. **Planning and Organization:** While the high-level project goals are clear, the team should create more detailed plans for smaller, specific sub-tasks.<br>  2. **Communication:** The various sub-teams increase our communication frequency to improve synergy. |
+| **Tutor Meeting** (11:00-11:45) | 1. Report individual progress for Sprint 5.<br>2. Discuss project documentation and receive feedback.<br>3. Identify Sprint 6 risks.<br>4. Discuss team process improvements. | Team & Tutor | - Each team member presented their individual contributions and work completed during Sprint 5.<br>- The tutor reviewed the project's **Risk Log** and suggested adding **'Responsibility'** and **'Status'** columns.<br>- The tutor discussed ML model integration with the **Flutter Team**, noting the current **pipeline requires modification**.<br>- Looking ahead to Sprint 6, achieving adequate **test coverage** was identified as a potential obstacle.<br>- The team was advised to improve **planning for sub-tasks** and increase **communication between sub-teams**. |
+| **Client Meeting** (14:00-14:45) | 1. Discuss "AI Suggestion" feature.<br>2. Address UI changes and format conflict. 3. Discuss web optimization | Team & Client | - The team discussed the recent UI modifications made by the client to the "AI Suggestion" feature.<br>- A critical blocker was identified and raised with the client:<br>  **UI Display Issue:** In light mode, the new UI causes text to appear white on a light background, making it unreadable.<br> |
+| **End of Day Team Meeting** (16:30-16:50) | 1. Summarize feedback from all meetings.<br>2. Confirm and assign action items. | All Team Members | - The team recapped the key takeaways from both the Tutor and Client meetings.<br>- **From Tutor:** Confirmed the action to update the Risk Log and the need to focus on more granular task planning.<br>- **From Client:** Confirmed the urgency of resolving the UI/text format conflict for the AI Suggestion feature.<br>- Priorities were set for the following day, starting with the client follow-up and Risk Log updates. |
 
 ---
 
 ### Action Items
-1.  **Update Risk Log:** Add 'Responsibility' and 'Status (Solved/Not Solved)' columns to the project's Risk Log on the GitHub Wiki, as per the tutor's feedback.
-2.  **Refine Sprint 6 Planning:** Break down high-level Sprint 6 objectives into more granular tasks and user stories to improve project tracking and execution.
-3.  **Enhance Sub-team Communication:** Implement more frequent and brief check-in meetings between sub-teams to discuss progress and resolve cross-team dependencies.
-4.  **Finalize Documentation:** All team members are to complete their pending documentation updates on the Wiki to finalize Sprint 5 deliverables.
+1.  **Clarify AI Suggestion Format:** Follow up with the client to finalize the text format (Markdown vs. plain text) and resolve the UI visibility issue.
+2.  **Update Risk Log:** Add 'Responsibility' and 'Status (Solved/Not Solved)' columns to the project's Risk Log, as per the tutor's feedback.
+3.  **Refine Sprint 6 Planning:** Break down high-level Sprint 6 objectives into more granular tasks, including the necessary pipeline modifications.
+4.  **Enhance Sub-team Communication:** Implement more frequent check-in meetings between sub-teams to resolve dependencies.
 
 ---
 
 ### Feedback
-* **Tutor:** The tutor expressed satisfaction with the team's progress in Sprint 5. The feedback provided was constructive, focusing on enhancing risk management, improving the granularity of task planning, and fostering better inter-team communication for the upcoming sprint.
-* **Team:** The team acknowledged the tutor's valuable feedback and committed to implementing the suggested improvements, starting immediately with the updates to the Risk Log.
+* **Tutor:** The tutor's feedback was constructive, focusing on improving risk management, planning granularity, and inter-team communication.
+* **Client:** The client's recent UI changes have introduced a critical blocker that requires immediate clarification on technical requirements (text format) before development can proceed.
+* **Team:** The team has acknowledged all feedback and defined clear action items to address the points raised by both the tutor and the client.
