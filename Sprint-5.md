@@ -75,7 +75,19 @@ The team conducted a self-assessment of its performance across several dimension
 ---
 ### 4.3. Sprint Retrospective
 **4.3.1 What went well**
+### Reflection — What Went Well (Sprint 5)
 
+- **On-time delivery.** We met our sprint goals on schedule. Tasks were broken down clearly and tracked closely, which kept the team focused and reduced last-minute risk.
+
+- **Strong model performance.** The models trained this sprint achieved high accuracy and stable validation results. They are ready for practical use and for TFLite deployment.
+
+- **CI/CD added.** We set up a basic CI/CD pipeline for training and export. It now runs key checks automatically and produces consistent artifacts, which saves time and prevents regressions.
+
+- **Comprehensive testing and fast feedback.** We tested the models thoroughly (confusion matrix, classification report, and test set evaluation). Results were shared quickly in the channel, and we acted on feedback within the same day.
+
+- **Successful integration.** We integrated the background-check module and the segmentation model into the pipeline. The components now work together smoothly and support later feature work.
+
+- **Team coordination.** Handoffs were clear, PRs were reviewed in a timely manner, and documentation was updated alongside code. This improved speed and reduced rework.
 
 **4.3.2 What didn’t**
 
