@@ -88,7 +88,7 @@ The team conducted a self-assessment of its performance across several dimension
 - **Team coordination.** Handoffs were clear, PRs were reviewed in a timely manner, and documentation was updated alongside code. This improved speed and reduced rework.
 
 **4.3.2 What didn’t**
-
+- **Delayed communication.** Team communication was sometimes not timely, with online replies occasionally taking half a day, which slowed down decision-making and task progress.
 
 **4.3.3 Actions**
 
