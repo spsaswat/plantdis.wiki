@@ -4,7 +4,7 @@
 
 
 # Risks
-
+[Consolidated-Risk-Log](https://github.com/spsaswat/plantdis/wiki/Consolidated-Risk-Log)
 | Category   | Risk                                                                 | Mitigation                                                                                   |
 |------------|----------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
 | **Data**   | The datasets for different plants are imbalanced, leading to biased model performance (low recall for minority classes). | Apply data augmentation and weighted loss functions to balance class performance.             |
