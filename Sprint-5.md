@@ -91,6 +91,6 @@ The team conducted a self-assessment of its performance across several dimension
 - **Delayed communication.** Team communication was sometimes not timely, with online replies occasionally taking half a day, which slowed down decision-making and task progress.
 
 **4.3.3 Actions**
-
+- **Enhance communication.** Use weekly in-person meetings to actively clarify responsibilities and align on tasks, reducing the need for long online discussions. At the same time, check Teams regularly to avoid missing messages and keep replies timely.
 ---
 ### 4.4. Adjustments For Next Sprint
