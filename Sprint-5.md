@@ -1,9 +1,9 @@
-# Sprint Velocity
+# 1. Sprint Velocity
 ## Sprint 5 Burndown Graph
 <img alt="屏幕截图 2025-08-27 120622" src="https://github.com/user-attachments/assets/7f6784c2-8f61-47a3-b25d-1b9ba1213f53" />
 
 
-# Risks
+# 2. Risks
 [Consolidated-Risk-Log](https://github.com/spsaswat/plantdis/wiki/Consolidated-Risk-Log)
 | Category   | Risk                                                                 | Mitigation                                                                                   |
 |------------|----------------------------------------------------------------------|----------------------------------------------------------------------------------------------|
@@ -14,7 +14,7 @@
 |            | GPU resources may be insufficient when training multiple models simultaneously. | Schedule training tasks in batches and optimize code for faster convergence.                  |
 
 
-# Tasks
+# 3. Tasks
  - **Haoxiang Wang:** During Sprint 5, I successfully trained disease detection models for corn, pepper, and grape, completing their respective training pipelines with MobileNet V2 as the backbone and validating performance on the dedicated datasets ([issue 105](https://github.com/spsaswat/plantdis/issues/105) and [issue 104](https://github.com/spsaswat/plantdis/issues/104)). In addition, I experimented with more advanced backbones to improve the accuracy and robustness of our plant classification models, which provided insights into potential directions for future optimization ([issue 108](https://github.com/spsaswat/plantdis/issues/108)).
 
 - **Runfeng Li**: During Sprint 5, my main contributions were concentrated in three areas: project documentation improvement, front-end web page optimization, and key model testing. 1. Documentation: (1) Created [Consolidated Risk Log](https://github.com/spsaswat/plantdis/wiki/Consolidated-Risk-Log) of the project. (2) Completed  [Reflective Execution](https://github.com/spsaswat/plantdis/wiki/Reflective-Execution) documentation in collaboration with Yuqian. 2. Web Optimization: According to customer requirements, the illustrations of all core functions of the official website have been updated([Issue #111](https://github.com/spsaswat/plantdis/issues/111)). For the final effect, please visit: [plantdis.github.io](https://plantdis.github.io/). 3. Model Testing: Completed testing of the background detection model ([Issue #107](https://github.com/spsaswat/plantdis/issues/107)) And wrote a detailed [Test Report: Background Detection Model](https://github.com/spsaswat/plantdis/wiki/Test-Report:-Background-Detection-Model)。
@@ -26,3 +26,26 @@
 - **Xiaoyu Li:** Trained and validated **plant disease classification** models for **potato, tomato, and apple**, completing their respective training pipelines with MobileNet V2, standardized evaluation (confusion matrix & classification report), and exported **TFLite** for mobile deployment ([issue 103](https://github.com/spsaswat/plantdis/issues/103) and [issue 105](https://github.com/spsaswat/plantdis/issues/105)). Also completed a **leaf species classification** model with the same pipeline and export workflow to support on-device testing ([issue 83](https://github.com/spsaswat/plantdis/issues/83)).
 
 - **Yifan Jiang**: During Sprint 5, I established a comprehensive unit testing foundation for the Flutter plant disease detection application, completing several test files covering core data models and utility classes with proper mock implementations and edge case validation ([issue 112](https://github.com/spsaswat/plantdis/issues/112)). Additionally, I started UI tests for key UI components including plant list views, camera capture functionality, and analysis result displays, providing solid test coverage for the application's user interface layer ([issue 114](https://github.com/spsaswat/plantdis/issues/114)).
+
+
+## 4. Sprint 4 Review and Reflection
+### 4.1. Sprint 4 Review Summary:
+
+
+---
+
+### 4.2. Stakeholder Feedback and How It Was Addressed
+
+
+---
+### 4.3. Sprint Retrospective
+**4.3.1 What went well**
+
+
+**4.3.2 What didn’t**
+
+
+**4.3.3 Actions**
+
+---
+### 4.4. Adjustments For Next Sprint
