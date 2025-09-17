@@ -1,8 +1,12 @@
 ### Date
 Aug 27, 2025
 
+---
+
 ### Participants
 Haoxiang Wang, Runfeng Li, Yifan Jiang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Saswat Panda (Client), Ethan Teber-Rossi (Tutor)
+
+---
 
 ### Goals
 1.  Prepare for the Sprint 5 review.
