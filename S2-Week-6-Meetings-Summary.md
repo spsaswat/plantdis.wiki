@@ -12,7 +12,6 @@ Haoxiang Wang, Runfeng Li, Yifan Jiang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Sasw
 3.  Sync with the client on recent feature changes and identify any blockers.
 4.  Consolidate feedback and define immediate action items for the team.
 
----
 
 ### Discussion Topics
 
@@ -23,7 +22,6 @@ Haoxiang Wang, Runfeng Li, Yifan Jiang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Sasw
 | **Client Meeting** (14:00-14:15) | 1. Discuss "AI Suggestion" feature.<br>2. Address UI changes and format conflict.<br> 3. Discuss web optimization | Team & Client | - The team discussed the recent UI modifications made by the client to the "AI Suggestion" feature.<br>- A critical blocker was identified and raised with the client:<br>  **UI Display Issue:** In light mode, the new UI causes text to appear white on a light background, making it unreadable.<br> |
 | **End of Day Team Meeting** (16:30-16:50) | 1. Summarize feedback from all meetings.<br>2. Confirm and assign action items. | All Team Members | - The team recapped the key takeaways from both the Tutor and Client meetings.<br>- **From Tutor:** Confirmed the action to update the Risk Log and the need to focus on more granular task planning.<br>- **From Client:** Confirmed the urgency of resolving the UI problem. |
 
----
 
 ### Action Items
 1.  **Clarify AI Suggestion Format:** Follow up with the client to finalize the text format (Markdown vs. plain text) and resolve the UI visibility issue.
@@ -31,7 +29,6 @@ Haoxiang Wang, Runfeng Li, Yifan Jiang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Sasw
 3.  **Refine Sprint 6 Planning:** Break down high-level Sprint 6 objectives into more granular tasks, including the necessary pipeline modifications.
 4.  **Enhance Sub-team Communication:** Implement more frequent check-in meetings between sub-teams to resolve dependencies.
 
----
 
 ### Feedback
 * **Tutor:** The tutor's feedback was constructive, focusing on improving risk management, planning granularity, and inter-team communication.
