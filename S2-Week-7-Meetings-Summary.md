@@ -1,19 +1,19 @@
-**Date**
+## Date
 
 Sep 17, 2025
 
-**Participants**
+## Participants
 
 Haoxiang Wang, Runfeng Li, Yifan Jiang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Saswat Panda (Client), Ethan Teber-Rossi (Tutor)
 
-**Goals**
+## Goals
 
 * Review progress since Sprint 5 and prepare for today's meetings.
 * Present Sprint 5 achievements to the academic tutor and discuss Sprint 6 tasks.
 * Sync with the client and discuss project direction.
 * Define Sprint 6 action items, tasks, and team responsibilities.
 
-**Discussion Topics**
+## Discussion Topics
 
 | Time | Item | Presenter | Notes |
 |---|---|---|---|
@@ -22,14 +22,14 @@ Haoxiang Wang, Runfeng Li, Yifan Jiang, Xiaoyu Li, Yuqian Zhang, Jinwen Wu, Sasw
 | **Client Meeting** (13:00-14:00) | Discussion topics to be added after the meeting. | Team & Client | **Notes to be added after the meeting.** |
 | **End of Day Team Meeting** (16:00-16:30) | 1. Add Sprint 6 issues and update the backlog. <br> 2. Finalize Sprint 6 plan. <br> 3. Define team member responsibilities for Sprint 6. | All Team Members | - The team will create new issues for Sprint 6 and update the project backlog. <br> - The team will finalize the overall plan for Sprint 6. <br> - Individual tasks and responsibilities for the sprint will be assigned. |
 
-**Action Items**
+## Action Items
 
 * **Create Test Documentation:** Develop a comprehensive test report as advised by the tutor, including a list of functions, test cases, and a summary of test results (performance and logical tests).
 * **Finalize Sprint 6 Tasks:** Based on the tutor's feedback, break down the high-level Sprint 6 objectives (integration, testing, documentation) into specific, actionable tasks.
 * **Prepare Pitch and Poster:** Begin working on the pitch video and poster, focusing on a high-level narrative for non-technical audiences, as per the tutor's instructions.
 * **Update Backlog & Assign Tasks:** After the End of Day meeting, update the project backlog and assign new Sprint 6 tasks to team members.
 
-**Feedback**
+## Feedback
 
 * **Tutor:** The feedback was focused on preparing for the final sprint, emphasizing the importance of thorough testing and high-quality final deliverables (documentation, poster, pitch).
 * **Client:** **(Feedback to be added after the meeting).**
