@@ -1,5 +1,3 @@
-# Test Case Document
-
 | Test ID | Feature / Button | Preconditions | Test Steps | Expected Result | Actual Result | Pass / Fail | Remarks |
 |---------|------------------|---------------|------------|-----------------|---------------|-------------|---------|
 | TC-001  | Register Button (Navigation) | User is on the login page | 1. Open APP <br> 2. On the login page, click "Register" button | User is redirected to the registration page | As expected  | Pass |         |
