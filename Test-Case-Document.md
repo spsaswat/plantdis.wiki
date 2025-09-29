@@ -1,0 +1,12 @@
+# Test Case Document
+
+| Test ID | Feature / Button | Preconditions | Test Steps | Expected Result | Actual Result | Pass / Fail | Remarks |
+|---------|------------------|---------------|------------|-----------------|---------------|-------------|---------|
+| TC-001  | Register Button (Navigation) | User is on the login page | 1. Open APP <br> 2. On the login page, click "Register" button | User is redirected to the registration page | As expected  | Pass |         |
+| TC-002  | Registration Form | User is on the registration page and does not have an existing account | 1. Enter valid email <br> 2. Enter password <br> 3. Re-enter password for confirmation <br> 4. Click "Register" button | User is successfully registered and redirected to the next page | As expected  | Pass |         |
+| TC-003  | Registration Form - Invalid Email | User is on the registration page | 1. Enter invalid email format <br> 2. Enter password <br> 3. Re-enter password <br> 4. Click "Register" button | System displays an error message like "Invalid email format" and prevents registration | As expected | Pass |         |
+| TC-004  | Registration Form - Password Mismatch | User is on the registration page | 1. Enter valid email <br> 2. Enter password <br> 3. Re-enter a different password <br> 4. Click "Register" button | System displays an error message "Passwords do not match" and prevents registration | As expected  | Pass |         |
+| TC-005  | Login Button | User is on the welcome screen (not logged in) | 1. Open APP <br> 2. On the welcome screen, click "Login" button | User is redirected to the login page | As expected | Pass |         |
+| TC-006  | Login with Valid Credentials | User has a valid account and is on the login page | 1. Enter registered email <br> 2. Enter correct password <br> 3. Click "Get Started" button | User is successfully logged in and redirected to the main application page | As expected  | Pass |         |
+| TC-007  | Login with Invalid Credentials | User has an account and is on the login page | 1. Enter registered email <br> 2. Enter wrong password <br> 3. Click "Get Started" button | System displays error message like "Invalid email or password" and prevents login | As expected | Pass |         |
+| TC-008  | Login with Empty Fields | User is on the login page | 1. Leave email field empty <br> 2. Leave password field empty <br> 3. Click "Get Started" button | System displays error message like "Email and password are required" and prevents login | As expected  | Pass |         |
