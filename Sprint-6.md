@@ -5,6 +5,16 @@
 # 2. Risks
 [Consolidated-Risk-Log](https://github.com/spsaswat/plantdis/wiki/Consolidated-Risk-Log)
 
+During the project closing phase, we recorded one of the following technical obstacles to track and resolve before delivery: **Local Integration Test Dependency Blockage**
+
+* Status and Scope: In preparation for executing critical Integration Tests, the team attempted to introduce new external dependencies within the local development environment.
+
+* Issue Recorded: This action resulted in a dependency conflict that temporarily prevents the project from launching successfully. Crucially, this issue is strictly local: the conflicted changes and dependencies have not been pushed to the shared repository or the final delivery branch.
+
+* Completed Work: Notably, the project's Unit Tests and Widget Tests were both completed successfully, confirming the functional integrity of individual components.
+
+* Open Item: The current focus is on isolating and resolving this local technical barrier. This is a necessary step to unlock the Integration Tests, ensuring the final deliverable has the confirmed capability for smooth system-level operation before handover.
+
 # 3. Tasks
  - **Haoxiang Wang:** 
 
