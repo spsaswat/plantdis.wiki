@@ -157,10 +157,10 @@ M6 | Flutter-Firebase Integration | ~100%
 |-----------|-------|--------|
 | M1 | Segmentation retraining | ~100% |
 | M2 | Chain of Model training | ~100% |
-| M3 | Model integration with flutter | ~20% |
+| M3 | Model integration with flutter | ~100% |
 | M4 | Website development | ~100% |
-| M5 | Data labelling | ~71% |
- M6 | Testing | ~14% 
+| M5 | Data labelling | ~100% |
+ M6 | Testing | ~100% 
 
 <br> <hr>
 
