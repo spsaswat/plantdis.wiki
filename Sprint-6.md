@@ -16,7 +16,7 @@ During the project closing phase, we recorded one of the following technical obs
 * Open Item: The current focus is on isolating and resolving this local technical barrier. This is a necessary step to unlock the Integration Tests, ensuring the final deliverable has the confirmed capability for smooth system-level operation before handover.
 
 # 3. Tasks
- - **Haoxiang Wang:** 
+ - **Haoxiang Wang:** During Sprint 6, my main contributions were focused on testing, model improvement, and dataset validation: 1. I tested all button functionalities of the application and created a [*Test Case Document*](https://github.com/spsaswat/plantdis/wiki/Test-Case-Document) on the Wiki page to systematically record the results. 2. In response to client feedback on the poor performance of the corn segmentation model, I identified the issue in the model output, modified it, and retrained the model to resolve the problem. 3. I searched for and collected real plant leaf images from Australian farms to conduct additional testing and validation, ensuring the models are robust in real-world scenarios.  
 
 - **Runfeng Li**: During Sprint 6, my main contributions were concentrated in three areas: 1. Documentation: I organized the meeting minutes and updated the Reflective Execution according to recent project adjustments and team feedback. 2. Web Optimization: According to client feedback, I modified and updated the core function illustration pictures on the webpage. For the final effect, please visit: [plantdis.github.io](https://plantdis.github.io/). 3. Poster & Pitch: I initiated the preparation for the pitch, creating the main PPT, and writing the video script that will be used in the pitch.
 
