@@ -55,6 +55,16 @@ With the project officially closing, the immediate focus shifts to the final adm
 
 ### 4.2. Stakeholder Feedback and How It Was Addressed
 
+During Sprint 6, stakeholders provided several pieces of feedback regarding the user experience and model accuracy. The main points and our corresponding solutions are as follows:
+1. **Viewing Previously Processed Results **  
+   - *Feedback:* When reviewing previously processed plant images, the system only displayed the plant selection step rather than the complete detailed report.  
+   - *Resolution:* We updated the workflow so that the full AI-generated report is displayed alongside the plant selection option. Users can still override the detected plant, but they now have access to the full diagnostic results for better clarity.  
+2. **Back Button and Default Segmentation Model **  
+   - *Feedback:* Returning to the results page via the back button did not refresh the view with the latest output, and the default segmentation model was incorrectly set to TFLite instead of ONNX.  
+   - *Resolution:* We implemented a refresh trigger on the back button to reload the latest results, and updated the default segmentation model to ONNX for consistency across sessions.  
+3. **Model Detection Accuracy – Apple Leaves**  
+   - *Feedback:* The model occasionally misclassified healthy regions of apple leaves, leading to inaccurate results.  
+   - *Resolution:* We identified dataset limitations as the root cause and decided to incorporate additional apple leaf images into the training dataset. This will strengthen the model’s accuracy in distinguishing healthy tissue from diseased areas.  
 
 ---
 ### 4.3. Sprint Retrospective
