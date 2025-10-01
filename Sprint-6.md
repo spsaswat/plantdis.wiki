@@ -25,7 +25,7 @@ During the project closing phase, we recorded one of the following technical obs
 2. Selectable Detection Models: Enhanced the analysis workflow by integrating a model selection interface. This grants users the flexibility to choose the most appropriate disease detection model for their specific needs, increasing the tool's versatility for expert users.
 3. Testing and Quality Assurance: Developed a suite of unit and widget tests to ensure application robustness. This effort has resulted in significant test coverage for critical workflows, including image processing and model interaction, thereby reducing the risk of future regressions.
 
-- **Yuqian Zhang**: 
+- **Yuqian Zhang**: During Sprint 6, I focused on documentation and pitch preparation.I contributed to maintaining and updating project documentation to ensure clarity and traceability of completed tasks. I also played a key role in preparing the pitch, helping structure the flow, refine key messages, and align the content with client expectations. In addition, I designed and produced the project poster, which visually summarized our objectives, workflow, and outcomes, ensuring that the material was professional and engaging for stakeholders.
 
 - **Xiaoyu Li:** 
 
