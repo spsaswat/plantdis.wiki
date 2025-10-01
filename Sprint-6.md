@@ -18,8 +18,8 @@
 
 - **Yifan Jiang**: 
 
-# 4. Sprint 5 Review and Reflection
-### 4.1. Sprint 5 Review Summary
+# 4. Sprint 6 Review and Reflection
+### 4.1. Sprint 6 Review Summary
 
 ---
 
