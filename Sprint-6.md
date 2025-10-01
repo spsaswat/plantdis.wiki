@@ -29,7 +29,7 @@ During the project closing phase, we recorded one of the following technical obs
 
 - **Xiaoyu Li:** 
 
-- **Yifan Jiang**: 
+- **Yifan Jiang**: During Sprint 6, my main contributions centered on strengthening the testing framework for the application. I expanded unit tests for core data models, services, and utilities to ensure business logic correctness, developed comprehensive UI tests for key pages and widgets while addressing Firebase initialization issues with mock setups, and started integration and performance tests structure to validate app startup workflows. These efforts improved test coverage and application reliability, but there is still a need to improve the CI/CD code quality and variable reference judgment criteria.
 
 # 4. Sprint 6 Review and Reflection
 ### 4.1. Sprint 6 Review Summary
