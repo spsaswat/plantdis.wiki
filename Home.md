@@ -191,7 +191,7 @@ This section contains sprint summaries, key accomplishments, blockers, and goals
 
 [Sprint 5](https://github.com/spsaswat/plantdis/wiki/Sprint-5): Continue image data annotation, test model performance, and retrain segmentation model based on evaluation results. 
 
-[Sprint 6]( ): Integrate the trained models with the Flutter app, continue training the detection model, evaluate performance, and provide feedback based on test results.
+[Sprint 6](https://github.com/spsaswat/plantdis/wiki/Sprint-6): Integrate the trained models with the Flutter app, continue training the detection model, evaluate performance, and provide feedback based on test results.
 
 <br> <hr>
 
