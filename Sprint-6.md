@@ -8,7 +8,7 @@
 # 3. Tasks
  - **Haoxiang Wang:** 
 
-- **Runfeng Li**: 
+- **Runfeng Li**: During Sprint 6, my main contributions were concentrated in three areas: project documentation, front-end web page optimization, and pitch preparation. 1. Documentation: I organized the meeting minutes for several weeks and updated the Reflective Execution document according to recent project adjustments and team feedback. 2. Web Optimization: According to client feedback, I modified and updated the core function illustrations on the official website. For the final effect, please visit: plantdis.github.io. 3. Poster & Pitch: I initiated the preparation for the pitch, creating the main PPT, and writing the video script that will be used in the pitch.
 
 - **Jinwen Wu**: 
 
