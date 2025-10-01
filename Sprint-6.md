@@ -58,3 +58,15 @@ With the project officially closing, the immediate focus shifts to the final adm
 
 ---
 ### 4.3. Sprint Retrospective
+**4.3.1 What went well**  
+- **Full app delivery.** We completed the full development of the application, and a series of tests confirmed that all core functions are working correctly.  
+- **Fast issue resolution.** We responded promptly to client feedback about inaccurate detection results. The issue was traced to an error in the Pepper disease detection model’s output format, and we quickly fixed it by adjusting the output and retraining the model.  
+- **Well-organized documentation.** All project documents have been archived on the GitHub Wiki page, making them easy to access and reference at any time. 
+ 
+**4.3.2 What didn’t**  
+- **Limited interaction with client.** During meetings with the client, interaction was lacking. Most of the time the client asked questions and provided feedback, while we did not proactively provide enough explanations or context.  
+
+**4.3.3 Actions**  
+- **Proactive communication.** Prepare structured presentations or demos before client meetings, so the team can clearly explain progress, decisions, and challenges rather than only responding to questions.  
+- **Meeting preparation.** Assign a rotating “meeting lead” role to ensure key talking points and updates are ready in advance, improving clarity and engagement.  
+- **Encourage interaction.** Allocate time during meetings for the team to ask clarifying questions or share insights, making the communication two-way and more effective.  
