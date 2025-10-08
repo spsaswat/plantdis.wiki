@@ -19,15 +19,15 @@
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|
-| 2.1 | Project Vision Statement | Day/Deadline TBD | Project Manager | Vision statement finalized and aligned with project goals. |  |
-| 2.2 | Meeting Minutes | Weekly | Secretary/Recorder | All meetings documented and stored on shared drive. |  |
-| 2.3 | Risk Log | Day/Deadline TBD | Project Manager | All risks identified, assessed, and mitigation steps included. |  |
-| 2.4 | Sprint Retrospective and Review Notes | After each sprint | Team Leads | Sprint feedback documented using selected technique. |  |
-| 2.5 | Future Road Map | Day/Deadline TBD | Project Manager | Roadmap reflects next steps and sustainability plan. |  |
-| 2.6 | User Documentation | Day/Deadline TBD | User Support Team | User manual clearly explains usage and troubleshooting. |  |
-| 2.7 | User Manual | Day/Deadline TBD | Documentation Team | User guide formatted, proofread, and approved. |  |
-| 2.8 | Delivery Presentation PPT | Final Week | Presentation Team | PPT ready for final delivery presentation. |  |
-| 2.9 | Sprint Grade Case | Final Week | All teammates | All sprint-related assessments submitted. | |
+| 2.1 | Project Vision Statement | 15/10/2025| Runfeng, Yuqian | Vision statement finalized and aligned with project goals. |  |
+| 2.2 | Meeting Minutes | weekly | Runfeng, Yuqian | All meetings documented and stored on shared drive. |  |
+| 2.3 | Risk Log | 15/10/2025 | Runfeng, Yuqian| All risks identified, assessed, and mitigation steps included. |  |
+| 2.4 | Sprint Retrospective and Review Notes | 15/10/2025 | Runfeng, Yuqian | Sprint feedback documented using selected technique. |  |
+| 2.5 | Future Road Map | 15/10/2025 | Runfeng, Yuqian | Roadmap reflects next steps and sustainability plan. |  |
+| 2.6 | User Documentation | 15/10/2025 | Runfeng, Yuqian | User manual clearly explains usage and troubleshooting. |  |
+| 2.7 | User Manual | 15/10/2025 | Runfeng, Yuqian | User guide formatted, proofread, and approved. |  |
+| 2.8 | Delivery Presentation PPT | 15/10/2025 | Runfeng, Yuqian | PPT ready for final delivery presentation. |  |
+| 2.9 | Sprint Grade Case | 15/10/2025 | Runfeng, Yuqian | All sprint-related assessments submitted. | |
 
 ---
 
