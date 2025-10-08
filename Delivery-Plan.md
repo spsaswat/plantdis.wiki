@@ -1,8 +1,8 @@
-# 🗂️ Project Delivery Summary
+# Project Delivery Summary
 
 ---
 
-## 🥇 1. Achievements
+## 1. Achievements
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|
@@ -14,7 +14,7 @@
 
 ---
 
-## 📚 2. Documents
+## 2. Documents
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|
@@ -30,7 +30,7 @@
 
 ---
 
-## 🧠 3. Models
+## 3. Models
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|
@@ -44,7 +44,7 @@
 
 ---
 
-## 💻 4. Code
+## 4. Code
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|
