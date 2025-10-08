@@ -41,7 +41,7 @@
 | 3.4 | All training code (Jupyter Notebook) | 15/10/2025 | Haoxiang, Xiaoyu | Training notebooks uploaded and executable. | [ ] |
 | 3.5 | Document model info and version dependencies | 15/10/2025 | Haoxiang, Xiaoyu | Docs include model architecture, parameters, metrics, and dependencies. | [ ] |
 | 3.6 | Dataset Description Document | 15/10/2025 | Haoxiang, Xiaoyu | Dataset sources, preprocessing, and splits clearly described. | [ ] |
-| 3.7 | Model Test Report | 15/10/2025 | Haoxiang, Xiaoyu | Evaluation results and improvement areas included. | [ ] |
+| 3.7 | Model Test Report | 08/10/2025 | Haoxiang, Xiaoyu, Runfeng, Yuqian| Evaluation results and improvement areas included. | [ ] |
 
 ---
 
