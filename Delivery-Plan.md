@@ -9,7 +9,7 @@
 | 1.1 | App | 15/10/2025 | App Flutter Team | App functions and UI fully tested and demo-ready. |  |
 | 1.2 | Poster & Pitch | 10/10/2025 | Yuqian, Runfeng | Poster and pitch slides approved by client. |  |
 | 1.3 | Webpage | 08/10/2025 | Runfeng | Webpage deployed successfully with all features operational. |  |
-| 1.4 | Demo | 15/10/2025 | Team Leads | Functional demo presented successfully to client. | |
+| 1.4 | Demo | Final week | All Teammates | Functional demo presented successfully to client. | |
 | 1.5 | Documentation | Final week | All Teammates | All documentation files complete and accurate. |  |
 
 ---
