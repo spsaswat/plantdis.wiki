@@ -17,13 +17,13 @@
 | | User Manual | Day/Deadline TBD | Documentation Team | User guide formatted, proofread, and approved. | Pending |
 | | Delivery Presentation PPT | Final Week | Presentation Team | PPT ready for final delivery presentation. | Pending |
 | | Sprint Grade Case | Final Week | Project Manager | All sprint-related assessments submitted. | Pending |
-| **Models** | Upload all files to shared drive | Final Week | All Teams | All models, datasets, and notebooks uploaded. | Pending |
-| | All Models | Day/Deadline TBD | ML Team | All model files uploaded and verified. | Pending |
-| | All dataset we used | Day/Deadline TBD | ML Team | All datasets organized and labeled. | Pending |
-| | All training code (Jupyter Notebook) | Day/Deadline TBD | ML Team | Training notebooks uploaded and executable. | Pending |
-| | Document model info and version dependencies | Day/Deadline TBD | ML Team | Docs include model architecture, parameters, metrics, and dependencies. | Pending |
-| | Dataset Description Document | Day/Deadline TBD | ML Team | Dataset sources, preprocessing, and splits clearly described. | Pending |
-| | Model Test Report | Day/Deadline TBD | ML Team | Evaluation results and improvement areas included. | Pending |
+| **Models** | Upload all files to shared drive | 08/10/2025 | Haoxiang, Xiaoyu | All models, datasets, and notebooks uploaded. | Pending |
+| | All Models | 08/10/2025 | Haoxiang, Xiaoyu | All model files uploaded and verified. | Pending |
+| | All dataset we used | 08/10/2025 | Haoxiang, Xiaoyu | All datasets organized and labeled. | Pending |
+| | All training code (Jupyter Notebook) | 08/10/2025 | Haoxiang, Xiaoyu | Training notebooks uploaded and executable. | Pending |
+| | Document model info and version dependencies | 08/10/2025 | Haoxiang, Xiaoyu | Docs include model architecture, parameters, metrics, and dependencies. | Pending |
+| | Dataset Description Document | 08/10/2025 | Haoxiang, Xiaoyu | Dataset sources, preprocessing, and splits clearly described. | Pending |
+| | Model Test Report | 08/10/2025 | Haoxiang, Xiaoyu | Evaluation results and improvement areas included. | Pending |
 | **Code** | Application Architecture | Day/Deadline TBD | Dev Team | lib folder structure, routing, and dependencies documented. | Pending |
 | | Build, Testing, and Deployment | Day/Deadline TBD | DevOps | Build, test, and deployment processes clearly described. | Pending |
 | | Build Process | Day/Deadline TBD | DevOps | .aab and .ipa build instructions verified. | Pending |
