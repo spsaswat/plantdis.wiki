@@ -6,7 +6,6 @@
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|
-|  | Achievements | Day/Deadline TBD | Team | All deliverables completed according to project scope. | |
 | 1.1 | App | 15/10/2025 | App Flutter Team | App functions and UI fully tested and demo-ready. |  |
 | 1.2 | Poster & Pitch | 10/10/2025 | Yuqian, Runfeng | Poster and pitch slides approved by client. |  |
 | 1.3 | Webpage | 08/10/2025 | Runfeng | Webpage deployed successfully with all features operational. |  |
