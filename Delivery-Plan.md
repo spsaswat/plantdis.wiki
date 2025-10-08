@@ -49,11 +49,11 @@
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|
-| 4.1 | Application Architecture | Day/Deadline TBD | Dev Team | lib folder structure, routing, and dependencies documented. | [ ] |
-| 4.2 | Build, Testing, and Deployment | Day/Deadline TBD | DevOps | Build, test, and deployment processes clearly described. | [ ] |
-| 4.3 | Build Process | Day/Deadline TBD | DevOps | .aab and .ipa build instructions verified. | [ ] |
-| 4.4 | Testing Strategy | Day/Deadline TBD | QA Team | All test coverage and methods documented. | [ ] |
-| 4.5 | CI/CD Pipeline | Day/Deadline TBD | DevOps | GitHub Actions pipeline configured and tested. | [ ] |
-| 4.6 | Infrastructure & Third-Party Services | Day/Deadline TBD | DevOps | Firebase auth, DB, analytics, and monitoring configured. | [ ] |
-| 4.7 | Code Analysis Framework | Day/Deadline TBD | DevOps | Static code analysis setup and rules documented. | [ ] |
-| 4.8 | Credentials and Access | Day/Deadline TBD | Security Lead | Credential transfer plan and API key management finalized. | [ ] |
+| 4.1 | Application Architecture | 15/10/2025 | Yifan | lib folder structure, routing, and dependencies documented. | [ ] |
+| 4.2 | Build, Testing, and Deployment | 15/10/2025 | Yifan | Build, test, and deployment processes clearly described. | [ ] |
+| 4.3 | Build Process | 15/10/2025 | Yifan | .aab and .ipa build instructions verified. | [ ] |
+| 4.4 | Testing Strategy | 15/10/2025 | Yifan | All test coverage and methods documented. | [ ] |
+| 4.5 | CI/CD Pipeline | 15/10/2025 | Jinwen | GitHub Actions pipeline configured and tested. | [ ] |
+| 4.6 | Infrastructure & Third-Party Services | 15/10/205 | Jinwen | Firebase auth, DB, analytics, and monitoring configured. | [ ] |
+| 4.7 | Code Analysis Framework | 15/10/2025 | Jinwen | Static code analysis setup and rules documented. | [ ] |
+| 4.8 | Credentials and Access | 15/10/2025 | Jinwen | Credential transfer plan and API key management finalized. | [ ] |
