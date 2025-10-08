@@ -7,11 +7,11 @@
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|
 |  | Achievements | Day/Deadline TBD | Team | All deliverables completed according to project scope. | |
-| 1.1 | App | Day/Deadline TBD | App Development Team | App functions and UI fully tested and demo-ready. |  |
-| 1.2 | Poster & Pitch | Day/Deadline TBD | Design & Presentation Team | Poster and pitch slides approved by client. |  |
-| 1.3 | Webpage | Day/Deadline TBD | Web Team | Webpage deployed successfully with all features operational. |  |
-| 1.4 | Demo | Day/Deadline TBD | Team Leads | Functional demo presented successfully to client. | |
-| 1.5 | Documentation | Day/Deadline TBD | All Teams | All documentation files complete and accurate. |  |
+| 1.1 | App | 15/10/2025 | App Flutter Team | App functions and UI fully tested and demo-ready. |  |
+| 1.2 | Poster & Pitch | 10/10/2025 | Yuqian, Runfeng | Poster and pitch slides approved by client. |  |
+| 1.3 | Webpage | 08/10/2025 | Runfeng | Webpage deployed successfully with all features operational. |  |
+| 1.4 | Demo | 15/10/2025 | Team Leads | Functional demo presented successfully to client. | |
+| 1.5 | Documentation | Final week | All Teammates | All documentation files complete and accurate. |  |
 
 ---
 
