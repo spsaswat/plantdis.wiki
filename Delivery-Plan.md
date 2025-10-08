@@ -27,7 +27,7 @@
 | 2.6 | User Documentation | Day/Deadline TBD | User Support Team | User manual clearly explains usage and troubleshooting. |  |
 | 2.7 | User Manual | Day/Deadline TBD | Documentation Team | User guide formatted, proofread, and approved. |  |
 | 2.8 | Delivery Presentation PPT | Final Week | Presentation Team | PPT ready for final delivery presentation. |  |
-| 2.9 | Sprint Grade Case | Final Week | Project Manager | All sprint-related assessments submitted. | |
+| 2.9 | Sprint Grade Case | Final Week | All teammates | All sprint-related assessments submitted. | |
 
 ---
 
