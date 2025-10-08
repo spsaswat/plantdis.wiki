@@ -6,12 +6,12 @@
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|
-| 1.1 | Achievements | Day/Deadline TBD | Team | All deliverables completed according to project scope. | [ ] |
-| 1.2 | App | Day/Deadline TBD | App Development Team | App functions and UI fully tested and demo-ready. | [ ] |
-| 1.3 | Poster & Pitch | Day/Deadline TBD | Design & Presentation Team | Poster and pitch slides approved by client. | [ ] |
-| 1.4 | Webpage | Day/Deadline TBD | Web Team | Webpage deployed successfully with all features operational. | [ ] |
-| 1.5 | Demo | Day/Deadline TBD | Team Leads | Functional demo presented successfully to client. | [ ] |
-| 1.6 | Documentation | Day/Deadline TBD | All Teams | All documentation files complete and accurate. | [ ] |
+|  | Achievements | Day/Deadline TBD | Team | All deliverables completed according to project scope. | [ ] |
+| 1.1 | App | Day/Deadline TBD | App Development Team | App functions and UI fully tested and demo-ready. | [ ] |
+| 1.2 | Poster & Pitch | Day/Deadline TBD | Design & Presentation Team | Poster and pitch slides approved by client. | [ ] |
+| 1.3 | Webpage | Day/Deadline TBD | Web Team | Webpage deployed successfully with all features operational. | [ ] |
+| 1.4 | Demo | Day/Deadline TBD | Team Leads | Functional demo presented successfully to client. | [ ] |
+| 1.5 | Documentation | Day/Deadline TBD | All Teams | All documentation files complete and accurate. | [ ] |
 
 ---
 
