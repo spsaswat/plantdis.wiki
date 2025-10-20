@@ -8,11 +8,11 @@ Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentatio
 | Section | Contents |
 |:--------|:---------|
 | **Project Overview** | 1. [Project Introduction](#project-introduction)<br>2. [Project Vision](#project-vision)<br>3. [Technologies Overview](#technologies-overview)<br>4. [Team Members and Responsibilities](#team-members-and-responsibilities) |
-| **Application Design** | 5. [Application Description](#application-description)<br>6. [Core Features](#core-features)<br>7. [User Stories, Personas, and Scenarios](#user-stories-personas-and-scenarios) |
-| **Planning & Execution** | 8. [Product Backlog](#product-backlog)<br> 9. [Consolidated Risk Log](#consolidated-risk-log) <br> 10. [Milestone Timeline](#milestone-timeline)<br>11. [Reflective and Execution](#reflective-and-execution)
-| **Testing** | 12. [Test Report](#test-report)<br>
-| **Sprint Retrospectives** | 13. [Sprints](#sprints) |
-| **Meeting Minutes** | 14. [Meeting Records](#meeting-records) |
+| **Application Design** | 5. [Application Description](#application-description)<br>6. [Core Features](#core-features)<br>7. [User Stories, Personas, and Scenarios](#user-stories-personas-and-scenarios) <br> 8. [PlantDis Application User Manual](#PlantDis-Application-User-Manual) |
+| **Planning & Execution** | 9. [Product Backlog](#product-backlog)<br> 10. [Consolidated Risk Log](#consolidated-risk-log) <br> 11.  [Milestone Timeline](#milestone-timeline)<br> 12. [Reflective and Execution](#reflective-and-execution)
+| **Testing** | 13. [Test Report](#test-report)<br>
+| **Sprint Retrospectives** | 14. [Sprints](#sprints) |
+| **Meeting Minutes** | 15. [Meeting Records](#meeting-records) |
 
 
 ---
@@ -125,6 +125,22 @@ This section presents use stories, user personas, and practical scenarios to ill
 [Personas](https://github.com/spsaswat/plantdis/wiki/Personas)
 
 [Scenarios](https://github.com/spsaswat/plantdis/wiki/Scenarios)
+
+<br> <hr>
+
+## PlantDis Application User Manual
+Welcome to the PlantDis User Manual
+Whether you're a farmer seeking quick crop disease diagnosis or a gardening enthusiast, PlantDis aims to be your pocket-sized smart plant doctor.
+
+This manual guides you through getting started, detailing every step from taking photos to receiving professional AI recommendations. Here, you'll find:
+
+* Quick Start: Explore all features on the main interface.
+* Core Diagnosis: Learn how to get accurate disease analysis in just a few simple steps.
+* Advanced Features: Explore how to chat with AI, adjust detection thresholds, and customize other settings.
+* FAQ: Quickly find answers to your questions.
+* Click the link below to read the full manual and begin your smart diagnosis journey!
+
+➡️ [[Read the Full User Manual | User-Manual]](https://github.com/spsaswat/plantdis/wiki/PlantDis-Application-User-Manual)
 
 <br> <hr>
 
