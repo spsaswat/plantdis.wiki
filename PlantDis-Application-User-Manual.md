@@ -1,5 +1,3 @@
-# **PlantDis Application User Manual**
-
 ## **1. Welcome to PlantDis!**
 
 Welcome! PlantDis is an intelligent plant disease diagnostic tool designed for farmers, gardening enthusiasts, and agricultural researchers. By using advanced artificial intelligence, our application helps you quickly and accurately identify diseases on plant leaves and provides relevant advice to help you better manage plant health.
