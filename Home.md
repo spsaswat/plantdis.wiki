@@ -230,3 +230,5 @@ Meeting notes are documented weekly to capture key discussions, stakeholder feed
 | [S1 week 12 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-12-Meetings-Summary) | [S2 week 10 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-10-Meetings-Summary)                                                                                         |
 
 ## Future Road Map
+Define the project's evolution path from the current demo version to a deployable, maintainable, and scalable product—establishing phase objectives, key milestones, task assignments, risk mitigation strategies, and quantitative metrics to guide delivery.
+
