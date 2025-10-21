@@ -13,6 +13,7 @@ Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentatio
 | **Testing** | 13. [Test Report](#test-report)<br>
 | **Sprint Retrospectives** | 14. [Sprints](#sprints) |
 | **Meeting Minutes** | 15. [Meeting Records](#meeting-records) |
+| **Future Plan** | 16. [Future Road Map](#Future-Road-Map) |
 
 
 ---
@@ -209,6 +210,7 @@ This section contains sprint summaries, key accomplishments, blockers, and goals
 
 [Sprint 6](https://github.com/spsaswat/plantdis/wiki/Sprint-6): Integrate the trained models with the Flutter app, continue training the detection model, evaluate performance, and provide feedback based on test results.
 
+[Sprint Retrospective and Review Notes](https://github.com/spsaswat/plantdis/wiki/Sprint-Retrospective-and-Review-Notes): 
 <br> <hr>
 
 ## Meeting Records
