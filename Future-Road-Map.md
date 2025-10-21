@@ -14,7 +14,7 @@
 
 ---
 
-## 2) Phased Path (no timelines)
+## 2) Phased Path
 
 ### Phase A | Solidify & Prepare
 - [ ] **Experience polish:** Streamline the “Upload → Results → Suggestions” journey; reduce unnecessary steps/wait time.
