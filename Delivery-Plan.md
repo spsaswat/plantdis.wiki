@@ -6,11 +6,11 @@
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Status | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|----------------|
-| 1.1 | App | 15/10/2025 | App Flutter Team | App functions and UI fully tested and demo-ready. |  |  |
-| 1.2 | Poster & Pitch | 10/10/2025 | Yuqian, Runfeng | Poster and pitch slides approved by client. |  |  |
-| 1.3 | Webpage | 08/10/2025 | Runfeng | Webpage deployed successfully with all features operational. |  |  |
-| 1.4 | Demo | Final week | All Teammates | Functional demo presented successfully to client. | |  |
-| 1.5 | Documentation | Final week | All Teammates | All documentation files complete and accurate. |  |  |
+| 1.1 | App | 15/10/2025 | App Flutter Team | App functions and UI fully tested and demo-ready. | ✅  |  |
+| 1.2 | Poster & Pitch | 10/10/2025 | Yuqian, Runfeng | Poster and pitch slides approved by client. | ✅  |  |
+| 1.3 | Webpage | 08/10/2025 | Runfeng | Webpage deployed successfully with all features operational. | ✅  |  |
+| 1.4 | Demo | Final week | All Teammates | Functional demo presented successfully to client. | ✅ |  |
+| 1.5 | Documentation | Final week | All Teammates | All documentation files complete and accurate. |✅   |  |
 
 ---
 
@@ -18,14 +18,14 @@
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Status | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|----------------|
-| 2.1 | Project Vision Statement | 15/10/2025| Runfeng, Yuqian | Vision statement finalized and aligned with project goals. |  |  |
-| 2.2 | Meeting Minutes | weekly | Runfeng, Yuqian | All meetings documented and stored on shared drive. |  |  |
-| 2.3 | Risk Log | 15/10/2025 | Runfeng, Yuqian| All risks identified, assessed, and mitigation steps included. |  |  |
-| 2.4 | Sprint Retrospective and Review Notes | 15/10/2025 | Runfeng, Yuqian | Sprint feedback documented using selected technique. |  |  |
-| 2.5 | Future Road Map | 15/10/2025 | Runfeng, Yuqian | Roadmap reflects next steps and sustainability plan. |  |  |
-| 2.6 | User Manual | 15/10/2025 | Runfeng, Yuqian | User guide formatted, proofread, and approved. |  |  |
-| 2.7 | Delivery Presentation PPT | Final week | All Teammates | PPT ready for final delivery presentation. |  |  |
-| 2.8 | Sprint Grade Case | Final week | All Teammates | All sprint-related assessments submitted. | |  |
+| 2.1 | Project Vision Statement | 15/10/2025| Runfeng, Yuqian | Vision statement finalized and aligned with project goals. | ✅  |  |
+| 2.2 | Meeting Minutes | weekly | Runfeng, Yuqian | All meetings documented and stored on shared drive. | ✅  |  |
+| 2.3 | Risk Log | 15/10/2025 | Runfeng, Yuqian| All risks identified, assessed, and mitigation steps included. | ✅  |  |
+| 2.4 | Sprint Retrospective and Review Notes | 15/10/2025 | Runfeng, Yuqian | Sprint feedback documented using selected technique. | ✅  |  |
+| 2.5 | Future Road Map | 15/10/2025 | Runfeng, Yuqian | Roadmap reflects next steps and sustainability plan. | ✅  |  |
+| 2.6 | User Manual | 15/10/2025 | Runfeng, Yuqian | User guide formatted, proofread, and approved. | ✅  |  |
+| 2.7 | Delivery Presentation PPT | Final week | All Teammates | PPT ready for final delivery presentation. | ✅  |  |
+| 2.8 | Sprint Grade Case | Final week | All Teammates | All sprint-related assessments submitted. | ✅ |  |
 
 ---
 
@@ -47,11 +47,11 @@
 
 | No. | Plan | Day / Deadline | Responsible | Acceptance Criteria | Status | Client Signoff |
 |-----|-------|----------------|--------------|----------------------|----------------|----------------|
-| 4.1 | Application Architecture | 15/10/2025 | Yifan | lib folder structure, routing, and dependencies documented. |  |  |
-| 4.2 | Build, Testing, and Deployment | 15/10/2025 | Yifan | Build, test, and deployment processes clearly described. |  |  |
-| 4.3 | Build Process | 15/10/2025 | Yifan | .aab and .ipa build instructions verified. |  |  |
-| 4.4 | Testing Strategy | 15/10/2025 | Yifan | All test coverage and methods documented. | |  |
-| 4.5 | CI/CD Pipeline | 15/10/2025 | Jinwen | GitHub Actions pipeline configured and tested. |  |  |
-| 4.6 | Infrastructure & Third-Party Services | 15/10/205 | Jinwen | Firebase auth, DB, analytics, and monitoring configured. |  |  |
-| 4.7 | Code Analysis Framework | 15/10/2025 | Jinwen | Static code analysis setup and rules documented. | |  |
-| 4.8 | Credentials and Access | 15/10/2025 | Jinwen | Credential transfer plan and API key management finalized. | |  |
+| 4.1 | Application Architecture | 15/10/2025 | Yifan | lib folder structure, routing, and dependencies documented. | ✅  |  |
+| 4.2 | Build, Testing, and Deployment | 15/10/2025 | Yifan | Build, test, and deployment processes clearly described. | ✅  |  |
+| 4.3 | Build Process | 15/10/2025 | Yifan | .aab and .ipa build instructions verified. | ✅  |  |
+| 4.4 | Testing Strategy | 15/10/2025 | Yifan | All test coverage and methods documented. | ✅ |  |
+| 4.5 | CI/CD Pipeline | 15/10/2025 | Jinwen | GitHub Actions pipeline configured and tested. | ✅  |  |
+| 4.6 | Infrastructure & Third-Party Services | 15/10/205 | Jinwen | Firebase auth, DB, analytics, and monitoring configured. | ✅  |  |
+| 4.7 | Code Analysis Framework | 15/10/2025 | Jinwen | Static code analysis setup and rules documented. |✅  |  |
+| 4.8 | Credentials and Access | 15/10/2025 | Jinwen | Credential transfer plan and API key management finalized. |✅  |  |
