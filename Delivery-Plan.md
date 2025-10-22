@@ -25,7 +25,7 @@
 | 2.5 | Future Road Map | 15/10/2025 | Runfeng, Yuqian | Roadmap reflects next steps and sustainability plan. | ✅  |  |
 | 2.6 | User Manual | 15/10/2025 | Runfeng, Yuqian | User guide formatted, proofread, and approved. | ✅  |  |
 | 2.7 | Delivery Presentation PPT | Final week | All Teammates | PPT ready for final delivery presentation. | ✅  |  |
-| 2.8 | Sprint Grade Case | Final week | All Teammates | All sprint-related assessments submitted. | ✅ |  |
+| 2.8 | Sprint Grade Case | Final week | All Teammates | All sprint-related assessments submitted. |  |  |
 
 ---
 
