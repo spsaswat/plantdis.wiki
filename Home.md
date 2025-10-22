@@ -210,7 +210,7 @@ This section contains sprint summaries, key accomplishments, blockers, and goals
 
 [Sprint 6](https://github.com/spsaswat/plantdis/wiki/Sprint-6): Integrate the trained models with the Flutter app, continue training the detection model, evaluate performance, and provide feedback based on test results.
 
-[Sprint Retrospective and Review Notes](https://github.com/spsaswat/plantdis/wiki/Sprint-Retrospective-and-Review-Notes): 
+[Sprint Retrospective and Review Notes](https://github.com/spsaswat/plantdis/wiki/Sprint-Retrospective-and-Review-Notes): Sprint1-6 Summary
 <br> <hr>
 
 ## Meeting Records
