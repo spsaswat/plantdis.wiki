@@ -1,6 +1,6 @@
 ## Pre-Meeting Issues
 
-1. **Windows login issue identified during testing**
+1. Windows login issue identified during testing
 
 2. **Firebase Storage Limitation**
 → The free-tier Firebase storage cannot be accessed.
