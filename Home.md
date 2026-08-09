@@ -232,3 +232,10 @@ Meeting notes are documented weekly to capture key discussions, stakeholder feed
 ## Future Road Map
 Our [Future Road Map](https://github.com/spsaswat/plantdis/wiki/Future-Road-Map) define the project's evolution path from the current demo version to a deployable, maintainable, and scalable product—establishing phase objectives, key milestones, task assignments, risk mitigation strategies, and quantitative metrics to guide delivery.
 
+
+
+## 2026 S2 Documentation
+
+Access all documentation for Semester 2, 2026 here:
+
+[View 2026 S2 Documentation](2026-S2-Documentation)
