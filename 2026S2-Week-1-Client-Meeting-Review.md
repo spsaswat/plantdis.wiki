@@ -1,7 +1,7 @@
 ## Meeting Overview
 
 - **Date:** July 27, 2026
-- **Participants:** Yubin Zhan, Hanxiao Ma, Sharma Mukul, Zongjing Han, Saswat Panda, 
+- **Participants:** Yubin Zhan, Hanxiao Ma, Sharma Mukul, Zongjing Han, Saswat Panda
 - **Meeting purpose:** Review the previous semester’s progress, understand the current state of PlantDis, and organize work that could continue while awaiting further client guidance.
 
 ## Meeting Discussion Summary
