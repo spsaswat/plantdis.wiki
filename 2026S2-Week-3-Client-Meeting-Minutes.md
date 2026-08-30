@@ -38,9 +38,5 @@ Action | Owner | Status
 -- | -- | --
 Complete the assigned image folder | All team members | In progress
 Confirm whether freehand mask annotation should replace rectangular annotation | Team and client | Pending
-Investigate the causes of incorrect leaf classification | Development team | In progress
+Investigate the causes of incorrect leaf classification | All team members | In progress
 Prepare labelled data for drone-specific Mask R-CNN training | All team members | In progress
-
-</body></html><!--EndFragment-->
-</body>
-</html>
