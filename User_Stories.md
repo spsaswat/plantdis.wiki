@@ -6,6 +6,7 @@
 - [Students and Educators](#students-and-educators)
 - [Home Gardeners](#home-gardeners)
 - [Agricultural Professionals](#agricultural-professionals)
+- [Precision and Drone-Based Farming](#precision-and-drone-based-farming)
 
 ## Farmers
 
@@ -67,3 +68,21 @@
 
 ### User Story 17
 **As an agronomist studying different crop varieties**, I want to compare leaf health data from multiple plant types so I can identify common disease patterns and provide targeted solutions. 
+
+## Precision and Drone-Based Farming
+
+> Add user stories for drone batch processing and auto segmentation (Sprint4-5)
+
+### User Story 18 [(Issue #148)](https://github.com/spsaswat/plantdis/issues/148)
+**As a large-scale farmer**, I want to upload a drone image covering multiple plants and manually mark the leaves I want analysed, so that I can screen many leaves for disease in one batch instead of photographing each leaf individually.
+
+### User Story 19 [(Issue #148)](https://github.com/spsaswat/plantdis/issues/148)
+**As a user submitting a batch of leaf regions**, I want to see an overall summary plus each leaf's individual diagnosis and processing status, so that I can quickly find which leaves need attention within a large image.
+
+### User Story 20 [(Issue #155)](https://github.com/spsaswat/plantdis/issues/155)
+**As a user**, I want the app to automatically detect and segment leaf regions in my photo and let me correct the generated mask with brush and eraser tools before analysis, so that an inaccurate automatic segmentation doesn't produce a wrong diagnosis.
+
+### User Story 21 [(Issue #155)](https://github.com/spsaswat/plantdis/issues/155)
+**As a researcher**, I want to import an existing segmentation mask (.npy) for an image and submit it directly for disease analysis, so that I can reuse prior annotation work instead of starting over.
+
+
