@@ -2,7 +2,7 @@
 
 - **Date:** Aug 10, 2026
 - **Participants:** Yubin Zhan, Hanxiao Ma, Sharma Mukul, Zongjing Han, Saswat Panda
-- **Meeting purpose:** 
+- **Meeting purpose:** To review the manual segmentation implementation, discuss the accuracy of the existing disease detection model, and confirm the next data-labelling tasks for training a drone-specific Mask R-CNN model.
 
 ## Meeting Summary
 
@@ -40,3 +40,11 @@ Complete the assigned image folder | All team members | In progress
 Confirm whether freehand mask annotation should replace rectangular annotation | Team and client | Pending
 Investigate the causes of incorrect leaf classification | All team members | In progress
 Prepare labelled data for drone-specific Mask R-CNN training | All team members | In progress
+
+## Reflection and Improvement
+
+The team learned that successful feature implementation does not necessarily guarantee accurate analysis results. The quality of the model output also depends heavily on the quality and precision of the training data.
+
+The team should evaluate both the software workflow and the underlying data when reviewing model performance. Any change to the annotation method should also receive written client confirmation before being used as the basis for further development.
+
+
