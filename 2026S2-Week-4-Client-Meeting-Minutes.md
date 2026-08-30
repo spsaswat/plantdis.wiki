@@ -2,7 +2,7 @@
 
 - **Date:** Aug 17, 2026
 - **Participants:** Yubin Zhan, Hanxiao Ma, Sharma Mukul, Zongjing Han, Saswat Panda
-- **Meeting purpose:** 
+- **Meeting purpose:** To confirm the requirements for the automatic segmentation workflow.
 
 ## Meeting Discussion Summary
 
@@ -32,7 +32,17 @@ Each segmented leaf is passed separately to the disease detection model.
 
 The application displays the analysis results for the individual leaves.
 
+## Stakeholder Engagement
 
+The client provided clear functional requirements for the automatic segmentation workflow. The team translated these requirements into a defined sequence covering model selection, mask loading, mask editing and disease analysis.
+
+Responsibilities were clearly allocated during the meeting. Hanxiao Ma was assigned the automatic segmentation implementation, while the remaining members continued preparing labelled data for future model training.
+
+## Risks and Responses
+
+The test segmentation model may not accurately identify all leaves. Users will be able to manually correct the generated masks using brush and eraser tools.
+
+Users may have masks generated outside the PlantDis application. The workflow will support loading existing .npy mask files.
 
 ## Action Items
 
@@ -43,4 +53,9 @@ Continue labelling the assigned plant images | Yubin Zhan, Mukul and Zongjing Ha
 Integrate the final drone-specific model | Team and client | Pending model training
 Validate automatic segmentation and mask-editing results | Team and client | Pending
 
+## Reflection and Improvement
+
+The team learned that automatic segmentation should not rely entirely on model accuracy. Providing users with manual correction tools makes the workflow more reliable and allows the application to remain useful while the final drone-specific model is still being developed.
+
+Dividing the team between feature development and data labelling also allowed both tasks to progress simultaneously. Future issues should continue to identify clear owners, expected workflows and current technical limitations.
 
