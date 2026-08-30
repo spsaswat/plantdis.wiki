@@ -33,6 +33,15 @@
 - **Background:** Works with small-scale farmers to improve productivity and protect crops from diseases. Many farmers in his region lack access to modern technology and struggle with early disease identification.
 - **Needs:** An app that works on low-end Android devices and offline due to poor rural internet connectivity. Wants detailed yet accessible guidance on disease identification and treatment, with multilingual support (Arabic, English) and audio explanations for illiterate farmers. Values data storage and later synchronization when online.
 
+### Daniel - Large-Scale Crop Operations Manager
+
+> Add persona for drone-based large-scale farming (Sprint4-5)
+
+- **Age:** 38
+- **Occupation:** Operations Manager at a large-scale commercial farm
+- **Background:** Oversees disease monitoring across hundreds of hectares using drone imagery instead of manual field walkthroughs. Coordinates with agronomists to prioritise which areas need on-the-ground follow-up.
+- **Needs:** Uploading and checking one leaf at a time is impractical across a large field. Wants to upload a single drone image covering many plants, quickly mark the leaves of interest, and receive a batch report rather than photographing each leaf individually. Needs a clear summary that highlights which leaves or areas of the field require urgent attention.
+
 ---
 
 ## Educational Personas
