@@ -3,6 +3,7 @@
 ## Table of Contents
 - [Introduction](#introduction)
 - [Commercial Farming](#commercial-farming)
+- [Precision and Drone-Based Farming](#precision-and-drone-based-farming)
 - [Agricultural Research](#agricultural-research)
 - [Rural Extension Services](#rural-extension-services)
 - [Hobby Gardening](#hobby-gardening)
@@ -40,6 +41,36 @@ Scenarios illustrate how different users interact with the PlantDis application 
 - Obtains actionable treatment recommendations
 - Implements treatment plan to prevent crop loss
 
+## Precision and Drone-Based Farming
+
+
+### Scenario 5: Batch Disease Screening from a Drone Image
+
+> Add scenarios for drone batch processing and auto-segmentation review (Sprint4-5)
+
+**Actor:** Daniel, large-scale crop operations manager
+
+**Preconditions:**
+- Has captured a drone image covering a section of the field
+- Has PlantDis app installed with the drone batch-processing feature
+- Has registered account
+
+**Steps:**
+1. Daniel uploads a drone image covering multiple plants
+2. Selects the appropriate segmentation mode for manual leaf labelling
+3. Draws rectangular labels around the individual leaves he wants analysed
+4. Reviews and edits the marked regions, removing any mistaken selections
+5. Submits the marked leaf regions together as a batch
+6. The app processes the batch and shows a processing-status indicator
+7. Reviews the batch summary showing overall disease frequency across the image
+8. Opens individual leaf results to see each leaf's specific diagnosis
+9. Flags the affected areas for on-the-ground follow-up
+
+**Postconditions:**
+- Screens many leaves across a large field in a single submission
+- Identifies which specific areas of the field need urgent attention
+- Reduces the time spent photographing and uploading leaves individually
+
 ## Agricultural Research
 
 ### Scenario 2: Analyzing Disease Resistance in Crop Varieties
@@ -66,6 +97,30 @@ Scenarios illustrate how different users interact with the PlantDis application 
 - Efficiently analyzes large dataset of leaf images
 - Identifies patterns in disease resistance across varieties
 - Informs research directions and breeding strategies
+
+### Scenario 6: Reviewing and Correcting Automatic Segmentation Before Diagnosis
+
+> Add scenarios for drone batch processing and auto-segmentation review (Sprint4-5)
+
+**Actor:** Dr. Sarah Williams, senior plant scientist
+
+**Preconditions:**
+- Has uploaded a batch of leaf images for research analysis
+- The app's automatic segmentation feature is enabled
+
+**Steps:**
+1. Uploads a batch of leaf images from her device's gallery
+2. The app automatically detects and segments the leaf region in each image
+3. Reviews the auto-generated masks before disease analysis
+4. Notices one image's mask incorrectly includes background area
+5. Uses the brush tool to add the missing leaf area and the eraser tool to remove the incorrect background
+6. Confirms the corrected mask
+7. Submits all confirmed leaf masks for disease analysis
+8. Receives an individual diagnosis for each corrected leaf
+
+**Postconditions:**
+- Ensures inaccurate automatic segmentation does not distort her research results
+- Obtains reliable per-leaf diagnoses even when the underlying segmentation model is imperfect
 
 ## Rural Extension Services
 
