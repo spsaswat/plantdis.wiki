@@ -33,12 +33,21 @@ The client also provided additional plant data for annotation and requested that
 
 ## Action Items
 
-- **Client:** Provide the updated disease-analysis model during the coming week.
-- **Team:** Integrate the updated model into PlantDis once received and verify the analysis results.
-- **Team:** Benchmark and record the total processing time for a complete mask file after integrating the updated model.
-- **Hanxiao:** Continue validating the optimised mask-file processing workflow and confirm that the performance improvements do not affect required functionality.
-- **All team members:** Continue fixing issues detected through CI/CD, including both current-semester bugs and inherited unit-test failures.
-- **All team members:** Complete the five newly assigned data labelling tasks each.
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h2><span>Action Items</span></h2>
+Action Item | Owner | Status
+-- | -- | --
+Provide the updated disease-analysis model. | Client | Pending
+Integrate the updated model into PlantDis and verify the analysis results. | Team | Pending
+Benchmark and record the processing time for a complete mask file using the updated model. | Team | Pending
+Continue validating the optimised mask-file processing workflow. | Hanxiao Ma | In Progress
+Continue fixing bugs and unit-test failures identified through CI/CD. | Team | In Progress
+Complete five newly assigned data labelling tasks per member. | All Team Members | In Progress
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 ## Reflection and Improvement
 
