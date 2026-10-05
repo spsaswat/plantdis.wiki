@@ -220,9 +220,9 @@ Meeting notes are documented weekly to capture key discussions, stakeholder feed
 | [Week 6](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK6-Client-Meeting-Minutes) | [Week 3](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-3-Client-Meeting-Minutes) |
 | [Week 7](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK7-Client-Meeting-Minutes) | [Week 4](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-4-Client-Meeting-Minutes) |
 | [Week 8](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK8-Client-Meeting-Minutes) | [Week 5](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-5-Client-Meeting-Minutes) |
-| | [Week 6](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-6-Client-Meeting-Minutes) |
-| | [Week 7](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-7-Client-Meeting-Minutes) |
-| | [Week 8](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-8-Client-Meeting-Minutes) |
+| [Week 9](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK9-Client-Meeting-Minutes) | [Week 6](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-6-Client-Meeting-Minutes) |
+| [Week 10](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK10-Client-Meeting-Minutes) | [Week 7](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-7-Client-Meeting-Minutes) |
+| [Week 11](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK11-Client-Meeting-Minutes) | [Week 8](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-8-Client-Meeting-Minutes) |
 
 The 2025 meeting records are on the [2025 Archive](https://github.com/spsaswat/plantdis/wiki/2025-Archive) page.
 
