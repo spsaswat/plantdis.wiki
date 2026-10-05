@@ -1,30 +1,40 @@
-# TechLauncher-FLIR Wiki: PlantDis – A Plant Disease Detection Mobile App
 
-Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentation hub for **PlantDis**, a cross-platform mobile application for accurate plant disease detection using machine learning and computer vision.
+# TechLauncher-FLIR Wiki: PlantDis – A Plant Disease Detection App
+
+Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentation hub for **PlantDis**, a cross-platform application for plant disease detection using machine learning and computer vision. The project has been developed by two consecutive student cohorts:
+
+| Cohort | Period | Focus |
+|:-------|:-------|:------|
+| **2025 team** | 2025 S1 – S2 | Built the original mobile app, trained the segmentation + detection models, built the introduction website, annotated the first datasets |
+| **2026 team** | 2026 S1 – S2 | Took over the codebase; added local guest mode and multi-platform support, drone-image workflows (manual and SAM-based segmentation, batch processing), CI, and the minimum-information README |
+
+This page describes the project as it stands now and tracks the 2026 team's work. The 2025 team's milestones, sprints, meeting records and team list are kept on the [2025 Archive](https://github.com/spsaswat/plantdis/wiki/2025-Archive) page.
 
 
 ## Table of contents
 
 | Section | Contents |
 |:--------|:---------|
-| **Project Overview** | 1. [Project Introduction](#project-introduction)<br>2. [Project Vision](#project-vision)<br>3. [Technologies Overview](#technologies-overview)<br>4. [Team Members and Responsibilities](#team-members-and-responsibilities) |
-| **Application Design** | 5. [Application Description](#application-description)<br>6. [Core Features](#core-features)<br>7. [User Stories, Personas, and Scenarios](#user-stories-personas-and-scenarios) <br> 8. [PlantDis Application User Manual](#PlantDis-Application-User-Manual) |
-| **Planning & Execution** | 9. [Product Backlog](#product-backlog)<br> 10. [Consolidated Risk Log](#consolidated-risk-log) <br> 11.  [Milestone Timeline](#milestone-timeline)<br> 12. [Reflective and Execution](#reflective-and-execution)
-| **Testing** | 13. [Test Report](#test-report)<br>
-| **Sprint Retrospectives** | 14. [Sprints](#sprints) |
-| **Meeting Minutes** | 15. [Meeting Records](#meeting-records) |
-| **Future Plan** | 16. [Future Road Map](#Future-Road-Map) |
+| **Project Overview** | 1. [Project Introduction](#project-introduction)<br>2. [Project Vision](#project-vision)<br>3. [Technologies Overview](#technologies-overview)<br>4. [Team Members](#team-members) |
+| **Application Design** | 5. [Application Description](#application-description)<br>6. [Core Features](#core-features)<br>7. [User Stories, Personas, and Scenarios](#user-stories-personas-and-scenarios)<br>8. [PlantDis Application User Manual](#plantdis-application-user-manual) |
+| **Planning & Execution** | 9. [Product Backlog](#product-backlog)<br>10. [Consolidated Risk Log](#consolidated-risk-log)<br>11. [Milestone Timeline](#milestone-timeline)<br>12. [Reflective and Execution](#reflective-and-execution) |
+| **Testing & CI** | 13. [Test Report](#test-report)<br>14. [CI/CD](#cicd) |
+| **Sprints** | 15. [Sprints](#sprints) |
+| **Meeting Minutes** | 16. [Meeting Records](#meeting-records) |
+| **Future Plan** | 17. [Future Road Map](#future-road-map) |
 
 
 ---
 
 ## Project Introduction
-PlantDis is an innovative mobile application designed to accurately diagnose plant diseases through advanced machine learning and computer vision techniques. By capturing and analyzing images of plant leaves, users can quickly identify diseases and receive reliable, actionable recommendations. This application aims to empower farmers, gardeners, and agricultural researchers by providing swift and precise diagnostic results, thereby enhancing productivity and plant health management. PlantDis is proudly developed with support from the **Australian Plant Phenomics Network (APPN)** and benefits from the academic and research expertise provided by **The Australian National University (ANU)**.
+PlantDis is an application that diagnoses plant diseases from images using machine learning and computer vision. Users capture or select images of plant leaves, quickly identify diseases and receive actionable guidance. Since 2026 it also supports **drone images**: individual leaves in an aerial image are segmented and analysed as one batch. PlantDis aims to help farmers, gardeners, and agricultural researchers improve productivity and plant health management. PlantDis is developed with support from the **Australian Plant Phenomics Network (APPN)** and the academic and research expertise of **The Australian National University (ANU)**.
+
+> PlantDis is a research and teaching project. Its predictions are not a substitute for diagnosis by a plant pathologist or agronomist.
 
 ## Project Vision
 _For_ farmers, gardeners, and agricultural researchers <br>
 _Who_ need fast and accurate plant disease diagnosis to enhance crop health and productivity <br>
-_The_ PlantDis _is a_ mobile application for plant disease identification <br>
+_The_ PlantDis _is a_ plant disease identification application <br>
 _That_ provides swift and reliable diagnostics using machine learning and computer vision <br>
 _Unlike_ traditional manual diagnosis or generic search engine methods <br>
 _Our product_ offers image-based, scientifically validated results supported by leading research institutions like ANU and APPN <br>
@@ -43,84 +53,89 @@ _Our product_ offers image-based, scientifically validated results supported by 
 ## Technologies Overview
 
 ### 3.1 Segmentation, Detection Model and Transfer Learning
-- **Pre-trained Segmentation Model**: Segment-Anything (SAM), Fast-SAM, Mask R-CNN (testing and training still in progress).
-- **Pre-trained Detection Model Selection**: Evaluated EfficientNetB2, MobileNetV2, MobileNetV3Small, and MobileNetV3Large.
-- **Final Choice**: **MobileNetV2** due to its **balance between accuracy (98%) and inference speed (0.0781s)**.
-- **Model Training**:
-  - Open-source datasets were preprocessed and fed into the MobileNetV2 model with pre-trained weights.
-  - Fine-tuned using **custom layers**, **dropout**, and **batch normalization** to improve performance.
+
+**Current (2026)**
+- **Species classifier**: recognises 14 plant labels (apple, blueberry, cherry, corn, grape, orange, peach, pepper, potato, raspberry, soybean, squash, strawberry, tomato).
+- **Disease classifiers**: dedicated species-specific models bundled for apple, corn, grape, pepper, potato and tomato. Other recognised species fall back to a generic inference path.
+- **Leaf segmentation**: ONNX (default) or TensorFlow Lite segmentation models.
+- **Drone workflow**: leaves are outlined with a brush-based manual mask editor, or imported from masks generated with **Segment Anything (SAM)** as a NumPy `.npy` file and corrected in the same editor. SAM runs outside the app.
+- **Known limitation**: the automatic segmentation still relies on a test model; a drone-specific Mask R-CNN model has not been trained yet.
+
+**Earlier work (2025)**
+- Pre-trained segmentation models evaluated: Segment-Anything (SAM), Fast-SAM, Mask R-CNN.
+- Detection models evaluated: EfficientNetB2, MobileNetV2, MobileNetV3Small, MobileNetV3Large.
+- Final choice at that time: **MobileNetV2**, balancing accuracy (98%) and inference speed (0.0781s).
+- Training: open-source datasets, pre-trained weights, fine-tuned with custom layers, dropout and batch normalization.
 
 ### 3.2 Flutter
-- Cross-platform mobile development framework by Google.
-- Utilized to create an intuitive UI for **image capture, disease diagnosis, and results visualization**.
-- Provides **state management**, **widget-based UI components**, and **Firebase integration**.
+- Cross-platform framework by Google; the current app lives in `ui_dev/flutter_test_application_1`.
+- Projects exist for Android, iOS, macOS, Windows, Linux and Web. CI builds Android, iOS, Windows, macOS and Linux (debug); treat other targets as development targets until verified in a release process.
+- Provides the UI for image capture, diagnosis, mask editing, batch results and settings.
 
-### 3.3 Firebase
-- **Authentication**: Secure user login and registration.
-- **Firestore Database**: Stores user-specific **diagnosis results and feedback**.
-- **Cloud Storage**: Saves images for **future analysis and model retraining**.
+### 3.3 Firebase and local storage
+- **Authentication, Firestore, Cloud Storage** for the cloud mode (user data, diagnosis results, images for future retraining).
+- **Local guest mode (2026)**: images and records are stored on the device without an account.
+
+### 3.4 AI suggestions
+- Optional care suggestions and chat through **Gemini** or **OpenRouter** when API keys are supplied. Classification does not depend on these keys.
+- The Gemini model has been moved to `gemini-flash-latest` after earlier models were retired.
 
 <br> <hr>
 
 
-## Team Members and Responsibilities
-Role/Sub-team allocations for each team member:
+## Team Members
 
-| UID   |  Name  |   Role/Sub-team |
-|:------|:------:|-------:|
-| u7439262 | Zezhou Wang | ML/CV Model Sub-team | 
-| u7751136 | Xiaoyu Li | ML/CV Model Sub-team |
-| u7670021 | Haoxiang Wang | ML/CV Model Sub-team |
-| u7837495 | Jinwen Wu | Full Stack Development Sub-team |
-| u7808532 | Yifan Jiang | Full Stack Development Sub-team |
-| u7142680 | Srikanth Polisetty | Full Stack Development Sub-team |
-| u7562325 | Yuqian Zhang | Data Management Sub-team|
-| u7749827 | Runfeng Li | Data Management Sub-team|
+2026 team (S1 – S2). The 2025 team is listed on the [2025 Archive](https://github.com/spsaswat/plantdis/wiki/2025-Archive) page.
 
-Key area(s) of responsibilities for each sub-team: <br>
-**-- ML/CV Model Sub-team:** Selecting and training the core image segmentation and detection model for plant disease analysis; Testing the models' performance and integrate them in the mobile application. <br>
-**-- Full Stack Development Sub-team:** Implementing secure authentication (Google Sign-In, guest access), integrating Firebase services for data storage and retrieval, connecting ML models with Flutter UI, developing responsive visualizations for disease detection results, implementing Gemini API integration for answering user queries about detected diseases, and ensuring robust security and offline functionality for rural areas. <br>
-**-- Data Management Sub-team:** Manually annotating, labelling the plant leaf images, creating masks for the collected images for future use; Managing the Datasets.
+| UID | Name |
+|:----|:-----|
+| u8023121 | Hanxiao Ma |
+| u7802578 | Yubin Zhan |
+| u8204430 | Mukul Sharma |
+| u7627363 | Zongjing Han |
 
 <br> <hr>
 
 
 ## Application Description
 
-The PlantDis application is an innovative mobile tool designed to facilitate the rapid and convenient diagnosis of plant leaf health. Developed with the support of the Australian Plant Phenomics Network (APPN), this project builds upon the extensive expertise of the Plant Phenomics Group at the Australian National University (ANU). By utilizing advanced machine learning techniques, the app enables users to capture leaf images and receive immediate, accurate diagnostic results, providing valuable insights into the health status of plants.
+The PlantDis application is a tool for rapid and convenient diagnosis of plant leaf health. Developed with the support of the Australian Plant Phenomics Network (APPN), this project builds upon the expertise of the Plant Phenomics Group at the Australian National University (ANU). Using machine learning, the app enables users to capture leaf images and receive diagnostic results, providing insight into the health status of plants.
 
-Positioned at the forefront of plant phenomics, bioinformatics, and data visualization, the PlantDis application offers a cutting-edge approach to plant health assessment. It is designed to be a crucial tool for a variety of users, including farmers, agricultural laboratories, botanical research facilities, and educational institutions. This application will help users monitor plant health, identify issues early, and improve agricultural productivity by enabling better decision-making in crop management and research.
+Positioned at the intersection of plant phenomics, bioinformatics, and data visualization, PlantDis is designed for farmers, agricultural laboratories, botanical research facilities, and educational institutions. It helps users monitor plant health, identify issues early, and make better decisions in crop management and research.
 
-The PlantDis app aligns with the APPN's mission to support groundbreaking research in plant science and foster the development of open-source, high-throughput phenomics infrastructure. By contributing to the creation of open data sets, the application will support plant science researchers both nationally and internationally, advancing the field of plant phenomics and improving our understanding of plant health and agricultural systems.
-
+The app aligns with the APPN's mission to support plant science research and the development of open-source, high-throughput phenomics infrastructure. By contributing to open data sets, it supports plant science researchers nationally and internationally.
 
 <br> <hr>
 
 ## Core Features
 
-### 6.1 Login & Registration
-- **Firebase Authentication** used for user sign-in and registration.
-- Allows **guest access**.
+### 6.1 Login, Registration and Guest Mode
+- **Firebase Authentication** for sign-in and registration (cloud mode).
+- **Local guest mode (2026)**: no account needed; data is stored on the device. On platforms that support it, a **Save data on cloud** switch on the welcome screen controls whether guest data goes to Firebase or stays local; Linux always uses local guest mode.
 
-### 6.2 Main Page
-- Users **select plant type**, upload images via **camera or gallery**.
-- Machine learning model **analyzes plant diseases**.
-- Displays **real-time classification results**.
+### 6.2 Single-Leaf Analysis
+- Select an image from the gallery, or capture one on platforms with a camera.
+- Species is detected first, then the species-specific disease model runs.
+- Results show species, disease class, confidence levels, segmented image, and an optional AI care suggestion; users can add notes and store results.
 
-### 6.3 Result Page
-- Displays **diagnosis result**, **confidence level**, and allows **feedback submission**.
-- Users can **store results** in Firebase for future reference.
+### 6.3 Drone Image Batch Processing (2026, desktop)
+- Drone images are recognised by filename and EXIF metadata.
+- **Manual segmentation**: paint one mask per leaf (Pen, Erase, Add mask, Delete selected, Undo) with illustrated in-app help.
+- **Automatic segmentation**: import SAM masks from a `.npy` file, review and correct them with the same editor.
+- Each leaf is analysed through the existing pipeline with progress tracking (completed / failed / cancelled / partial batches).
+- Batch result page: species counts, disease counts, healthy/diseased totals, dominant disease, average confidence, and a link to each leaf's own result.
 
-### 6.4 Settings Page
-- **Dark Mode** for better user experience.
-- **Text-to-Speech (TTS)** to **read out disease results aloud**.
+### 6.4 AI Suggestions and Chat
+- Optional follow-up suggestions via Gemini or OpenRouter (API keys required).
+
+### 6.5 Settings
+- **Dark Mode**, **Segmentation Confidence Threshold**, and **Default Segmentation Model** (ONNX or TFLite); see the user manual.
 
 <br> <hr>
 
 ## User Stories, Personas, and Scenarios
-This section presents use stories, user personas, and practical scenarios to illustrate how our application can be effectively utilized in real-world contexts.
-<br>
-<br>
+This section presents user stories, user personas, and practical scenarios to illustrate how our application can be used in real-world contexts. The user stories page is the maintained version and includes the 2026 drone and batch-processing stories.
+
 [User Stories](https://github.com/spsaswat/plantdis/wiki/User_Stories)
 
 [Personas](https://github.com/spsaswat/plantdis/wiki/Personas)
@@ -130,112 +145,87 @@ This section presents use stories, user personas, and practical scenarios to ill
 <br> <hr>
 
 ## PlantDis Application User Manual
-Welcome to the PlantDis User Manual
-Whether you're a farmer seeking quick crop disease diagnosis or a gardening enthusiast, PlantDis aims to be your pocket-sized smart plant doctor.
+The manual covers getting started (including local guest mode), single-leaf diagnosis, the drone-image batch workflow with the mask editor, AI chat, settings, and an FAQ.
 
-This manual guides you through getting started, detailing every step from taking photos to receiving professional AI recommendations. Here, you'll find:
-
-* Quick Start: Explore all features on the main interface.
-* Core Diagnosis: Learn how to get accurate disease analysis in just a few simple steps.
-* Advanced Features: Explore how to chat with AI, adjust detection thresholds, and customize other settings.
-* FAQ: Quickly find answers to your questions.
-* Click the link below to read the full manual and begin your smart diagnosis journey!
-
-➡️ [[Read the Full User Manual | User-Manual]](https://github.com/spsaswat/plantdis/wiki/PlantDis-Application-User-Manual)
+➡️ [Read the Full User Manual](https://github.com/spsaswat/plantdis/wiki/PlantDis-Application-User-Manual)
 
 <br> <hr>
 
 ## Product Backlog
-Our [Product Backlog](https://github.com/users/spsaswat/projects/3) outlines all planned features, technical tasks, and user stories. It is maintained via GitHub Project Board with clearly prioritized items, story points, and progress tracking.
+Our [Product Backlog](https://github.com/users/spsaswat/projects/3) outlines all planned features, technical tasks, and user stories. It is maintained via GitHub Project Board with prioritised items, story points, and progress tracking. Per-sprint PBIs for 2026 are linked from the [Sprints](#sprints) section.
 
 <br> <hr>
 
 ## Consolidated Risk Log
-Our [Consolidated Risk Log](https://github.com/spsaswat/plantdis/wiki/Consolidated-Risk-Log) records the potential risks identified during the project development process, impact analysis, and corresponding response plans.
+Our [Consolidated Risk Log](https://github.com/spsaswat/plantdis/wiki/Consolidated-Risk-Log) records potential risks identified during development, impact analysis, and response plans. It contains the 2025 risks and, since 2026, a separate section for risks raised by the 2026 team.
 
 <br> <hr>
 
 ## Milestone Timeline
-The [Milestones](https://github.com/spsaswat/plantdis/milestones) define major delivery targets across the project lifecycle. Each milestone reflects sprint goals and key deliverables, ensuring timely progress evaluation.
+The [Milestones](https://github.com/spsaswat/plantdis/milestones) define major delivery targets. Each milestone reflects sprint goals and key deliverables.
 
-Milestone 1 – Data Annotation
-→ [See detailed process here](https://github.com/spsaswat/plantdis/wiki/Data-Annotation-Process)
+| Semester | Milestone | Title | Status |
+|:--|:--|:--|:--|
+| 2026 S1 | M1 | Project setup and Testing | [100% Complete](https://github.com/spsaswat/plantdis/milestone/13) |
+| 2026 S1 | M2 | Localization storage for guest | [100% Complete](https://github.com/spsaswat/plantdis/milestone/14) |
+| 2026 S1 | M3 | Desktop Model Update and bugfix | [100% Complete](https://github.com/spsaswat/plantdis/milestone/16) |
+| 2026 S1 | M4 | MobileApp feature optimise | [100% Complete](https://github.com/spsaswat/plantdis/milestone/17) |
+| 2026 S1 | M5 | Data Labeling | [100% Complete](https://github.com/spsaswat/plantdis/milestone/18) |
+| 2026 S1 | M6 | Feature optimised | [100% Complete](https://github.com/spsaswat/plantdis/milestone/19) |
+| 2026 S2 | M7 | Manual Segmentation page and Data Labeling | [100% Complete](https://github.com/spsaswat/plantdis/milestone/20) |
+| 2026 S2 | M8 | Dataset prepare, drone masks segmentation and mask editor | [40% Complete (2/5)](https://github.com/spsaswat/plantdis/milestone/21) |
 
-S1Milestone | Title | Status                                         
--- | -- | --                                                        
-M1 | Data Annotation and Collection | ~100%                        
-M2 | Detection Model | ~100%
-M3 | Segmentation Model | ~100%
-M4 | Flutter-Model Integration | ~100% 
-M5 | UI/UX Design | ~100%
-M6 | Flutter-Firebase Integration | ~100%
-
-|S2 Milestone | Title | Status |
-|-----------|-------|--------|
-| M1 | Segmentation retraining | ~100% |
-| M2 | Chain of Model training | ~100% |
-| M3 | Model integration with flutter | ~100% |
-| M4 | Website development | ~100% |
-| M5 | Data labelling | ~100% |
- M6 | Testing | ~100% 
+The 2025 milestones are on the [2025 Archive](https://github.com/spsaswat/plantdis/wiki/2025-Archive) page.
 
 <br> <hr>
 
 ## Reflective and Execution
-Our [Reflective and Execution](https://github.com/spsaswat/plantdis/wiki/Reflective-Execution) table is a project reflection log that tracks feedback, issues, improvement actions, and assigned responsibilities to ensure continuous project progress and quality.
+Our [Reflective and Execution](https://github.com/spsaswat/plantdis/wiki/Reflective-Execution) table is a project reflection log that tracks feedback, issues, improvement actions, and assigned responsibilities.
 
 <br> <hr>
 
 ## Test Report
-This section will contain links to detailed test reports, such as the analysis of the background detection model and other components.
+Detailed test reports (written by the 2025 team):
 
 [Test Report: Background Detection Model](https://github.com/spsaswat/plantdis/wiki/Test-Report:-Background-Detection-Model)
 
 [Test Report: Segmentation Detection Model](https://github.com/spsaswat/plantdis/wiki/Test-Report:-Segmentation-Detection-Model)
 
+Test planning and cases: [Test Plan](https://github.com/spsaswat/plantdis/wiki/PlantDis-Test-Plan) · [Test Case Document](https://github.com/spsaswat/plantdis/wiki/Test-Case-Document)
+
+## CI/CD
+Since 2026, the Flutter CI workflow runs tests and `flutter analyze` on every relevant change, builds an Android debug APK, and runs debug build checks for iOS, Windows, macOS and Linux. See [PlantDis CI/CD](https://github.com/spsaswat/plantdis/wiki/PlantDis-CI-CD).
+
 <br> <hr>
 
-## Sprints 
-This section contains sprint summaries, key accomplishments, blockers, and goals for each sprint phase.
+## Sprints
+Sprint summaries, key accomplishments, blockers, and goals for the 2026 team. The 2025 sprints are on the [2025 Archive](https://github.com/spsaswat/plantdis/wiki/2025-Archive) page.
 
-[Sprint 1](https://github.com/spsaswat/plantdis/wiki/Sprint-1): Covers early planning, stakeholder engagement, and technical groundwork.
+**2026 S2**
 
-[Sprint 2](https://github.com/spsaswat/plantdis/wiki/Sprint-2): Completed the core app functionalities and trained the machine learning model, laying the groundwork for refinement and integration in Sprint 3
+- [Sprint 4](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Goal): reviewed the project, continued data labelling, and agreed a client-approved workflow and task breakdown for drone-image batch processing (Issue #148). ([Goal](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Goal) · [PBIs](<https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Product-Backlog-Items-(PBIs)>) · [Review](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Review) · [Retrospective](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Retrospective))
+- [Sprint 5](https://github.com/spsaswat/plantdis/wiki/2026S2-Sprint5-Goal): implemented and validated automatic leaf segmentation with brush/eraser correction and `.npy` mask import; continued labelling; client approved moving to brush-based outline annotation. ([Goal](https://github.com/spsaswat/plantdis/wiki/2026S2-Sprint5-Goal) · [PBIs](<https://github.com/spsaswat/plantdis/wiki/2026-Sprint5-Product-Backlog-Items-(PBIs)>) · [Review](https://github.com/spsaswat/plantdis/wiki/2026-Sprint5-Review) · [Retrospective](https://github.com/spsaswat/plantdis/wiki/2026-Sprint5-Retrospective))
 
-[Sprint 3](https://github.com/spsaswat/plantdis/wiki/Sprint-3): Optimized the core app functionalities and UI, added additional features, completed the "segmentation + detection" pipeline. Generated the usable APK and demo for the app.
-
-[Sprint 4](https://github.com/spsaswat/plantdis/wiki/Sprint-4): Build the introduction website for the app, annotate image data, preprocess segmentation and detection datasets, and train the initial segmentation model. 
-
-[Sprint 5](https://github.com/spsaswat/plantdis/wiki/Sprint-5): Continue image data annotation, test model performance, and retrain segmentation model based on evaluation results. 
-
-[Sprint 6](https://github.com/spsaswat/plantdis/wiki/Sprint-6): Integrate the trained models with the Flutter app, continue training the detection model, evaluate performance, and provide feedback based on test results.
-
-[Sprint Retrospective and Review Notes](https://github.com/spsaswat/plantdis/wiki/Sprint-Retrospective-and-Review-Notes): Sprint1-6 Summary
 <br> <hr>
 
 ## Meeting Records
-Meeting notes are documented weekly to capture key discussions, stakeholder feedback, and assigned actions. This ensures transparency, accountability, and alignment with project goals.
+Meeting notes are documented weekly to capture key discussions, stakeholder feedback, and assigned actions.
 
-| S1 Records                                                                 | S2 Records                                                                 |
-| -------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| [S1 week 3 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-3-Meetings-Summary)   | [S2 week 1 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-1-Meetings-Summary)   |
-| [S1 week 4 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-4-Meetings-Summary)   | [S2 week 2 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-2-Meetings-Summary)   |
-| [S1 week 5 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-5-Meetings-Summary)   | [S2 week 3 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-3-Meetings-Summary)   |                                                                          
-| [S1 week 6 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-6-Meetings-Summary)   | [S2 week 4 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-4-Meetings-Summary)   |
-| [S1 week 7 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-7-Meetings-Summary)   | [S2 week 5 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-5-Meetings-Summary)   |
-| [S1 week 8 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-8-Meetings-Summary)   | [S2 week 6 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-6-Meetings-Summary)   |
-| [S1 week 9 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-9-Meetings-Summary)   | [S2 week 7 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-7-Meetings-Summary)   |                                                                           |
-| [S1 week 10 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-10-Meetings-Summary) | [S2 week 8 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-8-Meetings-Summary)   |                                                                             |
-| [S1 week 11 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-11-Meetings-Summary) | [S2 week 9 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-9-Meetings-Summary)                                                                           |
-| [S1 week 12 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-12-Meetings-Summary) | [S2 week 10 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-10-Meetings-Summary)                                                                                         |
+| S1 2026 | S2 2026 |
+|---|---|
+| [Week 4](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK4-Client-Meeting-Minutes) | [Week 1](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-1-Client-Meeting-Minutes) |
+| [Week 5](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK5-Client-Meeting-Minutes) | [Week 2](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-2-Client-Meeting-Minutes) |
+| [Week 6](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK6-Client-Meeting-Minutes) | [Week 3](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-3-Client-Meeting-Minutes) |
+| [Week 7](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK7-Client-Meeting-Minutes) | [Week 4](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-4-Client-Meeting-Minutes) |
+| [Week 8](https://github.com/spsaswat/plantdis/wiki/2026S1-WEEK8-Client-Meeting-Minutes) | [Week 5](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-5-Client-Meeting-Minutes) |
+| | [Week 6](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-6-Client-Meeting-Minutes) |
+| | [Week 7](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-7-Client-Meeting-Minutes) |
+| | [Week 8](https://github.com/spsaswat/plantdis/wiki/2026S2-Week-8-Client-Meeting-Minutes) |
+
+The 2025 meeting records are on the [2025 Archive](https://github.com/spsaswat/plantdis/wiki/2025-Archive) page.
+
+<br> <hr>
 
 ## Future Road Map
-Our [Future Road Map](https://github.com/spsaswat/plantdis/wiki/Future-Road-Map) define the project's evolution path from the current demo version to a deployable, maintainable, and scalable product—establishing phase objectives, key milestones, task assignments, risk mitigation strategies, and quantitative metrics to guide delivery.
 
-
-
-## 2026 S2 Documentation
-
-Access all documentation for Semester 2, 2026 here:
-
-[View 2026 S2 Documentation](2026-S2-Documentation)
+_To be written after the team's discussion._
