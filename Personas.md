@@ -5,6 +5,7 @@
 - [Agricultural Professionals](#agricultural-professionals)
 - [Educational Personas](#educational-personas)
 - [Casual Users and Hobbyists](#casual-users-and-hobbyists)
+- [Maintainers and Developers](#maintainers-and-developers)
 
 ## Scientific and Research Personas
 
@@ -35,12 +36,10 @@
 
 ### Daniel - Large-Scale Crop Operations Manager
 
-> Add persona for drone-based large-scale farming (Sprint4-5)
-
 - **Age:** 38
 - **Occupation:** Operations Manager at a large-scale commercial farm
 - **Background:** Oversees disease monitoring across hundreds of hectares using drone imagery instead of manual field walkthroughs. Coordinates with agronomists to prioritise which areas need on-the-ground follow-up.
-- **Needs:** Uploading and checking one leaf at a time is impractical across a large field. Wants to upload a single drone image covering many plants, quickly mark the leaves of interest, and receive a batch report rather than photographing each leaf individually. Needs a clear summary that highlights which leaves or areas of the field require urgent attention.
+- **Needs:** Uploading and checking one leaf at a time is impractical across a large field. Wants to upload a single drone image covering many plants, quickly mark the leaves of interest, and receive a batch report rather than photographing each leaf individually. Needs a clear summary that highlights which leaves or areas of the field require urgent attention. **[Sprint 6 updated]** His team often receives SAM-generated mask files with hundreds of leaves for one drone image, so importing large files and finishing the analysis in minutes rather than hours matters to him. Seasonal staff use the desktop app only occasionally, so the mask editor must explain itself with in-app help rather than training sessions.
 
 ---
 
@@ -69,4 +68,17 @@
 - **Age:** 29
 - **Occupation:** Financial Analyst in Shanghai
 - **Background:** Enjoys gardening as a hobby, growing flowers and vegetables on his apartment balcony. Recently noticed yellowing tomato leaves, unsure if it's disease or care-related.
-- **Needs:** A simple, intuitive app to upload plant photos for quick diagnosis. Prefers clear, non-technical explanations and practical treatment suggestions. Interested in joining an in-app gardening community to connect with other plant enthusiasts. 
+- **Needs:** A simple, intuitive app to upload plant photos for quick diagnosis. Prefers clear, non-technical explanations and practical treatment suggestions. Interested in joining an in-app gardening community to connect with other plant enthusiasts.
+
+---
+
+## Maintainers and Developers
+
+**[Sprint 6 new]**
+
+### Maya - Incoming Project Maintainer **[Sprint 6 new]**
+
+- **Age:** 24
+- **Occupation:** Student developer joining the PlantDis project for the next semester
+- **Background:** Studies computer science and has built Flutter apps before. The project has already passed between two student teams, so she cannot rely on anyone from the earlier teams being available. Develops on Windows, while some teammates use macOS and Linux.
+- **Needs:** A README that tells her what the application does, how to install and run it, which inputs it accepts, how its results were validated, and how the code is organised. A test suite that passes on a fresh clone, and automated builds on every supported platform so that a change made on one operating system does not silently break another. Clear records of decisions, risks and account ownership so that she does not have to rediscover them.

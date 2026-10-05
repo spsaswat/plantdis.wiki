@@ -7,6 +7,7 @@
 - [Home Gardeners](#home-gardeners)
 - [Agricultural Professionals](#agricultural-professionals)
 - [Precision and Drone-Based Farming](#precision-and-drone-based-farming)
+- [Maintainers and Developers](#maintainers-and-developers)
 
 ## Farmers
 
@@ -36,6 +37,9 @@
 
 ### User Story 18
 **As a farmer**, I want to run the application on my iOS / Android phone so that I don't have to change my device.
+
+### User Story 23 [(Issue #166)](https://github.com/spsaswat/plantdis/issues/166) **[Sprint 6 new]**
+**As a farmer**, I want the AI care suggestions to keep working when the AI provider retires or replaces a model, so that I still receive treatment advice after a diagnosis instead of an error message.
 
 ## Agricultural Scientists and Researchers
 
@@ -71,9 +75,7 @@
 
 ## Precision and Drone-Based Farming
 
-> Add user stories for drone batch processing and auto segmentation (Sprint4-5)
-
-### User Story 18 [(Issue #148)](https://github.com/spsaswat/plantdis/issues/148)
+### User Story 22 [(Issue #148)](https://github.com/spsaswat/plantdis/issues/148)
 **As a large-scale farmer**, I want to upload a drone image covering multiple plants and manually mark the leaves I want analysed, so that I can screen many leaves for disease in one batch instead of photographing each leaf individually.
 
 ### User Story 19 [(Issue #148)](https://github.com/spsaswat/plantdis/issues/148)
@@ -85,4 +87,24 @@
 ### User Story 21 [(Issue #155)](https://github.com/spsaswat/plantdis/issues/155)
 **As a researcher**, I want to import an existing segmentation mask (.npy) for an image and submit it directly for disease analysis, so that I can reuse prior annotation work instead of starting over.
 
+### User Story 24 [(Issue #158)](https://github.com/spsaswat/plantdis/issues/158) **[Sprint 6 new]**
+**As a first-time user of the mask editor**, I want illustrated, step-by-step help inside the editor for drawing masks by hand and for reviewing automatically generated masks, so that I can learn the workflow without separate training or documentation.
 
+### User Story 25 [(Issue #164)](https://github.com/spsaswat/plantdis/issues/164) **[Sprint 6 new]**
+**As a researcher with a large drone image**, I want to import a SAM mask file containing hundreds of leaves (for example 702 masks) without an arbitrary limit, so that I can analyse a whole image in one batch instead of splitting the file.
+
+### User Story 26 [(Issue #165)](https://github.com/spsaswat/plantdis/issues/165) **[Sprint 6 new]**
+**As a user submitting a large batch**, I want the analysis to finish in a few minutes and not slow down as it progresses, so that I can use batch analysis on real drone images without waiting for hours.
+
+### User Story 27 [(Issue #159)](https://github.com/spsaswat/plantdis/issues/159) **[Sprint 6 new]**
+**As a user**, I want the drone-specific Mask R-CNN model to segment leaves automatically while still letting me edit the resulting masks, so that I get accurate leaf regions with less manual tracing. *(Planned: waiting for the updated model from the client.)*
+
+## Maintainers and Developers
+
+**[Sprint 6 new]**
+
+### User Story 28 [(Issue #160](https://github.com/spsaswat/plantdis/issues/160), [Issue #161](https://github.com/spsaswat/plantdis/issues/161), [Issue #162)](https://github.com/spsaswat/plantdis/issues/162) **[Sprint 6 new]**
+**As a project maintainer**, I want automated builds on iOS, Windows, macOS, Linux and Android, and a passing test suite on every change, so that regressions and platform-specific build failures are found before they reach users.
+
+### User Story 29 [(Issue #157)](https://github.com/spsaswat/plantdis/issues/157) **[Sprint 6 new]**
+**As a new contributor or client reviewer**, I want a README that follows the Minimum Information Model (purpose, setup, inputs, outputs, validation, structure, version history), so that I can install, understand, validate and maintain the application without asking the previous team.

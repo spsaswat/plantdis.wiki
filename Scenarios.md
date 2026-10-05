@@ -7,6 +7,7 @@
 - [Agricultural Research](#agricultural-research)
 - [Rural Extension Services](#rural-extension-services)
 - [Hobby Gardening](#hobby-gardening)
+- [Project Maintenance](#project-maintenance)
 
 ## Introduction
 
@@ -44,9 +45,7 @@ Scenarios illustrate how different users interact with the PlantDis application 
 ## Precision and Drone-Based Farming
 
 
-### Scenario 5: Batch Disease Screening from a Drone Image
-
-> Add scenarios for drone batch processing and auto-segmentation review (Sprint4-5)
+### Scenario 5: Batch Disease Screening from a Drone Image **[Sprint 6 updated]**
 
 **Actor:** Daniel, large-scale crop operations manager
 
@@ -56,11 +55,11 @@ Scenarios illustrate how different users interact with the PlantDis application 
 - Has registered account
 
 **Steps:**
-1. Daniel uploads a drone image covering multiple plants
-2. Selects the appropriate segmentation mode for manual leaf labelling
-3. Draws rectangular labels around the individual leaves he wants analysed
-4. Reviews and edits the marked regions, removing any mistaken selections
-5. Submits the marked leaf regions together as a batch
+1. Daniel selects a drone image covering multiple plants; the app confirms it looks like a drone capture
+2. On the "Choose segmentation mode" screen he selects "Manual segmentation"
+3. In the mask editor he traces the outline of each leaf he wants analysed with the Pen and chooses "Add mask" before starting the next leaf
+4. Corrects mistakes with Erase, Undo or "Delete selected", using the in-app help if he is unsure how a tool works
+5. Chooses "Process" to submit all leaf masks together as a batch
 6. The app processes the batch and shows a processing-status indicator
 7. Reviews the batch summary showing overall disease frequency across the image
 8. Opens individual leaf results to see each leaf's specific diagnosis
@@ -70,6 +69,30 @@ Scenarios illustrate how different users interact with the PlantDis application 
 - Screens many leaves across a large field in a single submission
 - Identifies which specific areas of the field need urgent attention
 - Reduces the time spent photographing and uploading leaves individually
+
+### Scenario 7: Analysing a Large SAM Mask File from a Drone Image **[Sprint 6 new]**
+
+**Actor:** Daniel, large-scale crop operations manager
+
+**Preconditions:**
+- Has a drone image and a SAM mask file (.npy) generated for that exact image, containing hundreds of leaf masks (for example 702)
+- Has the PlantDis desktop app installed
+- Is using the mask editor for the first time and has not been trained on it
+
+**Steps:**
+1. Selects the drone image and chooses "Automatic segmentation (from SAM masks)"
+2. Loads the .npy file; the app imports all masks without a 512-mask limit
+3. Opens the help (question mark) in the editor and follows the "How to review leaf masks" guide
+4. Checks the coloured masks on the image, selects a wrongly shaped one and corrects it with Pen and Erase
+5. Deletes an extra mask and adds a mask for a leaf that was missed
+6. Chooses "Process" and watches the completed/total progress
+7. The batch of 702 masks finishes in about 3 minutes, compared with about 15 minutes before the performance fix
+8. Reviews the batch summary and opens individual leaf results for the leaves that need attention
+
+**Postconditions:**
+- Analyses a whole drone image in a single run without splitting the mask file
+- Learns the mask editor from the in-app help without separate training
+- Receives per-leaf results; their accuracy depends on the disease model in use, and an updated client model is still to be integrated
 
 ## Agricultural Research
 
@@ -99,8 +122,6 @@ Scenarios illustrate how different users interact with the PlantDis application 
 - Informs research directions and breeding strategies
 
 ### Scenario 6: Reviewing and Correcting Automatic Segmentation Before Diagnosis
-
-> Add scenarios for drone batch processing and auto-segmentation review (Sprint4-5)
 
 **Actor:** Dr. Sarah Williams, senior plant scientist
 
@@ -178,4 +199,32 @@ Scenarios illustrate how different users interact with the PlantDis application 
 **Postconditions:**
 - Successfully identifies and treats tomato plant disease
 - Learns preventive measures for future gardening
-- Connects with community for ongoing support 
+- Connects with community for ongoing support
+
+## Project Maintenance
+
+**[Sprint 6 new]**
+
+### Scenario 8: Taking Over the Project and Verifying a Change on Every Platform **[Sprint 6 new]**
+
+**Actor:** Maya, incoming project maintainer
+
+**Preconditions:**
+- Has joined the project for a new semester and has not worked with the code before
+- Develops on Windows; teammates use macOS and Linux
+- The previous team is not available for questions
+
+**Steps:**
+1. Reads the README to learn what PlantDis does, its inputs and outputs, how it was validated, and how the code is organised
+2. Follows the setup instructions to clone the repository, install the dependencies and start the app in local guest mode
+3. Runs the test suite locally and sees it pass
+4. Fixes a bug and pushes the change
+5. The CI pipeline runs the tests and analysis, builds an Android debug APK, and runs debug builds for iOS, Windows, macOS and Linux
+6. One platform build fails because of a dependency problem; she reads the log, fixes the dependency and pushes again
+7. All checks pass and the change is merged
+8. Records the change and any new risk in the wiki for the next team
+
+**Postconditions:**
+- Gets a working build without help from the previous teams
+- Finds platform-specific breakage before it reaches users
+- Leaves documentation and a passing pipeline for the next maintainer 
