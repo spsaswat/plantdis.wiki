@@ -202,6 +202,12 @@ Since 2026, the Flutter CI workflow runs tests and `flutter analyze` on every re
 ## Sprints
 Sprint summaries, key accomplishments, blockers, and goals for the 2026 team. The 2025 sprints are on the [2025 Archive](https://github.com/spsaswat/plantdis/wiki/2025-Archive) page.
 
+**2026 S1**
+
+- [Sprint 1](https://github.com/spsaswat/plantdis/wiki/2026-Sprint1-Goal): set up the project, tested the app on every platform, fixed macOS and iOS problems, and found the Windows upload and Linux Firebase problems that led to the local-first direction. ([Goal](https://github.com/spsaswat/plantdis/wiki/2026-Sprint1-Goal) · [PBIs](<https://github.com/spsaswat/plantdis/wiki/2026-Sprint1-Product-Backlog-Items-(PBIs)>) · [Review](https://github.com/spsaswat/plantdis/wiki/2026-Sprint1-Review) · [Retrospective](https://github.com/spsaswat/plantdis/wiki/2026-Sprint1-Retrospective))
+- [Sprint 2](https://github.com/spsaswat/plantdis/wiki/2026-Sprint2-Goal): made guest mode work locally without Firebase, fixed model loading and AI suggestion problems, and added the "Save data on cloud" switch. ([Goal](https://github.com/spsaswat/plantdis/wiki/2026-Sprint2-Goal) · [PBIs](<https://github.com/spsaswat/plantdis/wiki/2026-Sprint2-Product-Backlog-Items-(PBIs)>) · [Review](https://github.com/spsaswat/plantdis/wiki/2026-Sprint2-Review) · [Retrospective](https://github.com/spsaswat/plantdis/wiki/2026-Sprint2-Retrospective))
+- [Sprint 3](https://github.com/spsaswat/plantdis/wiki/2026-Sprint3-Goal): allocated leaf images for labelling and added the drone-image picker on desktop. ([Goal](https://github.com/spsaswat/plantdis/wiki/2026-Sprint3-Goal) · [PBIs](<https://github.com/spsaswat/plantdis/wiki/2026-Sprint3-Product-Backlog-Items-(PBIs)>) · [Review](https://github.com/spsaswat/plantdis/wiki/2026-Sprint3-Review) · [Retrospective](https://github.com/spsaswat/plantdis/wiki/2026-Sprint3-Retrospective))
+
 **2026 S2**
 
 - [Sprint 4](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Goal): reviewed the project, continued data labelling, and agreed a client-approved workflow and task breakdown for drone-image batch processing (Issue #148). ([Goal](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Goal) · [PBIs](<https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Product-Backlog-Items-(PBIs)>) · [Review](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Review) · [Retrospective](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Retrospective))
