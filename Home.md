@@ -173,7 +173,8 @@ The [Milestones](https://github.com/spsaswat/plantdis/milestones) define major d
 | 2026 S1 | M5 | Data Labeling | [100% Complete](https://github.com/spsaswat/plantdis/milestone/18) |
 | 2026 S1 | M6 | Feature optimised | [100% Complete](https://github.com/spsaswat/plantdis/milestone/19) |
 | 2026 S2 | M7 | Manual Segmentation page and Data Labeling | [100% Complete](https://github.com/spsaswat/plantdis/milestone/20) |
-| 2026 S2 | M8 | Dataset prepare, drone masks segmentation and mask editor | [40% Complete (2/5)](https://github.com/spsaswat/plantdis/milestone/21) |
+| 2026 S2 | M8 | Dataset prepare, drone masks segmentation and mask editor | [100% Complete](https://github.com/spsaswat/plantdis/milestone/21) |
+| 2026 S2 | M9 | Integrate new model & delivery prepare | [75% Complete (6/8)](https://github.com/spsaswat/plantdis/milestone/22) |
 
 The 2025 milestones are on the [2025 Archive](https://github.com/spsaswat/plantdis/wiki/2025-Archive) page.
 
@@ -205,6 +206,7 @@ Sprint summaries, key accomplishments, blockers, and goals for the 2026 team. Th
 
 - [Sprint 4](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Goal): reviewed the project, continued data labelling, and agreed a client-approved workflow and task breakdown for drone-image batch processing (Issue #148). ([Goal](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Goal) · [PBIs](<https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Product-Backlog-Items-(PBIs)>) · [Review](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Review) · [Retrospective](https://github.com/spsaswat/plantdis/wiki/2026-Sprint4-Retrospective))
 - [Sprint 5](https://github.com/spsaswat/plantdis/wiki/2026S2-Sprint5-Goal): implemented and validated automatic leaf segmentation with brush/eraser correction and `.npy` mask import; continued labelling; client approved moving to brush-based outline annotation. ([Goal](https://github.com/spsaswat/plantdis/wiki/2026S2-Sprint5-Goal) · [PBIs](<https://github.com/spsaswat/plantdis/wiki/2026-Sprint5-Product-Backlog-Items-(PBIs)>) · [Review](https://github.com/spsaswat/plantdis/wiki/2026-Sprint5-Review) · [Retrospective](https://github.com/spsaswat/plantdis/wiki/2026-Sprint5-Retrospective))
+- [Sprint 6](https://github.com/spsaswat/plantdis/wiki/2026-Sprint6-Goal): added visual help to the mask editor, built CI/CD with build checks for iOS, Windows, macOS and Linux and tests in CI, removed the 512-mask import limit, cut processing of a 702-mask file from about 15 to about 3 minutes, replaced the retired Gemini models, and completed the README alignment (Issue #157); integration of the updated model is waiting for the client. ([Goal](https://github.com/spsaswat/plantdis/wiki/2026-Sprint6-Goal) · [PBIs](<https://github.com/spsaswat/plantdis/wiki/2026-Sprint6-Product-Backlog-Items-(PBIs)>) · [Review](https://github.com/spsaswat/plantdis/wiki/2026-Sprint6-Review) · [Retrospective](https://github.com/spsaswat/plantdis/wiki/2026-Sprint6-Retrospective))
 
 <br> <hr>
 
