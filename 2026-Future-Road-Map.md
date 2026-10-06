@@ -1,6 +1,6 @@
-# Future Road Map (2026)
+# Future Road Map
 
-The 2026 work moved PlantDis from single-leaf photos to drone images, and the main open work is now in the models. This page lists the directions for the next stage. The 2025 team's general roadmap is kept on the [Future Road Map (2025)](https://github.com/spsaswat/plantdis/wiki/Future-Road-Map) page.
+PlantDis has moved from single-leaf photos to drone images, and the main open work is now in the models. This page lists the directions for the next stage.
 
 ## 1. Segmentation Model
 

@@ -236,4 +236,4 @@ The 2025 meeting records are on the [2025 Archive](https://github.com/spsaswat/p
 
 ## Future Road Map
 
-The main open work is in the models: the segmentation model needs a new version to improve mask accuracy, and the disease detection model, trained on single-leaf phone photos, needs more labelled drone images. See the [Future Road Map (2026)](https://github.com/spsaswat/plantdis/wiki/2026-Future-Road-Map) page for the details. The 2025 team's roadmap is on the [Future Road Map (2025)](https://github.com/spsaswat/plantdis/wiki/Future-Road-Map) page.
+The main open work is in the models: the segmentation model needs a new version to improve mask accuracy, and the disease detection model, trained on single-leaf phone photos, needs more labelled drone images. See the [Future Road Map](https://github.com/spsaswat/plantdis/wiki/2026-Future-Road-Map) page for the details.
