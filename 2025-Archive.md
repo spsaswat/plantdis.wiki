@@ -9,6 +9,7 @@ This page keeps the project records of the **2025 team (2025 S1 – S2)**, moved
 2. [Milestone Timeline](#milestone-timeline)
 3. [Sprints](#sprints)
 4. [Meeting Records](#meeting-records)
+5. [Future Road Map](#future-road-map)
 
 <br> <hr>
 
@@ -91,3 +92,8 @@ Meeting notes are documented weekly to capture key discussions, stakeholder feed
 | [S1 week 10 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-10-Meetings-Summary) | [S2 week 8 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-8-Meetings-Summary) |
 | [S1 week 11 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-11-Meetings-Summary) | [S2 week 9 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-9-Meetings-Summary) |
 | [S1 week 12 meetings](https://github.com/spsaswat/plantdis/wiki/S1-Week-12-Meetings-Summary) | [S2 week 10 meetings](https://github.com/spsaswat/plantdis/wiki/S2-Week-10-Meetings-Summary) |
+
+<br> <hr>
+
+## Future Road Map
+The 2025 team's roadmap: [Future Road Map (2025)](https://github.com/spsaswat/plantdis/wiki/2025-Future-Road-Map).
