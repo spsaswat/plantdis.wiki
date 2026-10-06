@@ -15,3 +15,13 @@ The current disease detection model was trained on photos taken with a phone, wh
 
 - A new model is being trained.
 - More labelled drone images are likely to be needed to train it, so data labelling continues (Issue #163).
+
+## 3. Mask Editor
+
+The brush size in the mask editor cannot be changed at the moment.
+
+- **Adjustable brush size:** add a control to change the brush size, so that the editor suits leaves of different sizes and the outline of each leaf can be drawn more clearly.
+
+## 4. Automatic Segmentation
+
+- **Estimated running time:** when automatic segmentation is running, show the user the estimated time it will take, so that the user knows how long to wait.
