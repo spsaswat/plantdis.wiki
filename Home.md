@@ -1,5 +1,5 @@
 
-# TechLauncher-FLIR Wiki: PlantDis – A Plant Disease Detection App
+# PlantDis – A Plant Disease Detection App
 
 Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentation hub for **PlantDis**, a cross-platform application for plant disease detection using machine learning and computer vision. The project has been developed by two consecutive student cohorts:
 
