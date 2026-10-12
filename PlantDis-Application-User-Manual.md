@@ -8,7 +8,7 @@ Welcome! PlantDis is an intelligent plant disease diagnostic tool designed for f
 **Core Features:**
 * Analyze plant diseases by taking a photo or uploading one from your gallery.
 * Receive diagnostic results powered by machine-learning models.
-* **(New in 2026)** Analyze a drone image that covers many leaves: mark each leaf, and PlantDis diagnoses them all as one batch.
+* **(New in 2026)** Analyze a drone image that covers many leaves. Find the leaves by drawing them, importing SAM masks, or letting the built-in leaf model detect them; check the masks, and PlantDis diagnoses every leaf as one batch.
 * **(New in 2026)** Use the app without an account in local guest mode; data stays on your device.
 * Get personalized advice by chatting with AI models like Gemini (an API key must be configured).
 <p align="center">
@@ -81,7 +81,7 @@ After confirmation, you will see the final diagnostic report, which includes:
 
 ## **4. Analyzing a Drone Image (Batch Mode, Desktop)**
 
-Use this when one photo covers many leaves, for example a drone image of a crop row. You mark every leaf you want analysed, and PlantDis diagnoses each one and then shows a combined summary.
+Use this when one photo covers many leaves, for example a drone image of a crop row. PlantDis gives every leaf its own mask, you check the masks, and PlantDis diagnoses each leaf and then shows a combined summary. Nothing is analysed until you have reviewed the masks.
 
 ### **4.1 Before you start**
 * The drone workflow is available on desktop (Windows, macOS, Linux) through the **Select drone image** button.
@@ -89,17 +89,27 @@ Use this when one photo covers many leaves, for example a drone image of a crop 
 * Choose a sharp image where each leaf you care about is visible. Every leaf region must be at least **16 × 16 pixels** in the original image; smaller regions are skipped and shown as failed.
 
 ### **4.2 Choose a segmentation mode**
-After you select the image, the **Choose segmentation mode** screen shows a preview and two options:
+After you select the image, the **Choose segmentation mode** screen shows a preview and three options:
 
 | Option | When to use it |
 |:--|:--|
-| **Manual segmentation** | You trace each leaf yourself with the pen. Works with any drone image and needs no extra files. |
-| **Automatic segmentation (from SAM masks)** | You already have masks made for this exact image by the Segment Anything Model (SAM), saved as a NumPy `.npy` file. PlantDis loads them and you correct them. |
+| **Manual segmentation** | You trace each leaf yourself with the pen. Works with any drone image and needs no extra files. Best for a few leaves. |
+| **Automatic segmentation** | The built-in leaf model finds every leaf for you, then you review the masks. Best for images with many leaves. |
+| **Import SAM masks (.npy)** | You already have masks made for this exact image by the Segment Anything Model (SAM), saved as a NumPy `.npy` file. PlantDis loads them and you review them. |
 
 SAM does not run inside PlantDis. The `.npy` file must be generated beforehand, from the same image you selected here.
 
-### **4.3 The mask editor**
-Both modes open the same mask editor. A **mask** is the outline of one leaf. Each leaf needs its own mask.
+### **4.3 Automatic segmentation**
+The leaf model (Mask R-CNN) runs on your computer. It cuts the image into overlapping tiles and detects the leaves in each one, so the image is not uploaded while it searches.
+1. A progress screen shows your drone image with a card at the bottom: first **Loading the leaf model…**, then **Finding leaves… N%** with a progress bar.
+2. A large image can take a few minutes. Choose **Cancel** to stop; nothing is saved.
+3. When the search ends, PlantDis saves the image (**Uploading image…**, which cannot be cancelled) and opens the mask editor with one mask per leaf found.
+4. If no leaves are found, PlantDis says so. Try **Manual segmentation** instead.
+
+The detected masks are a starting point. Always check them in the editor before processing.
+
+### **4.4 The mask editor**
+All three modes open the same mask editor. A **mask** is the outline of one leaf. Each leaf needs its own mask. The editor is titled **Draw leaf masks** in manual mode and **Review segmentation masks** in automatic and import modes.
 
 | Control | What it does |
 |:--|:--|
@@ -115,36 +125,41 @@ Other tips:
 * Right-drag to move the image and use the mouse wheel to zoom.
 * You only need to trace the edge of each leaf; the area is filled in for you.
 * The mask counter above the buttons shows how many masks you have.
-* Tap the help icon (question mark) in the editor for illustrated step-by-step guides. There is one for drawing masks (manual mode) and one for reviewing masks (automatic mode).
+* Tap the help icon (question mark) in the editor for illustrated step-by-step guides: **How to draw masks** in manual mode, **How to review masks** in automatic and import modes.
 
 **Manual mode:** a blank mask is already selected. With **Pen**, trace the first leaf, choose **Add mask**, trace the next, and repeat. Use **Erase** to fix mistakes.
 
-**Automatic mode:** PlantDis shows the masks loaded from the `.npy` file. Check each one. Use **Pen** and **Erase** to correct a mask, **Add mask** for a leaf that was missed, and **Delete selected** for extra or wrong masks.
+**Automatic and import modes:** PlantDis shows the masks found by the leaf model or loaded from the `.npy` file. Zoom in and check each one. Use **Pen** and **Erase** to correct a mask, **Add mask** for a leaf that was missed, and **Delete selected** for extra or wrong masks. Empty masks in a `.npy` file are ignored, and the editor tells you how many.
 
-### **4.4 Requirements for the `.npy` mask file (automatic mode)**
+### **4.5 Requirements for the `.npy` mask file (import mode)**
 * NumPy format version 1, 2 or 3, saved in C order (not Fortran order).
 * Values of type `bool` or `uint8`.
 * Shape `(N, 1, H, W)`, `(N, H, W)` or `(H, W)`, where H × W matches the **oriented** size of the image you selected (width and height as displayed, after any EXIF rotation).
 * Do not resize, crop or rotate the image or the mask file separately. If you do, the sizes will no longer match and PlantDis will reject the file with an error message. Empty masks are ignored.
 
-### **4.5 Processing and results**
-1. Choose **Process**. PlantDis analyses each leaf through the same pipeline as a single leaf and shows progress as completed / total.
-2. When the batch finishes, the **Drone Image Result** page opens. It shows:
-   * **Summary:** total leaves analysed, healthy and diseased counts, the most common (dominant) disease, and average confidence.
-   * **Breakdown:** species counts and disease counts.
-   * Each leaf with its own diagnosis, confidence and status; tap a leaf to open its individual result page.
-3. A batch can finish as **completed**, **partially completed** (some leaves failed, for example because they were too small), **failed** or **cancelled**.
-4. The batch is saved as one card (**Drone Image · N leaves**) on the home page and the results list. In cloud mode it is stored in Firebase; in local guest mode it is stored on the device.
-5. To remove it, use the delete (trash) icon on the card, or on the Drone Image Result page. This deletes the drone image result **and all of its leaf results**.
+### **4.6 Processing and results**
+1. Choose **Process**. PlantDis analyses each leaf through the same pipeline as a single leaf and shows progress as completed / total, leaf by leaf.
+2. To end early, choose **Stop processing** and confirm. The current leaf finishes, leaves already analysed are kept, and the rest are left unprocessed.
+3. When the batch finishes, the **Drone Image Result** page opens. It shows:
+   * The drone image with a box around each leaf. Tap a box to open that leaf's own result page.
+   * **Summary:** leaves, healthy, diseased and failed counts, status, the most common disease, average confidence and species.
+   * **Breakdown:** disease counts.
+   * **AI Suggestion** for the batch, when an API key is configured.
+   * **Leaves (N):** each leaf with its diagnosis, confidence and status; tap a leaf to open its result page.
+4. The status is **Completed**, **Completed with errors** (some leaves failed, for example because they were too small), **Stopped early** or **Failed**.
+5. The batch is saved as one card (**Drone Image · N leaves**, with diseased, healthy and failed counts) on the home page and the results list. In cloud mode it is stored in Firebase; in local guest mode it is stored on the device.
+6. To remove it, use the delete (trash) icon on the card, or **Delete Result** on the Drone Image Result page. This deletes the drone image result **and all of its leaf results**.
+
+> Some predictions from the existing models are still wrong on drone images, for example the species on pepper drone images. Check results that matter before acting on them.
 
 
 ## **5. Advanced Features**
 
 ### **Chat with AI**
 If you need more detailed advice, tap the **[Chat]** icon on the home screen. Here, you can:
-* Choose from different AI models (including **Gemini**) to interact with.
+* Choose a model: **Gemini Flash** or **Gemini Flash Lite** (Gemini key), or **Llama 4 Scout** or **Qwen3 30B** (OpenRouter key).
 * Ask questions related to plant care or disease management to get personalized answers.
-* Use filters to ensure you only receive responses related to plant diseases for more targeted assistance.
+* Turn on the **ChatGuard** filter to keep answers about plants and plant disease, and clear the chat history when you want a fresh start.
 
 AI suggestions and chat need a Gemini or OpenRouter API key to be configured for the build you are using (see the project README). Disease detection itself does not need a key. AI-generated advice can be incomplete or wrong; verify it with a qualified source.
 <p align="center">
@@ -163,9 +178,11 @@ On the settings page, you can:
 </p>
 
 ### **Handling Special Cases**
-* **"Leaf Not Detected":** the image quality is poor or the subject is unclear. Go back and retake a clearer photo with the leaf as the main subject.
+* **"No Plant Leaves Detected":** the image quality is poor or the subject is unclear. Go back and retake a clearer photo with the leaf as the main subject.
 * **"Please select an image captured by a drone camera" (drone workflow):** the file name or EXIF data does not look like a drone capture. See section 4.1.
-* **Mask file rejected (automatic mode):** the `.npy` file is not in the required format or its size does not match the image. See section 4.4.
+* **"No leaves were found in this image" (automatic mode):** the leaf model found nothing it was confident about. Use manual segmentation instead.
+* **"The leaf segmentation model is missing" (automatic mode):** this copy of PlantDis was built without the leaf model file (`assets/models/desktop/leaf_mask_rcnn_v3.onnx`). Use manual segmentation or SAM import, or ask the team for a build that includes the model.
+* **Mask file rejected (import mode):** the `.npy` file is not in the required format or its size does not match the image. See section 4.5.
 * **A leaf shows as failed in a batch:** its region was smaller than 16 × 16 pixels or could not be analysed. Go back, enlarge the mask or add it again, and reprocess.
 
 ---
@@ -190,8 +207,11 @@ A: PlantDis projects exist for Android, iOS, Windows, macOS, Linux and Web. The 
 **Q: Why does the drone workflow reject my image?**
 A: PlantDis checks the file name and EXIF information for a known drone brand. Images that have lost their metadata or come from an unlisted drone can be rejected. See section 4.1.
 
-**Q: Why does automatic segmentation need a `.npy` file?**
-A: SAM runs outside the app. Generate masks from the exact image you plan to select in PlantDis, then load them. If you do not have a mask file, use manual segmentation.
+**Q: Do I need a SAM `.npy` file to segment a drone image?**
+A: No. **Automatic segmentation** finds the leaves with the built-in model, and **Manual segmentation** lets you draw them. A `.npy` file is only needed for **Import SAM masks**, because SAM runs outside the app; generate the masks from the exact image you plan to select in PlantDis.
+
+**Q: Is my drone image uploaded during automatic segmentation?**
+A: No. The leaf model runs on your computer. After it finishes, the image is saved like any other: to Firebase in cloud mode, or only on the device in local guest mode.
 
 ---
 
@@ -199,5 +219,7 @@ A: SAM runs outside the app. Generate masks from the exact image you plan to sel
 
 If you encounter any issues or have valuable suggestions, please visit our project website:
 * **Project Website:** [https://plantdis.github.io/]
+* **Source code and issues:** [https://github.com/spsaswat/plantdis](https://github.com/spsaswat/plantdis)
+* **2026 pitch video (2–3 min demo):** [https://youtu.be/DSwiBgOhnF4](https://youtu.be/DSwiBgOhnF4)
 
 Thank you for using PlantDis!
