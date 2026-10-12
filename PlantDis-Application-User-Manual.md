@@ -98,6 +98,9 @@ After you select the image, the **Choose segmentation mode** screen shows a prev
 | **Import SAM masks (.npy)** | You already have masks made for this exact image by the Segment Anything Model (SAM), saved as a NumPy `.npy` file. PlantDis loads them and you review them. |
 
 SAM does not run inside PlantDis. The `.npy` file must be generated beforehand, from the same image you selected here.
+<p align="center">
+<img width="600" alt="Choose segmentation mode screen" src="https://raw.githubusercontent.com/wiki/spsaswat/plantdis/images/user-manual/drone-segmentation-mode.jpg" />
+</p>
 
 ### **4.3 Automatic segmentation**
 The leaf model (Mask R-CNN) runs on your computer. It cuts the image into overlapping tiles and detects the leaves in each one, so the image is not uploaded while it searches.
@@ -107,6 +110,9 @@ The leaf model (Mask R-CNN) runs on your computer. It cuts the image into overla
 4. If no leaves are found, PlantDis says so. Try **Manual segmentation** instead.
 
 The detected masks are a starting point. Always check them in the editor before processing.
+<p align="center">
+<img width="600" alt="Automatic segmentation progress" src="https://raw.githubusercontent.com/wiki/spsaswat/plantdis/images/user-manual/drone-auto-segmentation-progress.jpg" />
+</p>
 
 ### **4.4 The mask editor**
 All three modes open the same mask editor. A **mask** is the outline of one leaf. Each leaf needs its own mask. The editor is titled **Draw leaf masks** in manual mode and **Review segmentation masks** in automatic and import modes.
@@ -128,8 +134,14 @@ Other tips:
 * Tap the help icon (question mark) in the editor for illustrated step-by-step guides: **How to draw masks** in manual mode, **How to review masks** in automatic and import modes.
 
 **Manual mode:** a blank mask is already selected. With **Pen**, trace the first leaf, choose **Add mask**, trace the next, and repeat. Use **Erase** to fix mistakes.
+<p align="center">
+<img width="600" alt="Drawing a leaf mask in manual mode" src="https://raw.githubusercontent.com/wiki/spsaswat/plantdis/images/user-manual/drone-manual-masks.jpg" />
+</p>
 
 **Automatic and import modes:** PlantDis shows the masks found by the leaf model or loaded from the `.npy` file. Zoom in and check each one. Use **Pen** and **Erase** to correct a mask, **Add mask** for a leaf that was missed, and **Delete selected** for extra or wrong masks. Empty masks in a `.npy` file are ignored, and the editor tells you how many.
+<p align="center">
+<img width="600" alt="Reviewing 384 masks found by automatic segmentation" src="https://raw.githubusercontent.com/wiki/spsaswat/plantdis/images/user-manual/drone-review-masks.jpg" />
+</p>
 
 ### **4.5 Requirements for the `.npy` mask file (import mode)**
 * NumPy format version 1, 2 or 3, saved in C order (not Fortran order).
@@ -149,6 +161,11 @@ Other tips:
 4. The status is **Completed**, **Completed with errors** (some leaves failed, for example because they were too small), **Stopped early** or **Failed**.
 5. The batch is saved as one card (**Drone Image · N leaves**, with diseased, healthy and failed counts) on the home page and the results list. In cloud mode it is stored in Firebase; in local guest mode it is stored on the device.
 6. To remove it, use the delete (trash) icon on the card, or **Delete Result** on the Drone Image Result page. This deletes the drone image result **and all of its leaf results**.
+<p align="center">
+<img width="600" alt="Batch processing progress" src="https://raw.githubusercontent.com/wiki/spsaswat/plantdis/images/user-manual/drone-batch-processing.jpg" />
+<img width="600" alt="Drone Image Result page" src="https://raw.githubusercontent.com/wiki/spsaswat/plantdis/images/user-manual/drone-result.jpg" />
+<img width="600" alt="Drone image card on the home page" src="https://raw.githubusercontent.com/wiki/spsaswat/plantdis/images/user-manual/drone-home-card.jpg" />
+</p>
 
 > Some predictions from the existing models are still wrong on drone images, for example the species on pepper drone images. Check results that matter before acting on them.
 
