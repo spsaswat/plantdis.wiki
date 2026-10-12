@@ -2,7 +2,7 @@ This page describes the automation currently implemented for the PlantDis Flutte
 
 > **Current status:** PlantDis has continuous integration (CI) for tests, static analysis, and debug builds on five target platforms. It does **not** currently have an automated deployment or release pipeline. Distribution remains a manual process.
 
-See also: [Test Plan](Test-Plan.md) and the repository [README V2](../../README_V2.md).
+See also: [Test Plan](https://github.com/spsaswat/plantdis/wiki/PlantDis-Test-Plan) and the repository [README](https://github.com/spsaswat/plantdis/blob/main/README.md).
 
 ## Scope
 
@@ -75,7 +75,7 @@ flutter pub get
 flutter test --no-pub
 ```
 
-This discovers tests under `test/`. It does not run the device-based files under `integration_test/`. See the [Test Plan](Test-Plan.md) for the test inventory and the separate integration-test commands.
+This discovers tests under `test/`. It does not run the device-based files under `integration_test/`. See the [Test Plan](https://github.com/spsaswat/plantdis/wiki/PlantDis-Test-Plan) for the test inventory and the separate integration-test commands.
 
 ### Static analysis
 
@@ -148,7 +148,7 @@ A pull request that changes the Flutter application should not be merged until:
 1. the Ubuntu `build` job passes;
 2. all four `build-platforms` matrix entries pass;
 3. failures are reproduced or explained rather than bypassed; and
-4. any feature-specific manual checks in the [Test Plan](Test-Plan.md) are recorded when the change affects device services, cloud services, model output, or platform UI.
+4. any feature-specific manual checks in the [Test Plan](https://github.com/spsaswat/plantdis/wiki/PlantDis-Test-Plan) are recorded when the change affects device services, cloud services, model output, or platform UI.
 
 Repository administrators should configure these jobs as required branch-protection checks for `main`. Branch protection is a GitHub repository setting and is not defined by the workflow file itself.
 

@@ -1,6 +1,6 @@
 #This plan covers the PlantDis Flutter application in `ui_dev/flutter_test_application_1`. It combines the tests already implemented in the repository with manual and future validation needed for the features added during 2026.
 
-The plan reflects the repository state at commit `32490d4` (22 September 2026). See also [CI/CD](CI-CD.md) and [README V2](../../README_V2.md).
+The plan reflects the repository state at commit `32490d4` (22 September 2026). See also [CI/CD](https://github.com/spsaswat/plantdis/wiki/PlantDis-CI-CD) and [README](https://github.com/spsaswat/plantdis/blob/main/README.md).
 
 ## 1. Purpose
 

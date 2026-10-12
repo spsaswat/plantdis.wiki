@@ -178,7 +178,7 @@ If you need more detailed advice, tap the **[Chat]** icon on the home screen. He
 * Ask questions related to plant care or disease management to get personalized answers.
 * Turn on the **ChatGuard** filter to keep answers about plants and plant disease, and clear the chat history when you want a fresh start.
 
-AI suggestions and chat need a Gemini or OpenRouter API key to be configured for the build you are using (see the project README). Disease detection itself does not need a key. AI-generated advice can be incomplete or wrong; verify it with a qualified source.
+AI suggestions and chat need a Gemini or OpenRouter API key to be configured for the build you are using (see [Optional AI suggestions](https://github.com/spsaswat/plantdis/blob/main/README.md#optional-ai-suggestions) in the project README). Disease detection itself does not need a key. AI-generated advice can be incomplete or wrong; verify it with a qualified source.
 <p align="center">
 <img width="200" alt="Screenshot_20251020_153144" src="https://github.com/user-attachments/assets/2c1d0294-cb43-4ef4-96c5-afd857712118" />
 </p>
