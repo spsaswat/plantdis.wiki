@@ -1,4 +1,4 @@
-This page describes the automation currently implemented for the PlantDis Flutter application. It reflects the repository state at commit `32490d4` (22 September 2026).
+This page describes the automation currently implemented for the PlantDis Flutter application. It reflects the repository state at commit `e9cc99e` (6 October 2026).
 
 > **Current status:** PlantDis has continuous integration (CI) for tests, static analysis, and debug builds on five target platforms. It does **not** currently have an automated deployment or release pipeline. Distribution remains a manual process.
 
@@ -105,6 +105,10 @@ This confirms that the Android application and its Flutter dependencies compile.
 The Linux job installs `clang`, `cmake`, `ninja-build`, `pkg-config`, `libgtk-3-dev`, and `libstdc++-12-dev` before building.
 
 The Windows CMake project also sets a compatibility policy floor for Firebase's older native CMake declarations when the runner uses CMake 4 or later. This was added to keep the Windows build viable on current hosted runners.
+
+## Model files
+
+CI checks out the repository only, so the large model files kept out of Git (listed in the README) are absent. `assets/models/desktop/` is kept in Git with a `.gitkeep` file so that its asset declaration in `pubspec.yaml` still resolves (commit `e9cc99e`). The builds therefore compile without the segmentation and background models, and CI does not check that those models load.
 
 ## Configuration and secrets
 

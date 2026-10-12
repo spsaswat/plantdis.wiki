@@ -6,7 +6,7 @@ Welcome to the ANU TechLauncher FLIR team wiki! This is the central documentatio
 | Cohort | Period | Focus |
 |:-------|:-------|:------|
 | **2025 team** | 2025 S1 – S2 | Built the original mobile app, trained the segmentation + detection models, built the introduction website, annotated the first datasets |
-| **2026 team** | 2026 S1 – S2 | Took over the codebase; added local guest mode and multi-platform support, drone-image workflows (manual and SAM-based segmentation, batch processing), CI, and the minimum-information README |
+| **2026 team** | 2026 S1 – S2 | Took over the codebase; added local guest mode and multi-platform support, drone-image workflows (manual, automatic and SAM-based segmentation, batch processing), CI, and the minimum-information README |
 
 This page describes the project as it stands now and tracks the 2026 team's work. The 2025 team's milestones, sprints, meeting records and team list are kept on the [2025 Archive](https://github.com/spsaswat/plantdis/wiki/2025-Archive) page.
 

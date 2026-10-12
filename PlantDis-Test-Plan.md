@@ -1,6 +1,6 @@
 #This plan covers the PlantDis Flutter application in `ui_dev/flutter_test_application_1`. It combines the tests already implemented in the repository with manual and future validation needed for the features added during 2026.
 
-The plan reflects the repository state at commit `32490d4` (22 September 2026). See also [CI/CD](https://github.com/spsaswat/plantdis/wiki/PlantDis-CI-CD) and [README](https://github.com/spsaswat/plantdis/blob/main/README.md).
+The plan reflects the repository state at commit `e9cc99e` (6 October 2026). See also [CI/CD](https://github.com/spsaswat/plantdis/wiki/PlantDis-CI-CD) and [README](https://github.com/spsaswat/plantdis/blob/main/README.md).
 
 ## 1. Purpose
 
@@ -68,7 +68,7 @@ Implemented in CI:
 flutter test --no-pub
 ```
 
-At the documented revision, `test/` contains 49 `*_test.dart` files: 21 under `test/unit`, 20 under `test/ui`, seven under `test/widget`, and one top-level widget smoke test. The source contains 247 `test(...)` and 105 `testWidgets(...)` declarations. Parameterised loops can produce more runtime cases than this static declaration count.
+At the documented revision, `test/` contains 53 `*_test.dart` files: 24 under `test/unit`, 21 under `test/ui`, seven under `test/widget`, and one top-level widget smoke test. The source contains 266 `test(...)` and 112 `testWidgets(...)` declarations. Parameterised loops can produce more runtime cases than this static declaration count.
 
 The global `test/flutter_test_config.dart`:
 
@@ -109,14 +109,15 @@ Historical notebooks report accuracy, precision, recall, and confusion matrices 
 | Core data models | Construction, mapping/JSON round trips, copy/update behaviour, null/edge values | `plant_model_test.dart`, `image_model_test.dart`, `detection_result_test.dart`, `analysis_progress_test.dart` |
 | Drone batch models | Request validation, leaf masks, batch state and serialization | `batch_segmentation_request_test.dart`, `leaf_mask_test.dart`, `drone_batch_model_test.dart` |
 | Mask processing | Paint/erase, interpolation, bounding boxes, holes, connected regions, lasso, growth, selection, solidification, overlays | `mask_ops_test.dart` |
-| SAM `.npy` input | v1/v2 headers, supported ranks/dtypes, normalization, empty masks, invalid order/type/rank/truncation | `npy_mask_reader_test.dart`, `sam_mask_pipeline_test.dart` |
+| SAM `.npy` input | v1/v2 headers, supported ranks/dtypes, normalization, empty masks, files with hundreds of masks (702), invalid order/type/rank/truncation | `npy_mask_reader_test.dart`, `sam_mask_pipeline_test.dart` |
+| Automatic leaf segmentation | Tile layout, tile-edge detection, mask pasting against torchvision reference cases, overlap ratio, merging duplicate and tile-cut detections | `maskrcnn_postprocess_test.dart` |
 | Drone image/crop utilities | DJI filename detection, generic-image rejection, minimum crop, orientation/dimension errors, clamping, masked JPEG creation | `drone_image_detector_test.dart`, `analysis_utils_test.dart` |
 | Inference/segmentation lifecycle | Ordered progress, failure state, singleton behaviour, idempotent disposal/reset | `inference_service_test.dart`, `detection_service_singleton_test.dart`, `segmentation_service_lifecycle_test.dart` |
-| Storage/auth logic | Paths, extensions, content types, IDs, image/result validation, storage utility success/failure cases | `plant_service_auth_guard_test.dart`, `storage_utils_test.dart` |
+| Storage/auth logic | Paths, extensions, content types, IDs, image/result validation, storage utility success/failure cases, deferred local guest writes | `plant_service_auth_guard_test.dart`, `storage_utils_test.dart`, `local_guest_deferred_writes_test.dart` |
 | AI chat/services | Topic relevance, response state, mocked Gemini/OpenRouter parsing, errors and fallbacks | `chat_guard_test.dart`, `chat_service_test.dart`, `gemini_service_test.dart`, `openrouter_service_test.dart` |
 | Authentication/welcome UI | Required-field validation, errors, password display, navigation actions, layout, cloud/local selection | `login_page_test.dart`, `register_page_test.dart`, `welcome_page_test.dart` |
-| Manual/automatic mask UI | Route flow, canvas interactions, editing tools, masks, help/controls, invalid states | `manual_segmentation_flow_test.dart`, `mask_editor_page_test.dart` |
-| Batch UI | Progress accounting, healthy/diseased/failed/pending colours, image frame sizing, overlays and hit testing | `batch_progress_test.dart`, `analysis_progress_widget_test.dart` |
+| Manual/automatic mask UI | Route flow, canvas interactions, editing tools, masks, help/controls, invalid states, automatic segmentation progress and cancel | `manual_segmentation_flow_test.dart`, `mask_editor_page_test.dart`, `auto_segmentation_progress_page_test.dart` |
+| Batch UI | Progress accounting, healthy/diseased/failed/pending colours, image frame sizing, overlays and hit testing, batch saved before completion is reported | `batch_progress_test.dart`, `analysis_progress_widget_test.dart`, `batch_processing_runner_test.dart` |
 | Shared UI | App bars, drawers, navigation, cards, dialogs, settings, responsive centring and error messages | tests under `test/ui/views/widgets` and `test/widget` |
 | App smoke | Root widget rendering and basic navigation assumptions | `test/widget_test.dart`, `integration_test/app_test.dart` |
 
@@ -144,9 +145,14 @@ Status meanings:
 | Drone image detection by EXIF/filename | DJI/generic filename cases are unit tested | Partial | Add EXIF-positive/negative fixtures and verify picker routing on desktop |
 | Manual drone labelling | Flow, mask editor, mask operations, and crop logic are tested | Partial | Complete multi-leaf manual edit, save, batch process, cancel, retry, and reopen scenarios |
 | Drone batch processing/result pages | Batch models, progress accounting, overlays, and crop utilities are tested | Partial | Exercise successful, mixed-failure, cancellation, persistence, per-leaf navigation, and large-image batches end to end |
-| Automatic drone segmentation from SAM masks | `.npy` parser and SAM pipeline are unit tested | Partial | Import real supported files through the picker and validate mask/image alignment and user-facing rejection messages |
+| SAM mask import (first called automatic drone segmentation) | `.npy` parser and SAM pipeline are unit tested | Partial | Import real supported files through the picker and validate mask/image alignment and user-facing rejection messages |
 | Manual masks painted in shared mask editor | Detailed mask operations and editor widget tests exist | Automated/partial | Perform pointer/mouse interaction and visual review on desktop at multiple zoom/window sizes |
 | Mask-editor help guides | Mask-editor page tests cover current controls/UI | Partial | Confirm help content opens from manual and automatic modes and matches current controls |
+| Removed 512-mask limit on SAM import | Parser test reads a 702-mask file | Automated | Import the client's 702-mask file through the picker and process it |
+| Faster drone batch processing | Deferred guest writes and batch-runner ordering are unit tested | Partial | Time a representative large batch on each desktop platform and check that results persist after closing the app |
+| Gemini models replaced with `gemini-flash-latest` | Mocked Gemini service tests use the new model names | Partial | Send a live request with a valid key and confirm the response |
+| Automatic leaf segmentation (local Mask R-CNN) | Tiling, mask pasting and merging are unit tested; progress page and cancel are widget tested | Partial | Run the real model on representative drone images on Windows, macOS and Linux; check mask quality, cancel, no-leaves-found and missing-model messages |
+| Leaf segmentation model bundled on desktop only | Five platforms compile; CI builds without the model file | Build only | Confirm that desktop release packages contain `leaf_mask_rcnn_v3.onnx` and mobile packages do not |
 | Expanded CI test/build coverage | `flutter test`, analyzer, Android and four-platform matrix are defined | Automated/build | Add integration devices, coverage/report artifacts, release builds, and protected required checks |
 
 ## 7. Functional test cases
@@ -186,11 +192,14 @@ The current gallery flow requests images at no more than `1024 x 1024` with qual
 | DRONE-04 | Supported SAM file | Import a matching C-order bool/u8 `.npy` mask | Valid non-empty masks appear aligned over the source image | Parser/pipeline automated; picker visual check |
 | DRONE-05 | Unsupported SAM encoding | Import Fortran-order, float, invalid-rank, or truncated data | Import is rejected with a clear error; existing work is preserved | Automated parser rejection; manual message check |
 | DRONE-06 | Mask dimension mismatch | Import masks whose dimensions do not match the source image | Import is rejected and explains the mismatch | Pipeline automated; manual message check |
-| DRONE-07 | Empty/too many masks | Import empty instances or more than the supported limit | Empty masks are skipped/reported; more than 512 masks are rejected safely | Partial automated; add explicit limit regression if absent |
+| DRONE-07 | Empty masks and large mask counts | Import a file with empty instances, and a file with hundreds of masks (for example the client's 702-mask file) | Empty masks are skipped and reported; every non-empty mask is imported, with no upper limit | Automated parser coverage; manual import of a large real file |
 | DRONE-08 | Mask editing tools | Paint, erase, lasso/fill, keep region, and select overlapping masks | Overlay and bounding box update correctly; intended connected region remains | Detailed automated mask coverage; manual interaction check |
 | DRONE-09 | Help guides | Open help in manual and automatic editing flows | Instructions match visible tools and can be dismissed without losing edits | Partial widget coverage; manual content review |
+| DRONE-10 | Automatic leaf segmentation | Choose **Automatic segmentation** for a representative drone image | Progress rises to 100%; the mask editor opens with one mask per detected leaf, aligned with the image | Post-processing and progress page automated; manual run with the real model |
+| DRONE-11 | Cancel automatic segmentation | Choose **Cancel** while leaves are being found | The run stops, the home screen returns, and nothing is uploaded or saved | Widget coverage; manual run |
+| DRONE-12 | No leaves or missing model | Run automatic segmentation on an image without leaves, and on a build without `leaf_mask_rcnn_v3.onnx` | A clear message appears and suggests manual segmentation; no crash | Manual required |
 
-Supported SAM input is NumPy v1/v2/v3, C-order, boolean or unsigned 8-bit data with shape `(N,1,H,W)`, `(N,H,W)`, or `(H,W)`. The mask dimensions must match the source image and the input is limited to 512 masks.
+Supported SAM input is NumPy v1/v2/v3, C-order, boolean or unsigned 8-bit data with shape `(N,1,H,W)`, `(N,H,W)`, or `(H,W)`. The mask dimensions must match the source image. There is no limit on the number of masks.
 
 ### Batch processing and results
 
